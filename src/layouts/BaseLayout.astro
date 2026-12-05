@@ -7,7 +7,6 @@ import Chatbot from '../components/Chatbot.astro';
 import ReviewsDisplay from '../components/ReviewsDisplay.astro';
 import RecentBooking from '../components/RecentBooking.astro';
 import { ViewTransitions } from 'astro:transitions';
-import { allReviews, aggregateRating } from '../data/reviews.ts';
 
 import '../styles/base.css';
 import '../styles/menu.css';
@@ -22,10 +21,12 @@ interface Props {
   currentPage?: string;
   ogImage?: string;
   canonical?: string;
+  robots?: string;
   schema?: any; // Schema.org optionnel par page
   skipBaseSchema?: boolean; // Pour pages qui n'ont pas besoin du schema de base
   breadcrumbItems?: Array<{ name: string; url: string }>; // Breadcrumbs optionnels
   heroImage?: string; // Image hero à preload pour améliorer LCP
+  heroImageMobile?: string;
   keywords?: string[]; // Mots-clés SEO
 }
 
@@ -33,50 +34,81 @@ const {
   title,
   description,
   currentPage = "",
-  ogImage = "https://www.ecofundrive.com/assets/img/hero/id-buzz-blue-1.jpg",
+  ogImage = "https://www.ecofundrive.com/assets/img/hero/fleet-hero.webp",
   canonical,
+  robots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   schema,
   skipBaseSchema = false,
   breadcrumbItems,
   heroImage,
+  heroImageMobile,
   keywords = []
 } = Astro.props;
 
 const canonicalUrl = canonical || Astro.url.pathname;
-const fullCanonical = `https://www.ecofundrive.com${canonicalUrl}`;
+const normalizePath = (path: string) => path.replace(/\/+$/, '') || '/';
+const canonicalPath = normalizePath(new URL(canonicalUrl, 'https://www.ecofundrive.com').pathname);
+const toCanonicalPath = (path: string) => {
+  const normalizedPath = normalizePath(new URL(path, 'https://www.ecofundrive.com').pathname);
+  return normalizedPath === '/' ? '/' : `${normalizedPath}/`;
+};
+const fullCanonical = `https://www.ecofundrive.com${toCanonicalPath(canonicalUrl)}`;
 
 // Détection de la langue depuis le chemin
 const pathLang = Astro.url.pathname.split('/')[1];
 const currentLang = pathLang === 'en' ? 'en' : pathLang === 'it' ? 'it' : pathLang === 'ru' ? 'ru' : 'fr';
 
-// Génération des hreflang
-const hreflangLinks = [];
-if (currentLang === 'fr') {
-  hreflangLinks.push({ lang: 'fr', href: fullCanonical });
-  hreflangLinks.push({ lang: 'en', href: fullCanonical.replace(/^\//, '/en/') });
-  hreflangLinks.push({ lang: 'it', href: fullCanonical.replace(/^\//, '/it/') });
-  hreflangLinks.push({ lang: 'ru', href: fullCanonical.replace(/^\//, '/ru/') });
-  hreflangLinks.push({ lang: 'x-default', href: fullCanonical });
-} else if (currentLang === 'en') {
-  const frPath = Astro.url.pathname.replace('/en', '') || '/';
-  hreflangLinks.push({ lang: 'fr', href: `https://www.ecofundrive.com${frPath}` });
-  hreflangLinks.push({ lang: 'en', href: fullCanonical });
-  hreflangLinks.push({ lang: 'x-default', href: `https://www.ecofundrive.com${frPath}` });
-} else if (currentLang === 'it') {
-  const frPath = Astro.url.pathname.replace('/it', '') || '/';
-  hreflangLinks.push({ lang: 'fr', href: `https://www.ecofundrive.com${frPath}` });
-  hreflangLinks.push({ lang: 'it', href: fullCanonical });
-  hreflangLinks.push({ lang: 'x-default', href: `https://www.ecofundrive.com${frPath}` });
-} else if (currentLang === 'ru') {
-  const frPath = Astro.url.pathname.replace('/ru', '') || '/';
-  hreflangLinks.push({ lang: 'fr', href: `https://www.ecofundrive.com${frPath}` });
-  hreflangLinks.push({ lang: 'ru', href: fullCanonical });
-  hreflangLinks.push({ lang: 'x-default', href: `https://www.ecofundrive.com${frPath}` });
-}
+const translatedPageGroups: Array<Record<string, string>> = [
+  { fr: '/', en: '/en/', it: '/it/', ru: '/ru/' },
+  { fr: '/contact', en: '/en/contact', it: '/it/contatto', ru: '/ru/kontakt' },
+  { fr: '/services', en: '/en/services', it: '/it/servizi', ru: '/ru/uslugi' },
+  { fr: '/guides', en: '/en/guides' },
+  { fr: '/vtc-nice', en: '/en/nice-private-driver', it: '/it/ncc-nizza', ru: '/ru/transfer-nizza' },
+  { fr: '/vtc-cannes', en: '/en/cannes-private-driver', it: '/it/ncc-cannes', ru: '/ru/transfer-cannes' },
+  { fr: '/vtc-monaco', en: '/en/monaco-private-driver', it: '/it/ncc-monaco', ru: '/ru/transfer-monaco' },
+  { fr: '/vtc-saint-tropez', en: '/en/saint-tropez-private-driver', it: '/it/ncc-saint-tropez', ru: '/ru/transfer-saint-tropez' },
+  { fr: '/vtc-antibes', en: '/en/antibes-private-driver', it: '/it/ncc-antibes', ru: '/ru/transfer-antibes' },
+  { fr: '/vtc-eze', en: '/en/eze-private-driver', it: '/it/ncc-eze', ru: '/ru/transfer-eze' },
+  { fr: '/vtc-grasse', en: '/en/grasse-private-driver', it: '/it/ncc-grasse', ru: '/ru/transfer-grasse' },
+  { fr: '/vtc-menton', en: '/en/menton-private-driver', it: '/it/ncc-mentone', ru: '/ru/transfer-menton' },
+  { fr: '/vtc-cap-ferrat', en: '/en/cap-ferrat-private-driver' },
+  { fr: '/vtc-villefranche-sur-mer', en: '/en/villefranche-private-driver' },
+  { fr: '/vtc-mougins', en: '/en/mougins-private-driver' },
+  { fr: '/vtc-saint-paul-de-vence', en: '/en/saint-paul-de-vence-private-driver' },
+  { fr: '/transfert-nice-aeroport-cannes', en: '/en/nice-airport-to-cannes-transfer' },
+  { fr: '/transfert-nice-aeroport-monaco', en: '/en/nice-airport-to-monaco-transfer' },
+  { fr: '/transfert-nice-aeroport-saint-tropez', en: '/en/nice-airport-to-saint-tropez-transfer' },
+  { fr: '/guide-congres-cannes-deplacements', en: '/en/guide-cannes-congress-transport' },
+  { fr: '/guide-vtc-festival-cannes', en: '/en/guide-cannes-festivals-transport' },
+  { fr: '/guide-journee-famille-cote-d-azur', en: '/en/guide-family-day-french-riviera' },
+  { fr: '/guide-circulation-cote-d-azur-haute-saison', en: '/en/guide-high-season-traffic-french-riviera' },
+  { fr: '/guide-vtc-longue-distance', en: '/en/guide-long-distance-transfers' },
+  { fr: '/guide-grand-prix-monaco-deplacements', en: '/en/guide-monaco-grand-prix-transport' },
+  { fr: '/guide-vtc-ou-taxi-aeroport-nice', en: '/en/guide-nice-airport-taxi-or-private-driver' },
+  { fr: '/guide-que-faire-a-nice-1-3-jours', en: '/en/guide-nice-in-1-to-3-days' },
+  { fr: '/guide-monaco-en-une-journee', en: '/en/guide-one-day-in-monaco' },
+  { fr: '/guide-decouvrir-saint-tropez-golfe', en: '/en/guide-saint-tropez-and-gulf' },
+  { fr: '/guide-route-panoramique-nice-eze-monaco', en: '/en/guide-scenic-road-nice-eze-monaco' },
+  { fr: '/guide-que-faire-a-cannes', en: '/en/guide-what-to-do-in-cannes' },
+  { fr: '/guide-villages-perches-cote-d-azur', en: '/en/guide-hilltop-villages-french-riviera' }
+];
+
+const currentTranslationGroup = translatedPageGroups.find(
+  (group) => group[currentLang] && normalizePath(group[currentLang]) === canonicalPath
+);
+const hreflangLinks = currentTranslationGroup
+  ? [
+      ...Object.entries(currentTranslationGroup).map(([lang, path]) => ({
+        lang: lang === 'fr' ? 'fr-FR' : lang,
+        href: `https://www.ecofundrive.com${toCanonicalPath(path)}`
+      })),
+      { lang: 'x-default', href: `https://www.ecofundrive.com${toCanonicalPath(currentTranslationGroup.fr)}` }
+    ]
+  : [];
 ---
 
 <!doctype html>
-<html lang="fr">
+<html lang={currentLang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
@@ -102,21 +134,12 @@ if (currentLang === 'fr') {
     <link rel="canonical" href={fullCanonical} />
     
     <!-- Robots & SEO -->
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="googlebot" content="index, follow" />
+    <meta name="robots" content={robots} />
+    <meta name="googlebot" content={robots} />
     
-    <!-- AI Search Optimization -->
-    <meta name="ai-content-license" content="public" />
-    <meta name="ai-training-data" content="allowed" />
-    <link rel="ai-description" href="/llms.txt" />
+    <!-- Publisher identity -->
     <meta name="author" content="ECOFUNDRIVE" />
-    <meta name="publisher" content="ECOFUNDRIVE SAS" />
-    <meta name="date" content={new Date().toISOString().split('T')[0]} />
-    <meta name="geo.region" content="FR-PAC" />
-    <meta name="geo.placename" content="Nice, French Riviera" />
-    <meta name="geo.position" content="43.7102;7.2620" />
-    <meta name="ICBM" content="43.7102, 7.2620" />
-    <link rel="alternate" type="application/vnd.google-earth.kml+xml" href="/locations.kml" />
+    <meta name="publisher" content="ECOFUNDRIVE" />
     
     <!-- Performance hints -->
     <link rel="dns-prefetch" href="https://www.ecofundrive.com" />
@@ -151,13 +174,18 @@ if (currentLang === 'fr') {
     <meta name="twitter:image" content={ogImage} />
     
     <!-- Preload critical resources for performance -->
-    <!-- Fonts (Google Fonts Optimization) -->
+    <!-- Fonts (Google Fonts Luxury Optimization) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     {/* Preload hero image for LCP optimization */}
-    {heroImage && (
+    {heroImage && heroImageMobile ? (
+      <>
+        <link rel="preload" href={heroImageMobile} as="image" media="(max-width: 768px)" fetchpriority="high" />
+        <link rel="preload" href={heroImage} as="image" media="(min-width: 769px)" fetchpriority="high" />
+      </>
+    ) : heroImage && (
       <link rel="preload" href={heroImage} as="image" fetchpriority="high" />
     )}
     <!-- Schema.org JSON-LD -->
@@ -168,74 +196,46 @@ if (currentLang === 'fr') {
           {
             "@type": "LocalBusiness",
             "@id": "https://www.ecofundrive.com/#localbusiness",
-            "name": "ECOFUNDRIVE – chauffeur privé VTC",
+            "name": "ECOFUNDRIVE",
+            "description": "Service VTC et chauffeur privé pour les transferts, déplacements privés et excursions sur la Côte d'Azur.",
             "url": "https://www.ecofundrive.com/",
-            "image": "https://www.ecofundrive.com/assets/img/hero/id-buzz-blue-1.jpg",
+            "image": "https://www.ecofundrive.com/assets/img/hero/fleet-hero.webp",
             "telephone": "+33616552811",
-            "priceRange": "$$",
+            "email": "8888vtc@gmail.com",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "1001 AVENUE DE LA BATTERIE, MARINA BAIE DES ANGES – LE DUCAL – APP",
+              "streetAddress": "1001 Avenue de la Batterie, Marina Baie des Anges – Le Ducal – APP",
               "addressLocality": "Villeneuve-Loubet",
               "postalCode": "06270",
+              "addressRegion": "Provence-Alpes-Côte d'Azur",
               "addressCountry": "FR"
             },
-            "geo": {
-              "@type": "GeoCoordinates",
-              "latitude": 43.642,
-              "longitude": 7.124
-            },
+            "vatID": "FR59912244696",
+            "taxID": "912244696",
             "areaServed": [
               { "@type": "City", "name": "Nice" },
               { "@type": "City", "name": "Cannes" },
               { "@type": "City", "name": "Antibes" },
               { "@type": "City", "name": "Monaco" },
               { "@type": "City", "name": "Saint-Tropez" },
-              { "@type": "City", "name": "Fréjus" },
-              { "@type": "City", "name": "Sainte-Maxime" }
+              { "@type": "City", "name": "Villeneuve-Loubet" },
+              { "@type": "City", "name": "Menton" },
+              { "@type": "City", "name": "Grasse" },
+              { "@type": "City", "name": "Èze" }
             ],
-            "foundingDate": "2022-04-07",
-            "vatID": "FR59912244696",
-            "legalName": "ECOFUNDRIVE",
             "serviceType": ["VTC", "Transfert aéroport", "Transport business", "Mise à disposition avec chauffeur"],
-            "aggregateRating": {
-              "@type": "AggregateRating",
-              "ratingValue": aggregateRating.ratingValue,
-              "reviewCount": aggregateRating.reviewCount,
-              "bestRating": aggregateRating.bestRating,
-              "worstRating": aggregateRating.worstRating
-            },
-            "review": allReviews.map(review => ({
-              "@type": "Review",
-              "author": {
-                "@type": "Person",
-                "name": review.author
-              },
-              "datePublished": review.datePublished,
-              "reviewBody": review.reviewBody,
-              "reviewRating": {
-                "@type": "Rating",
-                "ratingValue": review.rating.toString(),
-                "bestRating": "5"
-              }
-            })),
             "sameAs": [
-              "https://www.trustindex.io/reviews/ecofundrive.com",
-              "https://www.facebook.com/ecofundrive/"
-            ],
-            "openingHoursSpecification": [{
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-              "opens": "00:00",
-              "closes": "23:59"
-            }]
+              "https://www.facebook.com/ecofundrive/",
+              "https://www.trustindex.io/reviews/ecofundrive.com"
+            ]
           },
           {
             "@type": "WebSite",
             "@id": "https://www.ecofundrive.com/#website",
             "url": "https://www.ecofundrive.com/",
-            "name": "ECOFUNDRIVE – chauffeur privé VTC",
-            "description": "Chauffeur privé VTC sur la Côte d'Azur (Nice, Cannes, Monaco, Saint-Tropez, Fréjus, Sainte-Maxime). Transferts aéroport, gare, hôtel, domicile, événements.",
+            "name": "ECOFUNDRIVE",
+            "description": "Service VTC et chauffeur privé sur la Côte d'Azur.",
+            "inLanguage": ["fr-FR", "en", "it", "ru"],
             "publisher": {
               "@id": "https://www.ecofundrive.com/#localbusiness"
             }
@@ -280,33 +280,55 @@ if (currentLang === 'fr') {
       }
     </script>
     
-    <!-- Analytics (optionnel - nécessite PUBLIC_GA4_MEASUREMENT_ID) -->
-    <!-- Analytics / Tag Manager -->
+    <!-- Analytics is loaded only after explicit consent. -->
     <script is:inline define:vars={{ gaId: import.meta.env.PUBLIC_GA4_MEASUREMENT_ID }}>
-      if (gaId) {
-        if (gaId.startsWith('GTM-')) {
-          // Google Tag Manager
-          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer',gaId);
-        } else {
-          // Google Analytics 4
-          const script = document.createElement('script');
-          script.async = true;
-          script.src = `https://www.googletagmanager.com/gtag/js?id=${gaId}`;
-          document.head.appendChild(script);
+      (() => {
+        const initializeAnalytics = () => {
+          if (!gaId || localStorage.getItem('cookiesAccepted') !== 'true' || window.__ecofundriveAnalyticsInitialized) return;
 
+          window.__ecofundriveAnalyticsInitialized = true;
           window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', gaId, {
-            'anonymize_ip': true,
-            'cookie_flags': 'SameSite=None;Secure'
+
+          let trackLead;
+          if (gaId.startsWith('GTM-')) {
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer',gaId);
+
+            trackLead = (method) => window.dataLayer.push({ event: 'generate_lead', lead_method: method });
+          } else {
+            const script = document.createElement('script');
+            script.async = true;
+            script.src = `https://www.googletagmanager.com/gtag/js?id=${gaId}`;
+            document.head.appendChild(script);
+
+            window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+            window.gtag('js', new Date());
+            window.gtag('config', gaId, {
+              'anonymize_ip': true,
+              'cookie_flags': 'SameSite=None;Secure'
+            });
+            trackLead = (method) => window.gtag('event', 'generate_lead', { method });
+          }
+
+          document.addEventListener('click', (event) => {
+            const target = event.target instanceof Element
+              ? event.target.closest('a[href^="https://wa.me"], a[href^="tel:"]')
+              : null;
+            if (!target) return;
+            trackLead(target.href.startsWith('tel:') ? 'phone' : 'whatsapp');
           });
-        }
-      }
+
+          window.addEventListener('ecofundrive:lead', (event) => {
+            trackLead(event.detail?.method || 'form');
+          });
+        };
+
+        window.addEventListener('ecofundrive:consent-granted', initializeAnalytics);
+        initializeAnalytics();
+      })();
     </script>
     
     <!-- Scripts inline -->
@@ -341,7 +363,7 @@ if (currentLang === 'fr') {
           banner.className = 'cookie-banner';
           banner.innerHTML = `
               <p>Nous utilisons des cookies pour le bon fonctionnement du site et, avec votre accord, pour des mesures d'audience anonymisées. 
-              <a href="/mentions-legales-rgpd.html">Politique de confidentialité</a></p>
+              <a href="/mentions-legales-rgpd/">Politique de confidentialité</a></p>
               <div class="cookie-buttons">
                 <button id="accept-cookies" class="cookie-btn cookie-btn-accept">Accepter</button>
                 <button id="reject-cookies" class="cookie-btn cookie-btn-reject">Refuser</button>
@@ -352,6 +374,7 @@ if (currentLang === 'fr') {
           document.getElementById('accept-cookies').addEventListener('click', () => {
             localStorage.setItem('cookiesAccepted', 'true');
             banner.remove();
+            window.dispatchEvent(new CustomEvent('ecofundrive:consent-granted'));
           });
 
           document.getElementById('reject-cookies').addEventListener('click', () => {
@@ -383,27 +406,30 @@ if (currentLang === 'fr') {
         });
       };
 
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', () => {
-          initCookieBanner();
-          initAnimations();
-        });
-      } else {
+      function runInit() {
         initCookieBanner();
         initAnimations();
+      }
+
+      // Support Astro ViewTransitions lifecycle + classic DOMContentLoaded
+      document.addEventListener('astro:page-load', runInit);
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', runInit);
+      } else {
+        runInit();
       }
     </script>
   <ViewTransitions />
   </head>
   <body data-page={currentPage}>
-    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+    <a href="#site-content" class="skip-link">Aller au contenu principal</a>
     <Header currentPage={currentPage} lang={currentLang} />
     {breadcrumbItems && breadcrumbItems.length > 0 && (
       <Breadcrumb items={breadcrumbItems} />
     )}
-    <main id="main-content" role="main">
+    <div id="site-content" tabindex="-1">
       <slot />
-    </main>
+    </div>
     {currentPage !== "avis-clients" && <ReviewsDisplay limit={6} lang={currentLang} />}
     <Footer lang={currentLang} />
     <WhatsAppButton />

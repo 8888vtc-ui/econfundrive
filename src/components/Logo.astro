@@ -1,38 +1,39 @@
-﻿---
-// Logo luxe ECOFUNDRIVE - SVG professionnel
+---
+// Logo de prestige ECOFUNDRIVE - Compagnie VTC & Chauffeur Privé
 ---
 
 <div class="logo-luxe">
   <div class="logo-icon">
-    <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img">
+    <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img">
       <defs>
-        <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" style="stop-color:#00b0f0;stop-opacity:1" />
-          <stop offset="50%" style="stop-color:#f4e4bc;stop-opacity:1" />
-          <stop offset="100%" style="stop-color:#006b8c;stop-opacity:1" />
+        <linearGradient id="goldLuxuryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#E5C05B" />
+          <stop offset="50%" stop-color="#C5A059" />
+          <stop offset="100%" stop-color="#9A7B38" />
         </linearGradient>
-        <filter id="glow">
-          <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
-          <feMerge>
-            <feMergeNode in="coloredBlur"/>
-            <feMergeNode in="SourceGraphic"/>
-          </feMerge>
-        </filter>
+        <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#141824" />
+          <stop offset="100%" stop-color="#0B0D17" />
+        </linearGradient>
       </defs>
-      <!-- Fond avec coins arrondis -->
-      <rect width="60" height="60" rx="12" fill="url(#goldGradient)"/>
-      <!-- Symbole voiture/chauffeur stylisé -->
-      <path d="M15 25 L20 20 L25 18 L35 18 L40 20 L45 25 L45 35 L40 38 L35 40 L25 40 L20 38 L15 35 Z" 
-            fill="#0a0a0a" opacity="0.9"/>
-      <!-- Détails premium -->
-      <circle cx="30" cy="28" r="3" fill="#00b0f0"/>
-      <path d="M22 30 L30 27 L38 30" stroke="#00b0f0" stroke-width="2" fill="none" stroke-linecap="round"/>
-      <path d="M20 32 L25 30 L35 30 L40 32" stroke="#00b0f0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <!-- Cadre bouclier / blason prestige -->
+      <rect x="2" y="2" width="48" height="48" rx="10" fill="url(#shieldGrad)" stroke="url(#goldLuxuryGrad)" stroke-width="1.5"/>
+      <!-- Lignes d'accent dorées intérieures -->
+      <rect x="5" y="5" width="42" height="42" rx="7" fill="none" stroke="rgba(212, 175, 55, 0.3)" stroke-width="0.75"/>
+      <!-- Monogramme / Icône Véhicule Flotte Premium -->
+      <path d="M16 29 L21 21 L31 21 L36 29 Z" fill="none" stroke="url(#goldLuxuryGrad)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M13 29 H39 C40.5 29 41.5 30.2 41.2 31.7 L40 37 C39.8 38 38.9 38.7 37.9 38.7 H14.1 C13.1 38.7 12.2 38 12 37 L10.8 31.7 C10.5 30.2 11.5 29 13 29 Z" fill="url(#shieldGrad)" stroke="url(#goldLuxuryGrad)" stroke-width="1.8"/>
+      <!-- Phares / calandre -->
+      <circle cx="17" cy="33.5" r="1.8" fill="#E5C05B"/>
+      <circle cx="35" cy="33.5" r="1.8" fill="#E5C05B"/>
+      <line x1="22" y1="33.5" x2="30" y2="33.5" stroke="url(#goldLuxuryGrad)" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Couronne / Étoiles prestige au-dessus -->
+      <path d="M22 17 L26 13 L30 17 L28 17 L26 15 L24 17 Z" fill="url(#goldLuxuryGrad)"/>
     </svg>
   </div>
   <div class="logo-text">
     <div class="logo-title">ECOFUNDRIVE</div>
-    <div class="logo-subtitle">Chauffeur Privé VTC</div>
+    <div class="logo-subtitle">RIVIERA PRESTIGE FLEET</div>
   </div>
 </div>
 

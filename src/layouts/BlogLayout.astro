@@ -18,10 +18,9 @@ const articleSchema = {
   "image": frontmatter.image ? `https://www.ecofundrive.com${frontmatter.image}` : undefined,
   "datePublished": frontmatter.date,
   "dateModified": frontmatter.dateModified || frontmatter.date,
-  "author": {
-    "@type": "Person",
-    "name": frontmatter.author || "David Chemla"
-  },
+  "author": frontmatter.author
+    ? { "@type": "Person", "name": frontmatter.author }
+    : { "@type": "Organization", "name": "ECOFUNDRIVE", "url": "https://www.ecofundrive.com/" },
   "publisher": {
     "@type": "Organization",
     "name": "ECOFUNDRIVE",
@@ -46,7 +45,8 @@ const articleSchema = {
   ogImage={frontmatter.image ? `https://www.ecofundrive.com${frontmatter.image}` : undefined}
   keywords={frontmatter.tags || []}
 >
-  <article class="blog-article">
+  <main>
+    <article class="blog-article">
     {frontmatter.image && (
       <div class="article-hero">
         <img 
@@ -69,6 +69,15 @@ const articleSchema = {
               day: 'numeric'
             })}
           </time>
+          {frontmatter.dateModified && (
+            <time datetime={frontmatter.dateModified}>
+              Mis à jour le {new Date(frontmatter.dateModified).toLocaleDateString('fr-FR', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+              })}
+            </time>
+          )}
           {frontmatter.category && (
             <span class="article-category">{frontmatter.category}</span>
           )}
@@ -88,8 +97,8 @@ const articleSchema = {
 
       <footer class="article-footer">
         <div class="article-author">
-          <strong>Écrit par {frontmatter.author || "David Chemla"}</strong>
-          <span>Chauffeur VTC & Expert Côte d'Azur</span>
+          <strong>{frontmatter.author ? `Écrit par ${frontmatter.author}` : "Équipe ECOFUNDRIVE"}</strong>
+          <span>Publication ECOFUNDRIVE</span>
         </div>
         
         <div class="article-cta">
@@ -108,7 +117,8 @@ const articleSchema = {
         <a href="/blog" class="back-to-blog">← Retour au blog</a>
       </footer>
     </div>
-  </article>
+    </article>
+  </main>
 </BaseLayout>
 
 <style>

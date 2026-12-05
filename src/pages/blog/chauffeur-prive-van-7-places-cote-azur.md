@@ -1,143 +1,58 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Chauffeur Privé Van 7 Places Côte d'Azur : Voyagez en ID Buzz"
-excerpt: "Réservez un chauffeur privé avec van 7 places sur la Côte d'Azur. Notre Volkswagen ID Buzz 100% électrique transporte jusqu'à 6 passagers + chauffeur avec bagages. Service premium Nice, Cannes, Monaco, Saint-Tropez."
+title: "Chauffeur Privé en Van sur la Côte d’Azur : Préparer son Trajet"
+excerpt: "Comment choisir un véhicule et organiser un trajet de groupe avec chauffeur : capacité, bagages, sièges enfants et demande de devis."
 date: "2026-05-18"
+dateModified: "2026-12-05"
 category: "Services"
-image: "/assets/img/fun-buzz/2025-Volkswagen-ID.-Buzz_Cabana_Blue-VW-Bus.webp"
-author: "David Chemla"
-readingTime: 7
-tags: ["chauffeur privé van 7 places Côte d'Azur", "VTC van Nice", "chauffeur privé groupe", "ID Buzz chauffeur", "van 7 places French Riviera", "transport groupe Côte d'Azur"]
+image: "/assets/img/fleet/van-mercedes-classe-v.webp"
+readingTime: 4
+tags: ["chauffeur privé van Côte d'Azur", "VTC van Nice", "chauffeur privé groupe", "van avec chauffeur Cannes"]
 ---
 
-**ECOFUNDRIVE propose un service de chauffeur privé en van 7 places sur la Côte d'Azur.** Notre véhicule est un Volkswagen ID Buzz 100% électrique, capable de transporter confortablement jusqu'à 6 passagers plus le chauffeur, avec un espace bagages généreux. Le service couvre l'ensemble de la French Riviera : Nice, Cannes, Monaco, Antibes, Saint-Tropez, Menton et toutes les communes de la région PACA.
+Un trajet en groupe sur la Côte d’Azur demande de vérifier le nombre de places, les bagages et l'itinéraire avant de confirmer le véhicule. ECOFUNDRIVE propose des trajets privés avec berline ou van selon les disponibilités.
 
-## Pourquoi réserver un van 7 places avec chauffeur sur la Côte d'Azur ?
+## Choisir un véhicule adapté
 
-Voyager à plusieurs sur la Côte d'Azur pose un problème récurrent : **les berlines classiques ne peuvent accueillir que 3 à 4 passagers**. Pour les familles, les groupes d'amis ou les délégations professionnelles de 5 à 7 personnes, les options sont limitées :
+La page [Notre flotte](/notre-flotte) présente les catégories et capacités annoncées. Pour vérifier le véhicule adapté, indiquez :
 
-- Prendre **deux véhicules séparés** (coût doublé, logistique compliquée)
-- Opter pour un **minibus impersonnel** sans confort premium
-- Se résigner à un **monospace banal** sans caractère
+- le nombre d'adultes et d'enfants ;
+- le nombre et le volume des bagages, poussettes comprises ;
+- les adresses exactes et les éventuelles étapes ;
+- tout équipement ou aménagement nécessaire.
 
-Notre van ID Buzz résout ce problème en offrant **7 vraies places dans un seul véhicule premium**, avec un espace intérieur comparable à celui d'un salon. Vous voyagez tous ensemble, dans le même véhicule, sans compromis sur le confort.
+La capacité réellement disponible dépend de la configuration du véhicule et des bagages. Demandez confirmation dans le devis plutôt que de vous fier uniquement à une capacité maximale affichée.
 
-### Ce que comprend notre service chauffeur privé van 7 places
+## Prévoir les sièges enfants
 
-| Service inclus | Détail |
-|---|---|
-| **Capacité** | 6 passagers + 1 chauffeur |
-| **Bagages** | Coffre XXL (6 grandes valises) |
-| **Sièges enfants** | Gratuits sur demande |
-| **WiFi à bord** | Connexion haut débit |
-| **Eau fraîche** | Bouteilles offertes |
-| **Accueil aéroport** | Panneau nominatif en zone arrivées |
-| **Suivi de vol** | Adaptation en cas de retard |
-| **Motorisation** | 100% électrique, zéro émission |
+En France, les enfants de moins de 10 ans doivent être installés dans un dispositif homologué adapté à leur morphologie et à leur poids. Les règles et exceptions sont détaillées sur [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F628).
 
-## Le Volkswagen ID Buzz : l'icône moderne de la Côte d'Azur
+Si un siège enfant est nécessaire, transmettez l'âge et la taille de l'enfant lors de la demande et faites confirmer la disponibilité, l'adaptation et les conditions applicables avant le trajet.
 
-Le Volkswagen ID Buzz n'est pas un simple van de transport. C'est **la réincarnation 100% électrique du mythique Combi VW**, redessiné pour le XXIe siècle. Avec ses couleurs vives (bleu Cabana, jaune Limoné, vert Mango) et son design néo-rétro, il attire immédiatement les regards et donne le ton de vos vacances.
+## Quel service demander ?
 
-### Confort et espace à bord
+Vous pouvez demander un trajet simple, un aller-retour ou une mise à disposition. Indiquez la durée et les étapes souhaitées pour recevoir les modalités correspondant à votre besoin.
 
-- **Garde au toit exceptionnelle** : même les passagers les plus grands voyagent sans gêne
-- **Surfaces vitrées panoramiques** : profitez de la vue sur la Méditerranée à chaque virage
-- **Silence absolu** : le moteur 100% électrique offre un trajet sans vibration ni bruit
-- **Climatisation tri-zone** : chaque rangée règle sa température
-- **Ports USB-C** : rechargez tous vos appareils pendant le trajet
+ECOFUNDRIVE dessert notamment Nice, Cannes, Monaco, Antibes et Saint-Tropez. Pour les trajets vers une autre destination, précisez-la dans votre demande afin de vérifier la disponibilité.
 
-### Un capital sympathie unique
+## Vérifier le tarif
 
-L'ID Buzz est reconnaissable entre mille. Partout où il passe sur la Côte d'Azur — Promenade des Anglais, Croisette, Port de Monaco — **il provoque sourires et regards admiratifs**. C'est le véhicule idéal pour des vacances placées sous le signe du fun et de l'élégance.
+Les tarifs publiés et les conditions générales du trajet sont accessibles sur la page [Tarifs](/tarifs). Demandez un devis pour confirmer le prix selon les adresses, le véhicule et les services souhaités.
 
-## Nos destinations et trajets populaires en van 7 places
+## Questions fréquentes
 
-### Transferts aéroport de Nice
+### Le van peut-il accueillir tout le groupe et ses bagages ?
 
-Le trajet le plus demandé. Votre chauffeur vous attend directement à la sortie du Terminal 1 ou Terminal 2 de l'aéroport Nice Côte d'Azur (NCE) avec un panneau à votre nom.
+Cela dépend du véhicule disponible, du nombre de passagers et du volume des bagages. Transmettez ces informations et demandez une confirmation avant de réserver.
 
-**Tarifs indicatifs depuis l'aéroport de Nice :**
+### Peut-on demander un siège enfant ?
 
-| Destination | Tarif van 7 places | Durée estimée |
-|---|---|---|
-| Nice centre-ville | 45–60 € | 15–20 min |
-| Cannes | 90–120 € | 35–45 min |
-| Monaco | 80–100 € | 25–35 min |
-| Antibes / Juan-les-Pins | 70–90 € | 25–30 min |
-| Saint-Tropez | 280–350 € | 1h30–2h |
-| Menton | 90–110 € | 35–45 min |
+Oui, vous pouvez préciser ce besoin lors de la demande. L'équipement adapté et sa disponibilité doivent être confirmés avant le trajet.
 
-> Les prix sont fixes et convenus à l'avance. Pas de compteur, pas de surprise, même en cas d'embouteillage.
+### Comment réserver un chauffeur privé en van ?
 
-### Excursions et circuits touristiques
+Contactez ECOFUNDRIVE par [téléphone](tel:+33616552811), [WhatsApp](https://wa.me/33616552811) ou via le [formulaire de contact](/contact), en indiquant votre itinéraire et la composition du groupe.
 
-Notre van est parfait pour des journées de découverte en famille ou entre amis :
+### Où consulter le prix ?
 
-- **Circuit Nice – Èze – Monaco** (demi-journée) : la Moyenne Corniche, le village perché d'Èze, le jardin exotique, puis Monte-Carlo
-- **Saint-Paul-de-Vence & Grasse** (journée) : art, galeries et parfumeries dans l'arrière-pays
-- **Saint-Tropez & le Golfe** (journée complète) : port, plages de Pampelonne, marché provençal
-- **Route de la Lavande** (journée) : plateaux de Valensole et gorges du Verdon
-
-### Mise à disposition pour événements
-
-- **Mariages** : navette silencieuse et élégante pour vos invités
-- **Congrès et séminaires** : transport d'équipe au Palais des Festivals de Cannes ou au Grimaldi Forum de Monaco
-- **Soirées privées** : circuit shopping, dîner à Monaco, soirée à Saint-Tropez
-
-## Pourquoi choisir ECOFUNDRIVE plutôt qu'un taxi ou un Uber ?
-
-| Critère | ECOFUNDRIVE (Van 7 places) | Taxi classique | Uber / VTC berline |
-|---|---|---|---|
-| **Capacité** | 7 places (6 + chauffeur) | 4 places max | 4 places max |
-| **Bagages** | Coffre XXL | Limité | Limité |
-| **Véhicule** | ID Buzz électrique premium | Berline standard | Variable |
-| **Prix** | Fixe, garanti à l'avance | Compteur (variable) | Surge pricing possible |
-| **Écologie** | 0 émission CO₂ | Diesel/essence | Variable |
-| **Accueil aéroport** | Panneau nominatif | File d'attente | Point de rendez-vous |
-| **Sièges enfants** | Gratuits | Non disponibles | Rarement disponibles |
-
-## Comment réserver votre chauffeur privé van 7 places ?
-
-La réservation est simple et rapide. Trois options s'offrent à vous :
-
-1. **Par téléphone** : appelez le [06 16 55 28 11](tel:+33616552811) — réponse immédiate 7j/7
-2. **Par WhatsApp** : envoyez votre demande au [+33 6 16 55 28 11](https://wa.me/33616552811) avec vos dates, horaires et nombre de passagers
-3. **Par formulaire** : remplissez notre [formulaire de contact](/contact) pour recevoir un devis personnalisé sous 30 minutes
-
-**Informations à préciser lors de votre réservation :**
-- Date et heure de prise en charge
-- Adresse de départ et d'arrivée
-- Nombre de passagers (adultes et enfants)
-- Nombre et taille des bagages
-- Besoin de siège bébé ou rehausseur
-
-## Questions fréquentes (FAQ)
-
-### Combien de personnes peuvent voyager dans le van 7 places ?
-
-Notre Volkswagen ID Buzz accueille **6 passagers + 1 chauffeur**, soit 7 personnes au total. Chaque passager dispose d'une vraie place assise avec ceinture de sécurité, et l'espace aux jambes est nettement supérieur à celui d'une berline classique.
-
-### Le van peut-il transporter de nombreux bagages avec 6 passagers à bord ?
-
-Oui. Même avec 6 passagers, le coffre du ID Buzz peut contenir **jusqu'à 6 grandes valises** (type valise cabine + soute). Pour les groupes avec un volume de bagages exceptionnel, nous proposons des solutions d'appoint.
-
-### Le véhicule est-il vraiment 100% électrique ?
-
-Absolument. Le Volkswagen ID Buzz est un véhicule **100% électrique** avec une autonomie de plus de 400 km. Vos trajets sont silencieux, sans vibration et totalement respectueux de l'environnement. Aucune émission de CO₂ pendant votre transport.
-
-### Proposez-vous des sièges auto pour enfants ?
-
-Oui, nous fournissons gratuitement des **sièges bébé (groupe 0+), des sièges enfant (groupe 1-2) et des rehausseurs (groupe 3)** sur simple demande lors de la réservation. L'espace généreux de notre van facilite leur installation.
-
-### Quelles zones couvrez-vous sur la Côte d'Azur ?
-
-Nous couvrons **l'intégralité de la Côte d'Azur et de la région PACA** : Nice, Cannes, Monaco, Antibes, Saint-Tropez, Menton, Grasse, Fréjus, Saint-Raphaël, Vence, et toutes les communes intermédiaires. Nous assurons également des transferts longue distance vers Marseille, Aix-en-Provence, Avignon ou l'Italie (Vintimille, San Remo, Gênes).
-
-### Comment sont calculés les prix ?
-
-Nos tarifs sont **fixes et transparents**. Le prix est calculé en fonction de la distance et communiqué avant la réservation. Il n'y a pas de compteur, pas de frais cachés et pas de supplément en cas d'embouteillage ou de retard de vol.
-
----
-
-*Vous cherchez un chauffeur privé avec van 7 places sur la Côte d'Azur ? Contactez ECOFUNDRIVE dès maintenant pour un devis gratuit et personnalisé. Service disponible 24h/24, 7j/7.*
+Consultez la page [Tarifs](/tarifs), puis demandez un devis pour confirmer le prix correspondant à votre trajet.

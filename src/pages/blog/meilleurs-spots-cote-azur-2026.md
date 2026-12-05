@@ -1,60 +1,37 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Les meilleurs spots de la Côte d'Azur à découvrir en 2026"
-excerpt: "Notre sélection des lieux incontournables de la French Riviera : plages secrètes, villages perchés et restaurants étoilés."
+title: "Que visiter sur la Côte d’Azur ? Des idées de lieux à découvrir"
+excerpt: "Quelques repères pour découvrir Nice, Monaco, Cannes et Saint-Tropez, avec des liens vers les offices de tourisme officiels."
 date: "2026-01-02"
+dateModified: "2026-12-05"
 category: "Destinations"
 image: "/assets/img/destinations/destination-nice.webp"
-author: "David Chemla"
 readingTime: 5
 tags: ["Côte d'Azur", "tourisme", "Nice", "Cannes", "Monaco"]
 ---
 
-La Côte d'Azur est une destination mythique qui attire des millions de visiteurs chaque année. Mais au-delà des spots touristiques classiques, cette région regorge de trésors cachés. Voici notre sélection pour 2026.
+La Côte d’Azur réunit des villes, des sites culturels et des paysages de bord de mer. Voici quelques idées de visite à Nice, Monaco, Cannes et Saint-Tropez. Les horaires, accès et conditions peuvent varier selon la saison : vérifiez les informations auprès des offices de tourisme avant de partir.
 
-## Nice : Au-delà de la Promenade des Anglais
+## Nice : vieille ville et panorama
 
-Bien sûr, la Promenade des Anglais est incontournable. Mais Nice offre bien plus :
+La Colline du Château offre un point de vue sur la Baie des Anges, le Vieux-Nice et le port. Le [site de l’Office de Tourisme Nice Côte d’Azur](https://www.explorenicecotedazur.com/culture/parc-de-la-colline-du-chateau/) indique également les informations pratiques du parc.
 
-- **La Colline du Château** : Vue panoramique à 360° sur la baie
-- **Le marché du Cours Saleya** : Fleurs, fruits et socca traditionnelle
-- **Le Vieux Nice** : Ruelles colorées et architecture baroque
-- **La plage de Castel** : Plus tranquille que les plages principales
+Le Vieux-Nice et le Cours Saleya sont d’autres étapes possibles pour une promenade à pied. Consultez les renseignements locaux pour les jours de marché, les accès et les événements en cours.
 
-> "Nice est ma ville de cœur. Je la connais comme ma poche et je prends plaisir à faire découvrir ses secrets à mes clients." – David Chemla
+## Monaco : patrimoine et front de mer
 
-## Monaco : Le luxe à l'état pur
+À Monaco, le Rocher, le port et les lieux culturels de la Principauté peuvent composer une visite selon vos centres d’intérêt. Le site officiel [Visit Monaco](https://www.visitmonaco.com/) fournit des informations pour préparer un séjour et consulter l’actualité locale.
 
-La Principauté ne se résume pas au Casino :
+## Cannes : le Suquet et les îles de Lérins
 
-- **Le Jardin Exotique** : Cactus géants et vue spectaculaire
-- **Le Musée Océanographique** : Fondé par le Prince Albert Ier
-- **Le Rocher** : Palais Princier et vieilles ruelles
-- **Port Hercule** : Yachts impressionnants et ambiance unique
+Le Suquet permet de découvrir le quartier historique de Cannes. Les îles de Lérins constituent une autre idée d’excursion, sous réserve des liaisons maritimes et conditions du jour. Retrouvez les informations touristiques et pratiques sur le site officiel [Cannes France](https://www.cannes-france.com/).
 
-## Cannes : Glamour et authenticité
+## Saint-Tropez : village et golfe
 
-Au-delà de la Croisette et du Palais des Festivals :
+Le centre du village, la Citadelle et les environs du golfe offrent différentes possibilités de promenade. Les déplacements vers les plages et communes voisines nécessitent de vérifier les distances, l’accès et les conditions de circulation. Consultez l’[Office de Tourisme de Saint-Tropez](https://www.sainttropeztourisme.com/fr/) pour les informations à jour.
 
-- **Le Suquet** : L'ancien village de pêcheurs
-- **Les Îles de Lérins** : Navette en bateau, nature préservée
-- **Le Marché Forville** : Produits locaux et ambiance provençale
-- **La plage du Midi** : Moins touristique, très locale
+## Préparer son itinéraire
 
-## Saint-Tropez : Le mythe continue
+Avant de planifier plusieurs étapes, vérifiez les horaires d’ouverture, les réservations nécessaires, les liaisons en bateau et le temps de déplacement. Les conditions varient, notamment pendant les périodes de forte affluence.
 
-Le village le plus célèbre de la Méditerranée :
-
-- **Place des Lices** : Marché mardi et samedi matin
-- **La Citadelle** : Panorama sur le golfe
-- **Pampelonne** : Plages mythiques (Tahiti, Club 55, Nikki Beach)
-- **Ramatuelle** : Village voisin plus calme
-
-## Comment profiter de ces destinations ?
-
-Un véhicule VTC avec chauffeur vous permet de :
-- Visiter plusieurs sites en une journée sans stress
-- Profiter du paysage sans vous soucier de la conduite
-- Recevoir des recommandations personnalisées d'un local
-
-**Réservez votre chauffeur dès maintenant** pour une expérience unique sur la Côte d'Azur !
+Pour organiser un trajet avec ECOFUNDRIVE, indiquez vos adresses et horaires souhaités via le [formulaire de contact](/contact). Consultez les [tarifs](/tarifs) et demandez confirmation des disponibilités avant de réserver.

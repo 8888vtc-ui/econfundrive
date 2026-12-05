@@ -1,11 +1,11 @@
-﻿---
+---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import SectionImageText from '../components/SectionImageText.astro';
 import CategoryCard from '../components/CategoryCard.astro';
 import ServiceSchema from '../components/ServiceSchema.astro';
 
-const title = "VTC Nice – Chauffeur Privé Aéroport & Centre-Ville | ECOFUNDRIVE";
+const title = "VTC Nice | Chauffeur privé aéroport – ECOFUNDRIVE";
 const description = "Chauffeur privé VTC à Nice. Aéroport Nice Côte d'Azur, Vieux-Nice, Promenade des Anglais, hôtels 5 étoiles. Service professionnel 24h/24. Note 5.0/5.";
 const keywords = [
   'VTC Nice',
@@ -30,12 +30,12 @@ const keywords = [
     { name: "Services", url: "/services" },
     { name: "VTC Nice", url: "/vtc-nice" }
   ]}
-  schema={{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quel est le prix d'un VTC de l'aéroport de Nice au centre-ville ?","acceptedAnswer":{"@type":"Answer","text":"Le transfert aéroport Nice → centre-ville coûte environ 35€ en van fun premium. Prix fixe, pas de surprise. Contactez-nous pour un devis précis."}},{"@type":"Question","name":"Comment réserver un VTC à Nice ?","acceptedAnswer":{"@type":"Answer","text":"Réservez via WhatsApp (+33 6 16 55 28 11), notre site web ou par téléphone. Réponse sous 15 minutes, 24h/24."}},{"@type":"Question","name":"Comment reconnaître mon chauffeur à l'aéroport ?","acceptedAnswer":{"@type":"Answer","text":"Votre chauffeur vous attend à la sortie des arrivées avec une pancarte à votre nom. Vous recevez ses coordonnées avant l'atterrissage."}}]}}
+  schema={{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quel est le prix d'un VTC aéroport Nice vers le centre-ville ?","acceptedAnswer":{"@type":"Answer","text":"Les tarifs indicatifs par véhicule sont publiés sur la page Tarifs. Le devis confirme le prix selon l'adresse exacte, le véhicule et les conditions de réservation."}},{"@type":"Question","name":"Comment reconnaître mon chauffeur à l'aéroport ?","acceptedAnswer":{"@type":"Answer","text":"Le chauffeur vous attend à la sortie des arrivées avec une pancarte à votre nom. Ses coordonnées sont communiquées avant votre atterrissage."}},{"@type":"Question","name":"Proposez-vous des VTC longue distance depuis Nice ?","acceptedAnswer":{"@type":"Answer","text":"ECOFUNDRIVE propose des transferts vers Milan, Turin, Gênes, Marseille, Lyon et d'autres destinations sur demande. Contactez-nous pour un devis."}},{"@type":"Question","name":"Puis-je réserver un VTC pour visiter la région ?","acceptedAnswer":{"@type":"Answer","text":"Des mises à disposition de 4 heures, 8 heures ou une journée peuvent être demandées pour visiter la région. Les détails sont confirmés sur devis."}}]}}
 >
   <PageHero 
     title="VTC Nice"
-    subtitle="La capitale de la Côte d'Azur. Chauffeur privé pour aéroport, Promenade des Anglais, Vieux-Nice et hôtels fun premium."
-    backgroundImage="/assets/img/fun-buzz/682131531_10241074812431333_7704841538393990651_n.jpg"
+    subtitle="La capitale de la Côte d'Azur. Chauffeur privé pour aéroport, Promenade des Anglais, Vieux-Nice et palaces 5 étoiles."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
     badge="AÉROPORT NCE • 24/7 • 5.0★"
   />
 
@@ -44,17 +44,17 @@ const keywords = [
     <!-- INTRO -->
     <SectionImageText
       title="Votre Chauffeur Privé à Nice"
-      image="/assets/img/fun-buzz/interieur.jpg"
-      alt="Volkswagen ID Buzz VTC sur la Promenade des Anglais Nice"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Chauffeur VTC Berline Mercedes Classe E Nice"
       imageSide="right"
       ctaText="Réserver mon chauffeur"
-      ctaLink="/reservation"
+      ctaLink="/contact"
     >
       <p class="fade-in-section">
-        Découvrez <strong>Nice</strong>, la perle de la Côte d'Azur, avec ECOFUNDRIVE. Que vous soyez en voyage d'affaires ou en vacances, notre service VTC à Nice vous assure des déplacements fluides, confortables et sans stress.
+        Découvrez <strong>Nice</strong>, la perle de la Côte d'Azur, avec ECOFUNDRIVE. Que vous soyez en voyage d'affaires ou en vacances, notre flotte complète de Berlines et Vans à Nice vous assure des déplacements fluides, confortables et sans stress.
       </p>
       <p class="fade-in-section">
-        De l'<strong>aéroport Nice Côte d'Azur</strong> à la Promenade des Anglais, en passant par le Vieux-Nice et les hôtels fun premium, votre chauffeur privé est disponible <strong>24h/24</strong>.
+        De l'<strong>aéroport Nice Côte d'Azur</strong> à la Promenade des Anglais, en passant par le Vieux-Nice et les palaces de la baie, votre chauffeur privé est disponible <strong>24h/24</strong>.
       </p>
       <ul class="fade-in-section">
         <li>Transferts aéroport Nice (Terminal 1 & 2)</li>
@@ -68,11 +68,11 @@ const keywords = [
     <!-- AIRPORT -->
     <SectionImageText
       title="Transferts Aéroport Nice Côte d'Azur"
-      image="/assets/img/fun-buzz/OIPblan.jpg"
-      alt="Accueil VTC aéroport Nice"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Accueil VTC Van aéroport Nice"
       imageSide="left"
       ctaText="Réserver un transfert"
-      ctaLink="/reservation"
+      ctaLink="/contact"
     >
       <p class="fade-in-section">
         Votre vol arrive ou part de l'<strong>aéroport de Nice</strong> ? Nos chauffeurs sont spécialisés dans les transferts aéroportuaires.
@@ -128,7 +128,7 @@ const keywords = [
           link="/guide-que-faire-a-nice-1-3-jours"
         />
         <CategoryCard
-          image="/assets/img/hero/fun-buzz/2025-Volkswagen-ID.-Buzz_Cabana_Blue-VW-Bus.webp"
+          image="/assets/img/hero/fleet-hero.webp"
           alt="Promenade des Anglais Nice"
           title="🌴 Promenade des Anglais"
           description="L'emblème de Nice ! 7 km de front de mer, chaises bleues, palaces Belle Époque et plages de galets."
@@ -144,23 +144,23 @@ const keywords = [
         <div class="price-grid">
           <div class="price-item">
             <span class="destination">Nice Centre</span>
-            <span class="price">~35€</span>
+            <span class="price">~65€</span>
           </div>
           <div class="price-item">
             <span class="destination">Monaco</span>
-            <span class="price">~80€</span>
+            <span class="price">~120€</span>
           </div>
           <div class="price-item">
             <span class="destination">Cannes</span>
-            <span class="price">~75€</span>
+            <span class="price">~110€</span>
           </div>
           <div class="price-item">
             <span class="destination">Antibes</span>
-            <span class="price">~45€</span>
+            <span class="price">~85€</span>
           </div>
         </div>
-        <p class="price-note">Prix TTC en van fun premium, toutes charges comprises. Devis exact sur demande.</p>
-        <a href="/contact" class="btn-gold">Demander un Devis Précis</a>
+        <p class="price-note">Tarifs indicatifs pour un van, repris de la page Tarifs. Le devis confirme le véhicule et les conditions du trajet.</p>
+        <a href="/tarifs" class="btn-gold">Consulter les tarifs et demander un devis</a>
       </div>
     </section>
 
@@ -171,7 +171,7 @@ const keywords = [
         <div class="faq-item">
           <h3 class="faq-question">Quel est le prix d'un VTC aéroport Nice → centre-ville ?</h3>
           <div class="faq-answer">
-            <p>Le transfert coûte environ <strong>35€ en van fun premium</strong>. Le prix est fixe et connu à l'avance, sans surprise liée au trafic. Contactez-nous pour un devis précis selon votre destination exacte.</p>
+            <p>Les tarifs indicatifs par véhicule sont publiés sur la <a href="/tarifs">page Tarifs</a>. Le devis confirme le prix selon l'adresse exacte, le véhicule et les conditions de réservation.</p>
           </div>
         </div>
         <div class="faq-item">
@@ -201,7 +201,7 @@ const keywords = [
         <h2>Réservez Votre Chauffeur à Nice</h2>
         <p>Service premium, véhicules fun et premium, chauffeurs professionnels. Découvrez la différence ECOFUNDRIVE.</p>
         <div class="cta-buttons">
-          <a href="/reservation" class="btn-gold">Réserver Maintenant</a>
+          <a href="/contact" class="btn-gold">Réserver Maintenant</a>
           <a href="https://wa.me/33616552811" class="btn-outline">WhatsApp Instantané</a>
         </div>
       </div>

@@ -1,5 +1,4 @@
-// Tous les avis clients de Trustindex - E-E-A-T Optimized 2026
-// Témoignages étendus et enrichis pour SEO
+// Témoignages affichés sur le site; consulter Trustindex pour les chiffres à jour.
 
 export interface Review {
   author: string;
@@ -212,23 +211,23 @@ export const allReviews: Review[] = [
   }
 ];
 
-// Agrégation des avis pour Schema.org
+// Instantané de l'évaluation Trustindex affiché dans les éléments de confiance.
 export const aggregateRating = {
   ratingValue: "5.0",
-  reviewCount: "26", // 20 avis affichés + complétive Trustindex
+  reviewCount: "27",
   bestRating: "5",
   worstRating: "1"
 };
 
-// Statistiques pour E-E-A-T
+// Snapshot de la fiche Trustindex; vérifier la source avant de modifier ces chiffres.
 export const reviewStats = {
-  totalReviews: 26,
+  totalReviews: 27,
   averageRating: 5.0,
-  fiveStarReviews: 26,
+  fiveStarReviews: 27,
   fourStarReviews: 0,
   verifiedPlatform: "Trustindex",
   verificationUrl: "https://www.trustindex.io/reviews/ecofundrive.com",
-  lastUpdated: "2026-01-02"
+  lastUpdated: "2026-12-05"
 };
 
 // Avis les plus récents pour affichage sur toutes les pages

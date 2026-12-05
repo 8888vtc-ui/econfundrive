@@ -23,23 +23,19 @@ html {
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
     background: #ffffff;
-    color: #000000;
-    /* PURE BLACK for max readability */
+    color: #0b0d17;
+    /* PURE LUXURY READABILITY */
     line-height: 1.75;
-    /* Luxury spacing */
-    /* text-rendering: optimizeLegibility; - Removed as it causes issues on some androids */
     overflow-x: hidden;
     font-weight: 400;
-    /* Ensure base weight is standard */
 }
 
 p {
     margin-bottom: 1.5rem;
     font-weight: 400;
-    color: #111111;
-    /* Detailed text almost black */
+    color: #1e2438;
 }
 
 h1,
@@ -48,9 +44,33 @@ h3,
 h4,
 h5,
 h6 {
-    color: #000000;
-    font-weight: 600;
-    line-height: 1.3;
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #0b0d17;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+}
+
+.font-serif {
+    font-family: 'Playfair Display', Georgia, serif !important;
+}
+
+.font-sans {
+    font-family: 'Plus Jakarta Sans', -apple-system, sans-serif !important;
+}
+
+/* Lueur dorée subtile pour boutons et accents de prestige */
+.gold-shimmer {
+    background: linear-gradient(90deg, #e5c05b 0%, #fef7dc 50%, #c5a059 100%);
+    background-size: 200% auto;
+    color: #0b0d17;
+    animation: goldShimmerEffect 4s ease infinite;
+}
+
+@keyframes goldShimmerEffect {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
 }
 
 .container {

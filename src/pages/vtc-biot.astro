@@ -4,12 +4,12 @@ import PageHero from '../components/PageHero.astro';
 import SectionImageText from '../components/SectionImageText.astro';
 import CategoryCard from '../components/CategoryCard.astro';
 
-const title = "VTC Biot – Chauffeur Privé Verriers & Marineland | ECOFUNDRIVE";
-const description = "Chauffeur privé VTC à Biot. Village des verriers, Marineland, Sophia Antipolis. Entre Antibes et Nice. Service premium 24/7.";
+const title = "VTC Biot – Chauffeur Privé Village & Sophia Antipolis | ECOFUNDRIVE";
+const description = "Chauffeur privé VTC à Biot pour rejoindre le village, les ateliers de verrerie, le Musée Fernand Léger et Sophia Antipolis.";
 const keywords = [
   'VTC Biot',
   'chauffeur privé Biot',
-  'VTC Marineland',
+  'chauffeur Sophia Antipolis',
   'transfert Antibes Biot',
   'VTC verreries Biot'
 ];
@@ -26,13 +26,13 @@ const keywords = [
     { name: "Services", url: "/services" },
     { name: "VTC Biot", url: "/vtc-biot" }
   ]}
-  schema={{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Proposez-vous des navettes Marineland ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nous assurons les transferts vers Marineland et tous les parcs de la zone."}},{"@type":"Question","name":"Peut-on visiter les verreries ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nous vous déposons à la Verrerie de Biot et dans les ateliers d'art du village."}}]}}
+  schema={{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quels lieux desservez-vous à Biot ?","acceptedAnswer":{"@type":"Answer","text":"Les demandes peuvent concerner le village, les ateliers de verrerie, le Musée Fernand Léger et Sophia Antipolis. Le lieu exact est confirmé lors du devis."}},{"@type":"Question","name":"Peut-on rejoindre les verreries de Biot ?","acceptedAnswer":{"@type":"Answer","text":"Vous pouvez demander un trajet vers les verreries et ateliers de Biot en précisant l'adresse lors de votre réservation."}}]}}
 >
   <PageHero 
     title="VTC Biot"
-    subtitle="Le village des métiers d'art. Verreries légendaires, Marineland et proximité de Sophia Antipolis."
+    subtitle="Le village des métiers d'art, ses verreries et le Musée Fernand Léger, à proximité de Sophia Antipolis."
     backgroundImage="/assets/img/destinations/destination-nice.webp"
-    badge="ARTISANAT • MARINELAND • TECH"
+    badge="ARTISANAT • CULTURE • TECH"
   />
 
   <main id="main-content" class="page-content">
@@ -43,18 +43,18 @@ const keywords = [
       alt="VTC Biot"
       imageSide="right"
       ctaText="Réserver un transfert"
-      ctaLink="/reservation"
+      ctaLink="/contact"
     >
       <p class="fade-in-section">
-        <strong>Biot</strong> est mondialement connu pour son artisanat du <strong>verre bullé</strong> et ses ateliers d'art. En contrebas, le parc <strong>Marineland</strong> attire les familles, tandis que Sophia Antipolis rassemble l'innovation technologique.
+        <strong>Biot</strong> est connu pour son artisanat du <strong>verre bullé</strong> et ses ateliers d'art. Le village, le Musée Fernand Léger et Sophia Antipolis figurent parmi les destinations accessibles depuis le secteur.
       </p>
       <p class="fade-in-section">
         ECOFUNDRIVE s'adapte à tous vos besoins : navettes familiales, transferts business ou excursions touristiques dans ce village provençal authentique.
       </p>
       <div class="distances fade-in-section">
-        <span class="distance-badge">📍 Sophia : 5 min</span>
-        <span class="distance-badge">📍 Antibes : 10 min</span>
-        <span class="distance-badge">📍 Nice : 30 min</span>
+        <span class="distance-badge">📍 Sophia Antipolis</span>
+        <span class="distance-badge">📍 Antibes</span>
+        <span class="distance-badge">📍 Nice</span>
       </div>
     </SectionImageText>
 
@@ -62,7 +62,7 @@ const keywords = [
       <div class="container py-xl fade-in-section">
         <h2 class="section-title text-center mb-xl" style="color: white;">Services à Biot</h2>
         <div class="services-grid">
-          <div class="service-card"><span class="service-icon">🐬</span><h3>Marineland</h3><p>Navettes familiales vers le parc marin. Sièges bébé gratuits.</p></div>
+          <div class="service-card"><span class="service-icon">🏘️</span><h3>Village de Biot</h3><p>Trajets vers le village et ses ateliers d'art sur demande.</p></div>
           <div class="service-card"><span class="service-icon">🏺</span><h3>Verreries</h3><p>Excursions découverte des ateliers de maîtres verriers.</p></div>
           <div class="service-card"><span class="service-icon">💼</span><h3>Sophia Antipolis</h3><p>Liaisons rapides vers le technopôle pour professionnels.</p></div>
           <div class="service-card"><span class="service-icon">🎨</span><h3>Musée Léger</h3><p>Visite du musée national Fernand Léger.</p></div>
@@ -73,9 +73,8 @@ const keywords = [
     <section class="container py-xl fade-in-section">
       <h2 class="section-title text-center mb-xl">Découvrez Biot</h2>
       <div class="grid-3-cols">
-        <CategoryCard image="/assets/img/destinations/destination-nice.webp" alt="Verrerie Biot" title="🏺 La Verrerie" description="Découvrez le secret du verre bullé, tradition locale depuis 1956. Visite des ateliers." link="/reservation" />
-        <CategoryCard image="/assets/img/fun-buzz/OIPblan.jpg" alt="Marineland" title="🐬 Marineland" description="Le plus grand parc marin d'Europe. Spectacles d'orques, dauphins et otaries." link="/reservation" />
-        <CategoryCard image="/assets/img/fun-buzz/interieur.jpg" alt="Musée Fernand Léger" title="🎨 Musée Fernand Léger" description="Collection unique de l'artiste cubiste dans un bâtiment aux mosaïques monumentales." link="/reservation" />
+        <CategoryCard image="/assets/img/destinations/destination-nice.webp" alt="Verrerie Biot" title="🏺 La Verrerie" description="Découvrez le secret du verre bullé, tradition locale depuis 1956. Visite des ateliers." link="/contact" />
+        <CategoryCard image="/assets/img/fun-buzz/interieur.jpg" alt="Musée Fernand Léger" title="🎨 Musée Fernand Léger" description="Collection unique de l'artiste cubiste dans un bâtiment aux mosaïques monumentales." link="/contact" />
       </div>
     </section>
 
@@ -84,7 +83,7 @@ const keywords = [
         <h2>Réservez votre VTC à Biot</h2>
         <p>Famille, culture ou business. Un service adapté à chaque occasion.</p>
         <div class="cta-buttons">
-          <a href="/reservation" class="btn-gold">Réserver</a>
+          <a href="/contact" class="btn-gold">Réserver</a>
           <a href="https://wa.me/33616552811" class="btn-outline">WhatsApp</a>
         </div>
       </div>

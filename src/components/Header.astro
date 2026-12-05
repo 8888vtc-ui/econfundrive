@@ -11,38 +11,75 @@ const { currentPage = "", lang = "fr" } = Astro.props;
 const translations = {
   fr: {
     home: "Accueil",
-    services: "Services",
-    about: "Qui nous sommes",
+    fleet: "Notre Flotte",
+    services: "Nos Services",
+    tours: "Excursions & Tours",
+    pricing: "Tarifs & Devis",
     contact: "Contact",
+    bookNow: "Réserver maintenant",
+    bookMobile: "Devis",
+    mobileFleet: "Flotte",
+    mobileServices: "Services",
+    mobileTours: "Tours",
+    callUs: "06 16 55 28 11",
     whatsapp_label: "WhatsApp",
   },
   en: {
     home: "Home",
+    fleet: "Our Fleet",
     services: "Services",
-    about: "About Us",
+    tours: "Excursions & Tours",
+    pricing: "Rates & Quote",
     contact: "Contact",
+    bookNow: "Book Now",
+    bookMobile: "Quote",
+    mobileFleet: "Fleet",
+    mobileServices: "Services",
+    mobileTours: "Tours",
+    callUs: "+33 6 16 55 28 11",
     whatsapp_label: "WhatsApp",
   },
   it: {
     home: "Home",
+    fleet: "La Nostra Flotta",
     services: "Servizi",
-    about: "Chi Siamo",
+    tours: "Escursioni & Tour",
+    pricing: "Tariffe & Preventivo",
     contact: "Contatti",
+    bookNow: "Prenota ora",
+    bookMobile: "Prenota",
+    mobileFleet: "Flotta",
+    mobileServices: "Servizi",
+    mobileTours: "Tour",
+    callUs: "+33 6 16 55 28 11",
     whatsapp_label: "WhatsApp",
   },
   ru: {
     home: "Главная",
+    fleet: "Наш автопарк",
     services: "Услуги",
-    about: "О нас",
+    tours: "Экскурсии и туры",
+    pricing: "Тарифы",
     contact: "Контакты",
+    bookNow: "Забронировать",
+    bookMobile: "Заказ",
+    mobileFleet: "Авто",
+    mobileServices: "Услуги",
+    mobileTours: "Туры",
+    callUs: "+33 6 16 55 28 11",
     whatsapp_label: "WhatsApp",
   }
 };
 
 const t = translations[lang] || translations.fr;
 
-// Determine Home URL based on language
+// Determine URLs based on language
 const homeUrl = lang === 'fr' ? '/' : `/${lang}/`;
+const fleetUrl = lang === 'fr' ? '/notre-flotte' : `/${lang}/`;
+const servicesUrl = lang === 'fr' ? '/services' : lang === 'en' ? '/en/services' : lang === 'it' ? '/it/servizi' : '/ru/uslugi';
+const toursUrl = lang === 'fr' ? '/excursions-tours' : `/${lang}/`;
+const pricingUrl = lang === 'fr' ? '/tarifs' : `/${lang}/`;
+const contactUrl = lang === 'fr' ? '/contact' : lang === 'en' ? '/en/contact' : lang === 'it' ? '/it/contatto' : '/ru/kontakt';
 ---
 
 <!-- HEADER -->
@@ -54,41 +91,57 @@ const homeUrl = lang === 'fr' ? '/' : `/${lang}/`;
       </a>
     </div>
     
-    
     <!-- Menu Desktop -->
     <nav class="nav-links-desktop" aria-label="Navigation principale">
       <a href={homeUrl} class={currentPage === "index" ? "active" : ""}>{t.home}</a>
-      <a href={lang === 'fr' ? '/services' : lang === 'en' ? '/en/services' : lang === 'it' ? '/it/servizi' : '/ru/uslugi'} class={currentPage === "services" ? "active" : ""}>{t.services}</a>
-      <a href={lang === 'fr' ? '/a-propos' : homeUrl} class={currentPage === "a-propos" ? "active" : ""}>{t.about}</a>
-      <a href={lang === 'fr' ? '/contact' : lang === 'en' ? '/en/contact' : lang === 'it' ? '/it/contatto' : '/ru/kontakt'} class={currentPage === "contact" ? "active" : ""}>{t.contact}</a>
+      <a href={fleetUrl} class={currentPage === "flotte" ? "active" : ""}>{t.fleet}</a>
+      <a href={servicesUrl} class={currentPage === "services" ? "active" : ""}>{t.services}</a>
+      <a href={toursUrl} class={currentPage === "tours" ? "active" : ""}>{t.tours}</a>
+      <a href={pricingUrl} class={currentPage === "tarifs" ? "active" : ""}>{t.pricing}</a>
+      <a href={contactUrl} class={currentPage === "contact" ? "active" : ""}>{t.contact}</a>
     </nav>
-    
-    <!-- Language Switcher -->
-    <div class="lang-switcher">
-      <button class="lang-current" aria-label="Changer de langue" aria-expanded="false">
-        <span class="lang-flag">{lang === 'fr' ? '🇫🇷' : lang === 'en' ? '🇬🇧' : lang === 'it' ? '🇮🇹' : '🇷🇺'}</span>
-        <span class="lang-code">{lang.toUpperCase()}</span>
-        <svg class="lang-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <polyline points="6 9 12 15 18 9"></polyline>
+
+    <!-- Header Actions: Téléphone cliquable + CTA Réserver -->
+    <div class="header-actions">
+      <a href="tel:+33616552811" class="header-phone" aria-label="Appeler ECOFUNDRIVE 24/7">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
         </svg>
-      </button>
-      <div class="lang-dropdown">
-        <a href="/" class={`lang-option ${lang === 'fr' ? 'active' : ''}`}>
-          <span class="lang-flag">🇫🇷</span>
-          <span>Français</span>
-        </a>
-        <a href="/en/" class={`lang-option ${lang === 'en' ? 'active' : ''}`}>
-          <span class="lang-flag">🇬🇧</span>
-          <span>English</span>
-        </a>
-        <a href="/it/" class={`lang-option ${lang === 'it' ? 'active' : ''}`}>
-          <span class="lang-flag">🇮🇹</span>
-          <span>Italiano</span>
-        </a>
-        <a href="/ru/" class={`lang-option ${lang === 'ru' ? 'active' : ''}`}>
-          <span class="lang-flag">🇷🇺</span>
-          <span>Русский</span>
-        </a>
+        <span>{t.callUs}</span>
+      </a>
+
+      <a href={`${contactUrl}#formulaire`} class="btn-header-cta" role="button" aria-label={t.bookNow}>
+        <span class="cta-desktop-label">{t.bookNow}</span>
+        <span class="cta-mobile-label">{t.bookMobile}</span>
+      </a>
+      
+      <!-- Language Switcher -->
+      <div class="lang-switcher">
+        <button class="lang-current" aria-label="Changer de langue" aria-expanded="false">
+          <span class="lang-flag">{lang === 'fr' ? '🇫🇷' : lang === 'en' ? '🇬🇧' : lang === 'it' ? '🇮🇹' : '🇷🇺'}</span>
+          <span class="lang-code">{lang.toUpperCase()}</span>
+          <svg class="lang-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+        <div class="lang-dropdown">
+          <a href="/" class={`lang-option ${lang === 'fr' ? 'active' : ''}`}>
+            <span class="lang-flag">🇫🇷</span>
+            <span>Français</span>
+          </a>
+          <a href="/en/" class={`lang-option ${lang === 'en' ? 'active' : ''}`}>
+            <span class="lang-flag">🇬🇧</span>
+            <span>English</span>
+          </a>
+          <a href="/it/" class={`lang-option ${lang === 'it' ? 'active' : ''}`}>
+            <span class="lang-flag">🇮🇹</span>
+            <span>Italiano</span>
+          </a>
+          <a href="/ru/" class={`lang-option ${lang === 'ru' ? 'active' : ''}`}>
+            <span class="lang-flag">🇷🇺</span>
+            <span>Русский</span>
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -96,7 +149,7 @@ const homeUrl = lang === 'fr' ? '/' : `/${lang}/`;
 
 <!-- WhatsApp FIXE en haut (mobile) - Toujours visible au scroll -->
 <a 
-  href="https://wa.me/33616552811?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20VTC"
+  href="https://wa.me/33616552811?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20VTC%20(Berline%20ou%20Van)"
   class="whatsapp-fixed-top"
   aria-label="Contacter par WhatsApp"
   target="_blank"
@@ -117,16 +170,30 @@ const homeUrl = lang === 'fr' ? '/' : `/${lang}/`;
     </svg>
     <span>{t.home}</span>
   </a>
-  <a href="/services" class={`bottom-nav-item ${currentPage === "services" ? "active" : ""}`}>
+  <a href={fleetUrl} class={`bottom-nav-item ${currentPage === "flotte" ? "active" : ""}`}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+    </svg>
+    <span>{t.mobileFleet}</span>
+  </a>
+  <a href={servicesUrl} class={`bottom-nav-item ${currentPage === "services" ? "active" : ""}`}>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
       <rect x="3" y="3" width="7" height="7"></rect>
       <rect x="14" y="3" width="7" height="7"></rect>
       <rect x="14" y="14" width="7" height="7"></rect>
       <rect x="3" y="14" width="7" height="7"></rect>
     </svg>
-    <span>{t.services}</span>
+    <span>{t.mobileServices}</span>
   </a>
-  <a href="/contact" class={`bottom-nav-item ${currentPage === "contact" ? "active" : ""}`}>
+  <a href={toursUrl} class={`bottom-nav-item ${currentPage === "tours" ? "active" : ""}`}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="10"></circle>
+      <polygon points="12 8 8 12 12 16 16 12 12 8"></polygon>
+    </svg>
+    <span>{t.mobileTours}</span>
+  </a>
+  <a href={contactUrl} class={`bottom-nav-item ${currentPage === "contact" ? "active" : ""}`}>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
       <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
     </svg>

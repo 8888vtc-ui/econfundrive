@@ -15,16 +15,7 @@ const schema = {
   "name": name,
   "description": description,
   "provider": {
-    "@type": "LocalBusiness",
-    "name": "ECOFUNDRIVE",
-    "image": "https://www.ecofundrive.com/assets/img/hero/id-buzz-blue-1.jpg",
-    "telephone": "+33616552811",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Villeneuve-Loubet",
-      "postalCode": "06270",
-      "addressCountry": "FR"
-    }
+    "@id": "https://www.ecofundrive.com/#localbusiness"
   },
   "areaServed": {
     "@type": "City",
@@ -32,14 +23,7 @@ const schema = {
   },
   "url": `https://www.ecofundrive.com${url}`,
   "image": `https://www.ecofundrive.com${image}`,
-  "serviceType": "Transport de personnes VTC",
-  "offers": {
-    "@type": "Offer",
-    "priceCurrency": "EUR",
-    "price": "50.00",
-    "priceValidUntil": "2026-12-31",
-    "availability": "https://schema.org/InStock"
-  }
+  "serviceType": "Transport de personnes VTC"
 };
 ---
 

@@ -1,249 +1,768 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import HeroBanner from '../components/HeroBanner.astro';
-import CategoryCard from '../components/CategoryCard.astro';
-import OptimizedImage from '../components/OptimizedImage.astro';
-import SectionImageText from '../components/SectionImageText.astro';
+import OnboardExperienceConfigurator from '../components/OnboardExperienceConfigurator.astro';
+import { reviewStats, featuredReviews } from '../data/reviews';
 
-const title = "ECOFUNDRIVE – Chauffeur Privé VTC en Van VW ID Buzz (7 Places) Côte d'Azur";
-const description = "Chauffeur privé VTC sur la Côte d'Azur. Découvrez notre Van VW ID Buzz Bleu 100% électrique (7 places). Idéal pour transferts aéroport, groupes & familles.";
+const title = "VTC Côte d'Azur | Chauffeur privé premium – ECOFUNDRIVE";
+const description = "Compagnie de transport VTC haut de gamme sur la Côte d'Azur. Flotte complète de berlines exécutives et vans spacieux (7-8 places). Transferts aéroports, congrès et tours touristiques privés 24/7.";
 const keywords = [
-  'chauffeur privé VTC Van',
-  'VTC ID Buzz Nice',
-  'VTC 7 places Côte d\'Azur',
-  'transfert aéroport Nice groupe',
-  'Van électrique avec chauffeur',
-  "chauffeur Côte d\'Azur",
-  'VTC Saint-Tropez minibus',
-  'transport premium 7 personnes',
-  'VTC famille Nice',
-  'mise à disposition chauffeur van',
-  'transfert aéroport Cannes groupe',
-  'VTC longue distance confort',
-  'minibus événement',
-  'VTC mariage van',
-  "circuit touristique groupe Côte d\'Azur"
+  'compagnie VTC Côte d\'Azur',
+  'flotte VTC Nice',
+  'chauffeur privé Berline Mercedes',
+  'VTC Van 7 8 places Nice',
+  'transfert aéroport Nice Berline Van',
+  'excursion VTC Côte d\'Azur',
+  'tour privé Monaco Cannes Nice',
+  'mise à disposition chauffeur VTC',
+  'VTC séminaire congrès Cannes',
+  'chauffeur privé longue distance PACA'
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "TaxiService",
+  "@id": "https://www.ecofundrive.com/#localbusiness",
+  "name": "ECOFUNDRIVE",
+  "url": "https://www.ecofundrive.com",
+  "telephone": "+33616552811",
+  "areaServed": [
+    "Nice", "Cannes", "Monaco", "Antibes", "Saint-Tropez", "Menton", "Èze", "Provence-Alpes-Côte d'Azur"
+  ],
+  "description": description,
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services VTC et Tours Privés",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Catégorie Berline (Confort & Affaires)",
+          "description": "Transport individuel et d'affaires jusqu'à 3 passagers en berline haut de gamme."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Catégorie Van (Groupe & Famille)",
+          "description": "Transport de groupe jusqu'à 7-8 passagers et bagages volumineux en van de prestige."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Excursions & Tours Touristiques Privés",
+          "description": "Circuits découverte, gastronomie, vignobles et routes panoramiques sur la Côte d'Azur."
+        }
+      }
+    ]
+  }
+};
 ---
 
-<BaseLayout title={title}
+<BaseLayout 
+  title={title}
   description={description}
   currentPage="index"
   canonical="/"
-  heroImage="/assets/img/fun-buzz/2025-Volkswagen-ID.-Buzz_Cabana_Blue-VW-Bus.webp"
-
-  schema={{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Combien de passagers pouvez-vous transporter ?","acceptedAnswer":{"@type":"Answer","text":"Notre nouveau Van Volkswagen ID Buzz est conçu pour transporter confortablement jusqu'à 7 passagers avec leurs bagages, ce qui est idéal pour les familles ou les groupes d'amis."}},{"@type":"Question","name":"Vos véhicules sont-ils écologiques ?","acceptedAnswer":{"@type":"Answer","text":"Oui absolument, l'ID Buzz est un véhicule 100% électrique. Vous voyagez dans un van spacieux, silencieux et sans émissions de CO2."}},{"@type":"Question","name":"Puis-je demander un siège enfant ou bébé ?","acceptedAnswer":{"@type":"Answer","text":"Bien sûr, l'espace généreux de notre van ID Buzz permet d'installer facilement des sièges enfants et bébés sur simple demande préalable."}}]}}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+  heroImageMobile="/assets/img/hero/fleet-hero-mobile.webp"
+  keywords={keywords}
+  schema={schema}
 >
-  <HeroBanner
-    image="/assets/img/fun-buzz/2025-Volkswagen-ID.-Buzz_Cabana_Blue-VW-Bus.webp"
-    alt="Notre nouveau Van VW ID Buzz fun et coloré 7 places sur la Côte d'Azur"
-    title="Votre Chauffeur Privé en Van ID Buzz sur la Côte d'Azur"
-    subtitle="Voyagez en tribu ! Jusqu'à 7 places dans notre tout nouveau Volkswagen ID Buzz 100% électrique. Couleurs fun, espace, style et bonne humeur."
-    ctaText="Réserver votre Van"
-    ctaLink="/reservation"
-  />
+  <!-- ============================================================
+       B. SECTION HÉRO AVEC FLOTTE & MODULE DE RÉSERVATION RAPIDE
+       ============================================================ -->
+  <section class="hero-banner-luxury" role="banner" aria-label="Bannière d'accueil ECOFUNDRIVE">
+    <div class="hero-image-container" aria-hidden="true">
+      <picture>
+        <source
+          media="(max-width: 768px)"
+          srcset="/assets/img/hero/fleet-hero-mobile.webp"
+          type="image/webp"
+        />
+        <img
+          src="/assets/img/hero/fleet-hero.webp"
+          alt=""
+          width="1376"
+          height="768"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+          class="hero-background-image"
+        />
+      </picture>
+      <div class="hero-luxury-overlay"></div>
+    </div>
+
+    <div class="hero-luxury-content">
+      <div class="hero-badge-prestige">
+        <span>⭐ Compagnie de Transport Privé Haut de Gamme • 24/7</span>
+      </div>
+
+      <h1 class="hero-luxury-title">
+        VTC Côte d’Azur : <span class="text-gold">chauffeur privé sur mesure</span>
+      </h1>
+
+      <p class="hero-luxury-subtitle">
+        Transferts aéroports et gares, déplacements privés et circuits touristiques en berline ou en van, avec des chauffeurs professionnels disponibles 24h/24 et 7j/7.
+      </p>
+
+      <!-- MODULE DE RÉSERVATION RAPIDE INTÉGRÉ AU HÉRO -->
+      <div class="hero-booking-widget" id="reserver">
+        <div class="widget-header-row">
+          <div class="widget-title">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e5c05b" stroke-width="2">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+            <span>Estimez votre trajet & réservez instantanément</span>
+          </div>
+          <span class="widget-subtitle">Tarif fixe garanti • Chauffeur dédié • Zéro surprise</span>
+        </div>
+
+        <form id="hero-quick-form" class="widget-form-grid" onsubmit="event.preventDefault(); submitHeroBooking();">
+          <!-- Lieu de départ -->
+          <div class="widget-field">
+            <label for="hero-depart">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5"><circle cx="12" cy="12" r="10"/></svg>
+              Lieu de prise en charge
+            </label>
+            <input 
+              type="text" 
+              id="hero-depart" 
+              name="depart" 
+              placeholder="Ex: Aéroport Nice Côte d'Azur" 
+              required 
+              class="widget-input"
+            />
+          </div>
+
+          <!-- Destination -->
+          <div class="widget-field">
+            <label for="hero-dest">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Destination / Lieu
+            </label>
+            <input 
+              type="text" 
+              id="hero-dest" 
+              name="destination" 
+              placeholder="Ex: Cannes, Monaco, St-Tropez..." 
+              required 
+              class="widget-input"
+            />
+          </div>
+
+          <!-- Date & Heure -->
+          <div class="widget-field">
+            <label for="hero-datetime">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e5c05b" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Date du trajet
+            </label>
+            <input 
+              type="date" 
+              id="hero-date" 
+              name="date" 
+              required 
+              class="widget-input"
+            />
+          </div>
+
+          <!-- Choix du véhicule & Passagers -->
+          <div class="widget-field">
+            <label for="hero-vehicule">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00a3ff" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Véhicule souhaité
+            </label>
+            <select id="hero-vehicule" name="vehicule" class="widget-input widget-select">
+              <option value="Berline">Berline (1 à 3 pers. • 3 bagages)</option>
+              <option value="Van">Van Prestige (4 à 8 pers. • 8 bagages)</option>
+              <option value="Flotte">Plusieurs véhicules (Flotte congrès / groupe)</option>
+              <option value="Tour">Tour Touristique Privé</option>
+            </select>
+          </div>
+
+          <!-- Bouton de validation -->
+          <div class="widget-field">
+            <label style="opacity: 0;">Valider</label>
+            <button type="submit" class="widget-btn-submit">
+              <span>Estimer & Réserver</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </form>
+
+        <!-- Raccourcis rapides -->
+        <div class="widget-quick-dest">
+          <span>Destinations fréquentes :</span>
+          <button type="button" class="widget-dest-pill" onclick="quickFillDest('Aéroport Nice Côte d\'Azur (NCE)')">✈️ Aéroport Nice</button>
+          <button type="button" class="widget-dest-pill" onclick="quickFillDest('Monaco Monte-Carlo')">🎰 Monaco</button>
+          <button type="button" class="widget-dest-pill" onclick="quickFillDest('Cannes - La Croisette / Palais des Festivals')">🎬 Cannes</button>
+          <button type="button" class="widget-dest-pill" onclick="quickFillDest('Saint-Tropez')">⛵ Saint-Tropez</button>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <main id="main-content">
-    <SectionImageText
-      title="Découvrez Nos VW ID Buzz Fun et Sympas"
-      image="/assets/img/fun-buzz/DB2022AU00771_web_1600.jpg"
-      alt="Van Volkswagen ID Buzz de toutes les couleurs fun"
-      imageSide="left"
-      ctaText="Découvrir notre flotte"
-      ctaLink="/a-propos"
-    >
-      <p class="lead fade-in-section">{description}</p>
-      <p class="fade-in-section">
-        ECOFUNDRIVE réinvente le transport sur la French Riviera avec sa flotte de <strong>Volkswagen ID Buzz de couleurs vives et funs</strong>. Véritable icône moderne, ce van 100% électrique allie un design néo-rétro irrésistible à un espace intérieur exceptionnel pouvant accueillir <strong>jusqu'à 7 passagers</strong> et leurs bagages.
-      </p>
-      <p class="fade-in-section">
-        Fini les compromis entre l'espace, le style et l'écologie ! Que vous soyez une famille nombreuse arrivant à l'aéroport de Nice, un groupe d'amis en route pour une soirée à Monaco, ou des professionnels recherchant un transport prestigieux, décalé et différent, nos ID Buzz colorés vous feront vivre une expérience inoubliable, dans la bonne humeur et le silence royal de l'électrique.
-      </p>
-    </SectionImageText>
+    
+    <!-- ============================================================
+         C. SECTION "NOTRE FLOTTE DE VÉHICULES" (MISE EN AVANT MAJEURE)
+         ============================================================ -->
+    <section class="section-fleet-luxury" id="flotte">
+      <div class="container">
+        <div class="section-title-wrap fade-in-section">
+          <span class="section-kicker">Excellence & Polyvalence</span>
+          <h2 class="section-main-heading">Notre Flotte de Véhicules de Prestige</h2>
+          <p class="section-main-subtitle">
+            Que vous voyagiez seul pour affaires, en couple pour une escapade ou en groupe avec de multiples bagages, notre compagnie met à votre disposition une flotte complète, récente et minutieusement entretenue.
+          </p>
+        </div>
 
+        <div class="fleet-showcase-grid">
+          
+          <!-- CARTE 1 : CATÉGORIE BERLINE -->
+          <article class="fleet-card-luxury fade-in-section">
+            <div class="fleet-image-wrap">
+              <img 
+                src="/assets/img/fleet/berline-mercedes-classe-e.webp" 
+                alt="Berline Mercedes Classe E noire avec chauffeur privé VTC sur la Côte d'Azur" 
+                width="720"
+                height="405"
+                loading="lazy"
+              />
+              <span class="fleet-badge-floating">Confort & Affaires</span>
+            </div>
+            <div class="fleet-content-wrap">
+              <span style="font-size:0.78rem; letter-spacing:0.15em; color:#e5c05b; text-transform:uppercase; font-weight:700; display:block; margin-bottom:0.35rem;">ECOFUNDRIVE Executive Line</span>
+              <h3 class="fleet-card-title">Catégorie Berline d'Affaires</h3>
+              <span class="fleet-model-tag">Mercedes-Benz Classe E ou équivalent</span>
+
+              <div class="fleet-specs-bar">
+                <div class="fleet-spec-item" title="Nombre de passagers">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  <span>1 à 3 passagers</span>
+                </div>
+                <div class="fleet-spec-item" title="Capacité bagages">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 7V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v3"/></svg>
+                  <span>3 bagages</span>
+                </div>
+              </div>
+
+              <p class="fleet-card-desc">
+                Idéale pour vos rendez-vous professionnels, transferts individuels et déplacements urbains tout confort. Une berline noire sobre et élégante, assurant une discrétion absolue et une conduite tout en douceur.
+              </p>
+
+              <div class="fleet-perks-title">Équipements à bord :</div>
+              <ul class="fleet-perks-list">
+                <li><span>❄️</span> Climatisation bi-zone</li>
+                <li><span>📶</span> Wi-Fi haut débit</li>
+                <li><span>🔋</span> Chargeurs smartphones</li>
+                <li><span>💧</span> Bouteilles d'eau fraîches</li>
+              </ul>
+
+              <div class="fleet-card-cta-row">
+                <a href="/contact?vehicule=berline#formulaire" class="btn-gold" style="width:100%;">Réserver une Berline</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARTE 2 : CATÉGORIE VAN -->
+          <article class="fleet-card-luxury fade-in-section">
+            <div class="fleet-image-wrap">
+              <img 
+                src="/assets/img/fleet/van-mercedes-classe-v.webp" 
+                alt="Van Mercedes Classe V noir spacieux avec salon cuir et vitres teintées pour transport groupe VTC" 
+                width="720"
+                height="405"
+                loading="lazy"
+              />
+              <span class="fleet-badge-floating">Groupe & Famille</span>
+            </div>
+            <div class="fleet-content-wrap">
+              <span style="font-size:0.78rem; letter-spacing:0.15em; color:#e5c05b; text-transform:uppercase; font-weight:700; display:block; margin-bottom:0.35rem;">ECOFUNDRIVE Prestige Van Collection</span>
+              <h3 class="fleet-card-title">Catégorie Van VIP</h3>
+              <span class="fleet-model-tag">Mercedes-Benz Classe V ou équivalent</span>
+
+              <div class="fleet-specs-bar">
+                <div class="fleet-spec-item" title="Nombre de passagers">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  <span>Jusqu'à 7 ou 8 passagers</span>
+                </div>
+                <div class="fleet-spec-item" title="Capacité bagages">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 7V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v3"/></svg>
+                  <span>7 à 8 bagages</span>
+                </div>
+              </div>
+
+              <p class="fleet-card-desc">
+                Parfait pour les familles, les groupes d'amis, les déplacements d'affaires en équipe ou les bagages volumineux (ski, golf, tournages). Portes latérales coulissantes et espace généreux pour voyager ensemble sans contrainte.
+              </p>
+
+              <div class="fleet-perks-title">Équipements à bord :</div>
+              <ul class="fleet-perks-list">
+                <li><span>🛋️</span> Salon modulable face-à-face</li>
+                <li><span>🧳</span> Grand volume de coffre</li>
+                <li><span>❄️</span> Climatisation arrière dédiée</li>
+                <li><span>🥤</span> Rafraîchissements & Wi-Fi</li>
+              </ul>
+
+              <div class="fleet-card-cta-row">
+                <a href="/contact?vehicule=van#formulaire" class="btn-gold" style="width:100%;">Réserver un Van</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE IMMERSIF : L'EXPÉRIENCE SUR-MESURE À BORD -->
+    <OnboardExperienceConfigurator />
+
+    <!-- ============================================================
+         D. SECTION "NOS SERVICES" (GRILLE DE 4 CARTES DÉDIÉES)
+         ============================================================ -->
+    <section class="container py-xl fade-in-section" id="services">
+      <div class="section-title-wrap">
+        <span class="section-kicker">Chauffeur Privé Sur Mesure</span>
+        <h2 class="section-main-heading">Nos Prestations de Transport VTC</h2>
+        <p class="section-main-subtitle">
+          Un accompagnement premium 24h/24 pour tous vos déplacements professionnels, touristiques ou personnels sur la French Riviera.
+        </p>
+      </div>
+
+      <div class="services-luxury-grid">
+        
+        <!-- Service 1 : Aéroports & Gares -->
+        <article class="service-card-luxury">
+          <div class="service-card-img-wrap">
+            <img 
+              src="/assets/img/hero/hero-aeroport-nice.webp" 
+              alt="Transfert aéroport Nice Côte d'Azur en VTC Berline ou Van" 
+              width="400"
+              height="250"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon-luxury">✈️</span>
+            <h3 class="service-card-title">Transferts Aéroports & Gares</h3>
+            <p class="service-card-text">
+              Accueil personnalisé avec pancarte nominative en sortie de terminal, suivi en direct de vos vols et trains pour gérer les retards sans surcoût, et prise en charge complète de vos bagages.
+            </p>
+            <a href="/services#transferts" class="service-card-link">En savoir plus →</a>
+          </div>
+        </article>
+
+        <!-- Service 2 : Déplacements Pro & Événements -->
+        <article class="service-card-luxury">
+          <div class="service-card-img-wrap">
+            <img 
+              src="/assets/img/hero/hero-business.webp" 
+              alt="Transport professionnel VTC congrès Cannes et séminaires Monaco" 
+              width="400"
+              height="250"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon-luxury">💼</span>
+            <h3 class="service-card-title">Professionnels & Événements</h3>
+            <p class="service-card-text">
+              Mise à disposition simultanée de plusieurs berlines et vans pour séminaires d'entreprise, congrès à Cannes (MIPIM, Cannes Lions), Grand Prix de Monaco, mariages et soirées de prestige.
+            </p>
+            <a href="/services#business" class="service-card-link">Nos solutions pro →</a>
+          </div>
+        </article>
+
+        <!-- Service 3 : Trajets Toutes Distances -->
+        <article class="service-card-luxury">
+          <div class="service-card-img-wrap">
+            <img 
+              src="/assets/img/about/vehicule-premium.webp" 
+              alt="Chauffeur privé longue distance Nice Paris Italie Provence" 
+              width="400"
+              height="250"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon-luxury">🛣️</span>
+            <h3 class="service-card-title">Trajets Toutes Distances</h3>
+            <p class="service-card-text">
+              Liaisons interurbaines et nationales en toute sérénité : Côte d'Azur, Provence, Italie (Milan, Sanremo, Gênes) ou stations alpines (Courchevel, Isola 2000). Tarif forfaitaire fixe connu à l'avance.
+            </p>
+            <a href="/transferts-longue-distance-paca" class="service-card-link">Voir les liaisons →</a>
+          </div>
+        </article>
+
+        <!-- Service 4 : Mise à Disposition -->
+        <article class="service-card-luxury">
+          <div class="service-card-img-wrap">
+            <img 
+              src="/assets/img/services/service-mise-disposition.webp" 
+              alt="Mise à disposition chauffeur privé à l'heure ou journée Nice Monaco Cannes" 
+              width="400"
+              height="250"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon-luxury">⏱️</span>
+            <h3 class="service-card-title">Mise à Disposition (Heure / Journée)</h3>
+            <p class="service-card-text">
+              Un chauffeur privé et son véhicule dédiés exclusivement à votre emploi du temps. Enchaînez vos rendez-vous, virées shopping et sorties gastronomiques avec une totale liberté horaire.
+            </p>
+            <a href="/services#disposition" class="service-card-link">Réserver un chauffeur dédié →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         E. SECTION "EXCURSIONS & TOURS TOURISTIQUES" (NOUVEAUTÉ CLÉ)
+         ============================================================ -->
+    <section class="section-tours-luxury" id="tours">
+      <div class="container">
+        <div class="section-title-wrap fade-in-section">
+          <span class="section-kicker" style="color: #e5c05b;">ECOFUNDRIVE RIVIERA SIGNATURE TOURS</span>
+          <h2 class="section-main-heading" style="color: #ffffff;">Découvrez la Région avec nos Tours Privés</h2>
+          <p class="section-main-subtitle" style="color: #cbd5e1;">
+            Circuits touristiques sur mesure à la demi-journée ou à la journée complète. Profitez des panoramas inoubliables de la Côte d'Azur et de la Provence, confortablement installé en Berline (couple/solo) ou en Van (famille/groupe) avec chauffeur bilingue attentionné.
+          </p>
+        </div>
+
+        <div class="tours-grid-luxury">
+          
+          <!-- TOUR 1 : PATRIMOINE MONACO & NICE -->
+          <article class="tour-card-luxury fade-in-section">
+            <div class="tour-image-wrap">
+              <img 
+                src="/assets/img/tours/tour-patrimoine-monaco.webp" 
+                alt="Excursion touristique privée VTC à Monaco Monte-Carlo et village médiéval d'Èze" 
+                width="640"
+                height="400"
+                loading="lazy"
+              />
+              <span class="tour-duration-badge">Demi-journée (4h) ou Journée</span>
+            </div>
+            <div class="tour-content-wrap">
+              <h3 class="tour-card-title">Tour Découverte & Patrimoine</h3>
+              <p class="tour-card-desc">
+                Visite des lieux emblématiques de la Riviera : Nice, la Promenade des Anglais, le village perché médiéval d'Èze et la Principauté de Monaco (Palais Princier, Casino de Monte-Carlo). Sans contrainte de stationnement ni de stress.
+              </p>
+              <ul class="tour-highlights-list">
+                <li><span>📍</span> Itinéraire : Nice → Èze Village → Monaco</li>
+                <li><span>🚘</span> Au choix : Berline romantique ou Van famille</li>
+                <li><span>📸</span> Arrêts photos aux plus beaux belvédères</li>
+              </ul>
+              <a href="/contact?tour=Decouverte-Patrimoine-Monaco#formulaire" class="tour-card-btn">
+                <span>Demander un programme sur mesure</span>
+                <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TOUR 2 : GASTRONOMIE & VIGNOBLES -->
+          <article class="tour-card-luxury fade-in-section">
+            <div class="tour-image-wrap">
+              <img 
+                src="/assets/img/tours/tour-vignoble-gastronomie.webp" 
+                alt="Circuit oenologique et gastronomique privé en van VTC dans les vignobles de Provence" 
+                width="640"
+                height="400"
+                loading="lazy"
+              />
+              <span class="tour-duration-badge">Journée complète (7h - 8h)</span>
+            </div>
+            <div class="tour-content-wrap">
+              <h3 class="tour-card-title">Tour Gastronomie & Vignobles</h3>
+              <p class="tour-card-desc">
+                Parcours dégustation au cœur des plus prestigieux domaines viticoles de Bellet et de Provence. Visite de caves privées, dégustation de vins et arrêt dans des tables gourmandes réputées avec votre chauffeur dédié en toute sécurité.
+              </p>
+              <ul class="tour-highlights-list">
+                <li><span>📍</span> Itinéraire : Vignobles de Bellet & arrière-pays provençal</li>
+                <li><span>🍷</span> Dégustations sécurisées avec chauffeur sobre</li>
+                <li><span>🍽️</span> Recommandations de restaurants d'exception</li>
+              </ul>
+              <a href="/contact?tour=Gastronomie-Vignobles-Provence#formulaire" class="tour-card-btn">
+                <span>Demander un programme sur mesure</span>
+                <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TOUR 3 : PANORAMIQUE & NATURE -->
+          <article class="tour-card-luxury fade-in-section">
+            <div class="tour-image-wrap">
+              <img 
+                src="/assets/img/tours/tour-panoramique-corniche.webp" 
+                alt="Tour panoramique des Corniches et vue plongeante sur la Méditerranée en VTC" 
+                width="640"
+                height="400"
+                loading="lazy"
+              />
+              <span class="tour-duration-badge">Journée (6h - 8h)</span>
+            </div>
+            <div class="tour-content-wrap">
+              <h3 class="tour-card-title">Tour Panoramique & Nature</h3>
+              <p class="tour-card-desc">
+                Escapade spectaculaire sur les plus belles routes touristiques du monde : les Trois Corniches surplombant la Grande Bleue, Saint-Jean-Cap-Ferrat, Villefranche-sur-Mer et les gorges spectaculaires du Loup avec Saint-Paul-de-Vence.
+              </p>
+              <ul class="tour-highlights-list">
+                <li><span>📍</span> Itinéraire : Les Corniches, Cap Ferrat, Saint-Paul-de-Vence</li>
+                <li><span>🌊</span> Vues plongeantes uniques sur la mer</li>
+                <li><span>⏱️</span> Rythme 100% personnalisé selon vos envies</li>
+              </ul>
+              <a href="/contact?tour=Panoramique-Nature-Corniches#formulaire" class="tour-card-btn">
+                <span>Demander un programme sur mesure</span>
+                <span>→</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         F. SECTION ENGAGEMENTS & RASSURANCE
+         ============================================================ -->
+    <section class="section-commitments fade-in-section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-kicker">La Garantie Sérénité</span>
+          <h2 class="section-main-heading">Nos Engagements d'Excellence</h2>
+          <p class="section-main-subtitle">
+            Chaque trajet avec ECOFUNDRIVE reflète notre engagement indéfectible envers la ponctualité, le confort et la satisfaction totale de nos passagers.
+          </p>
+        </div>
+
+        <div class="commitments-grid-luxury">
+          
+          <div class="commitment-item-luxury">
+            <div class="commitment-icon-wrap">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+            <h3 class="commitment-title">Flotte Récente & Entretenue</h3>
+            <p class="commitment-desc">
+              Véhicules de moins de 3 ans, contrôlés et nettoyés méticuleusement avant chaque mission pour un confort et une hygiène irréprochables.
+            </p>
+          </div>
+
+          <div class="commitment-item-luxury">
+            <div class="commitment-icon-wrap">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            </div>
+            <h3 class="commitment-title">Chauffeurs Professionnels</h3>
+            <p class="commitment-desc">
+              Ponctualité rigoureuse, discrétion absolue, présentation soignée en costume et parfaite maîtrise des itinéraires régionaux.
+            </p>
+          </div>
+
+          <div class="commitment-item-luxury">
+            <div class="commitment-icon-wrap">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+            </div>
+            <h3 class="commitment-title">Tarifs Fixes & Transparents</h3>
+            <p class="commitment-desc">
+              Prix convenu à la réservation, incluant péages, carburant, attente à l'aéroport et bagages. Aucune mauvaise surprise à l'arrivée.
+            </p>
+          </div>
+
+          <div class="commitment-item-luxury">
+            <div class="commitment-icon-wrap">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+            </div>
+            <h3 class="commitment-title">Paiement Sécurisé à Bord</h3>
+            <p class="commitment-desc">
+              Règlement facile à bord par Carte Bancaire, Visa, Mastercard, American Express, espèces ou virement bancaire pour les professionnels.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNIÈRE DE CONVERSION CTA RAPIDE -->
     <section class="container py-xl fade-in-section">
-      <h2 class="text-center mb-lg">Nos Services Sur Mesure en Van</h2>
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 24px; padding: 3.5rem 2rem; text-align: center; border: 1px solid rgba(229,192,91,0.35); box-shadow: 0 25px 60px rgba(0,0,0,0.25);">
+        <h2 style="color: #ffffff; font-size: 2.2rem; font-weight: 800; margin-bottom: 1rem;">
+          Besoin d'un transport immédiat ou d'un devis groupe ?
+        </h2>
+        <p style="color: #cbd5e1; font-size: 1.15rem; max-width: 720px; margin: 0 auto 2rem; line-height: 1.6;">
+          Notre équipe vous répond en moins de 15 minutes pour vous proposer le véhicule le plus adapté (Berline ou Van) au meilleur tarif.
+        </p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/contact#formulaire" class="btn-gold">Réserver en ligne</a>
+          <a href="https://wa.me/33616552811?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20VTC%20(Berline%20ou%20Van)" class="btn-gold-outline" target="_blank" rel="noopener noreferrer">
+            💬 WhatsApp 24/7
+          </a>
+          <a href="tel:+33616552811" class="btn-gold-outline">
+            📞 06 16 55 28 11
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         AVIS CLIENTS & RASSURANCE
+         ============================================================ -->
+    <section class="container py-xl fade-in-section">
+      <div class="section-title-wrap">
+        <span class="section-kicker">Retours d'Expérience</span>
+        <h2 class="section-main-heading">Ils Nous Font Confiance</h2>
+        <p class="section-main-subtitle">
+          Note affichée par Trustindex : <strong>{reviewStats.averageRating}/5 sur {reviewStats.totalReviews} avis.</strong>
+        </p>
+      </div>
+
       <div class="grid-3-cols">
-        <CategoryCard
-          image="/assets/img/fun-buzz/OIPblan.jpg"
-          alt="Transfert aéroport Nice en Van Fun"
-          title="Transferts Aéroports pour Groupes"
-          description="L'espace bagages généreux de l'ID Buzz est parfait pour accueillir les valises de toute la famille à votre arrivée à l'Aéroport de Nice ou Cannes."
-          link="/services#transferts"
-        />
-        <CategoryCard
-          image="/assets/img/fun-buzz/OIPblack.jpg"
-          alt="Chauffeur VTC Business Van ID Buzz noir"
-          title="Séminaires & Business"
-          description="Transportez vos équipes ensemble (jusqu'à 7 collaborateurs) pour vos congrès, salons professionnels ou team-buildings sur la Côte d'Azur."
-          link="/services#business"
-        />
-        <CategoryCard
-          image="/assets/img/fun-buzz/OIPhh.jpg"
-          alt="Mise à disposition chauffeur privé Van coloré"
-          title="Mise à Disposition"
-          description="Votre chauffeur et son van à disposition pour la journée : virée shopping, tournois de golf ou événements sportifs entre amis."
-          link="/services#disposition"
-        />
-        <CategoryCard
-          image="/assets/img/fun-buzz/OIP.jpg"
-          alt="VTC événements mariages navette fun"
-          title="Mariages & Événements"
-          description="Une navette chic, originale et silencieuse pour transporter vos invités lors de vos événements privés ou du Festival de Cannes."
-          link="/services#evenements"
-        />
-        <CategoryCard
-          image="/assets/img/fun-buzz/681263469_10241088269927762_2493126442291772736_n.jpg"
-          alt="Circuit touristique Saint-Tropez en famille"
-          title="Circuits Touristiques en Famille"
-          description="Profitez de la vue panoramique du van pour explorer l'arrière-pays niçois, Saint-Tropez ou Monaco tous ensemble dans le même véhicule."
-          link="/services#tourisme"
-        />
-        <CategoryCard
-          image="/assets/img/fun-buzz/682131531_10241074812431333_7704841538393990651_n.jpg"
-          alt="Flotte VTC 100% électrique"
-          title="100% Éco-responsable"
-          description="Faites le choix d'une mobilité zéro émission. Notre flotte électrique préserve la beauté de la Côte d'Azur tout en vous offrant un trajet fun et sympa."
-          link="/services#flotte"
-        />
+        {featuredReviews.slice(0, 3).map((review) => (
+          <div style="background: #ffffff; border-radius: 16px; padding: 2rem; border: 1px solid #e2e8f0; box-shadow: 0 10px 30px rgba(0,0,0,0.05); display: flex; flex-direction: column;">
+            <div style="color: #e5c05b; font-size: 1.2rem; margin-bottom: 0.75rem;">★★★★★</div>
+            <p style="font-style: italic; color: #334155; line-height: 1.7; flex: 1;">"{review.reviewBody}"</p>
+            <div style="margin-top: 1.5rem; font-weight: 700; color: #0b0d17;">{review.author}</div>
+            <div style="font-size: 0.8rem; color: #94a3b8;">Avis publié sur Trustindex</div>
+          </div>
+        ))}
       </div>
     </section>
 
-    <!-- FUN STATS SECTION -->
-    <section class="buzz-stats fade-in-section">
-      <div class="container">
-        <div class="stats-grid">
-          <div class="stat-item">
-            <span class="stat-emoji">⚡</span>
-            <span class="stat-number">100%</span>
-            <span class="stat-label">Électrique</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-emoji">🏖️</span>
-            <span class="stat-number">7</span>
-            <span class="stat-label">Places spacieuses</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-emoji">👨‍👩‍👧‍👦</span>
-            <span class="stat-number">5.0★</span>
-            <span class="stat-label">Avis clients</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-emoji">🌍</span>
-            <span class="stat-number">24/7</span>
-            <span class="stat-label">Disponible</span>
-          </div>
-        </div>
+    <!-- ============================================================
+         QUESTIONS FRÉQUENTES (FAQ)
+         ============================================================ -->
+    <section class="container py-xl fade-in-section">
+      <div class="section-title-wrap">
+        <span class="section-kicker">FAQ</span>
+        <h2 class="section-main-heading">Foire Aux Questions</h2>
       </div>
-    </section>
 
-    <SectionImageText
-      title="Pourquoi choisir notre Van ID Buzz et ECOFUNDRIVE ?"
-      image="/assets/img/fun-buzz/interieur.jpg"
-      alt="Intérieur spacieux Van Volkswagen ID Buzz"
-      imageSide="right"
-      ctaText="Réserver maintenant"
-      ctaLink="/reservation"
-    >
-      <h3 class="fade-in-section">Espace de Vie et Confort Inégalé</h3>
-      <p class="fade-in-section">
-        Contrairement aux véhicules classiques, le Volkswagen ID Buzz offre une garde au toit impressionnante, d'immenses surfaces vitrées pour admirer le paysage, et une modularité exceptionnelle. Jusqu'à 7 personnes peuvent voyager sans jamais se sentir à l'étroit.
-      </p>
-      <h3 class="fade-in-section">Un Capital Sympathie Unique</h3>
-      <p class="fade-in-section">
-        Le look inimitable et les couleurs vives de nos ID Buzz attirent les regards bienveillants et donnent immédiatement le ton fun et relax de vos vacances. C'est le véhicule idéal pour arriver avec le sourire à l'hôtel, ou pour des photos estivales réussies lors de vos circuits.
-      </p>
-      <h3 class="fade-in-section">Service Chauffeur Premium et Discret</h3>
-      <p class="fade-in-section">
-        Nos chauffeurs multilingues vous garantissent un trajet en toute sérénité. Ils maîtrisent parfaitement la région pour éviter le trafic estival et sont à votre service pour vous assister avec vos bagages encombrants, poussettes ou équipements sportifs.
-      </p>
-    </SectionImageText>
-
-    <!-- FUN CTA BANNER -->
-    <section class="buzz-cta-banner fade-in-section">
-      <div class="container">
-        <div class="cta-inner">
-          <h2>Prêt à buzzer sur la Riviera ? 🚐</h2>
-          <p>Réservez votre Van ID Buzz en 2 minutes. Prix fixe, zéro surprise, maximum de fun.</p>
-          <div class="cta-buttons-row">
-            <a href="/reservation" class="btn-buzz">Réserver Maintenant</a>
-            <a href="https://wa.me/33616552811" class="btn-buzz-outline">💬 WhatsApp</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <SectionImageText
-      title="Zones desservies sur la Côte d'Azur"
-      image="/assets/img/fun-buzz/espace.jpg"
-      alt="Espace bagages et passagers du Van ID Buzz"
-      imageSide="left"
-      ctaText="Voir toutes les destinations"
-      ctaLink="/vtc-nice"
-    >
-      <p class="fade-in-section">
-        Notre flotte de Vans ID Buzz dessert l'ensemble de la région Provence-Alpes-Côte d'Azur. Que ce soit pour récupérer votre groupe à l'aéroport de Nice, vous emmener en famille à Saint-Tropez ou transporter vos invités vers Monaco, notre chauffeur est à votre écoute :
-      </p>
-      <ul class="list-unstyled grid-3-cols fade-in-section">
-        <li><a href="/vtc-nice">VTC Nice</a></li>
-        <li><a href="/vtc-cannes">VTC Cannes</a></li>
-        <li><a href="/vtc-monaco">VTC Monaco</a></li>
-        <li><a href="/vtc-antibes">VTC Antibes</a></li>
-        <li><a href="/vtc-saint-tropez">VTC Saint-Tropez</a></li>
-        <li><a href="/vtc-menton">VTC Menton</a></li>
-        <li><a href="/vtc-grasse">VTC Grasse</a></li>
-        <li><a href="/vtc-eze">VTC Eze</a></li>
-        <li><a href="/vtc-villefranche-sur-mer">VTC Villefranche</a></li>
-        <li><a href="/vtc-cap-ferrat">VTC Cap Ferrat</a></li>
-        <li><a href="/vtc-sophia-antipolis">VTC Sophia-Antipolis</a></li>
-        <li><a href="/vtc-frejus-saint-raphael">VTC Fréjus</a></li>
-        <li><a href="/vtc-juan-les-pins">VTC Juan-les-Pins</a></li>
-        <li><a href="/vtc-mougins">VTC Mougins</a></li>
-        <li><a href="/vtc-vence">VTC Vence</a></li>
-        <li><a href="/vtc-saint-paul-de-vence">VTC Saint-Paul</a></li>
-        <li><a href="/vtc-beaulieu-sur-mer">VTC Beaulieu</a></li>
-        <li><a href="/vtc-villeneuve-loubet">VTC Villeneuve-Loubet</a></li>
-      </ul>
-    </SectionImageText>
-
-    <section class="mb-xl fade-in-section">
-      <h2 class="text-center mb-lg">Questions Fréquentes (FAQ)</h2>
       <div class="faq-list">
         <div class="faq-item">
-          <h3 class="faq-question">Combien de passagers et de bagages l'ID Buzz peut-il transporter ?</h3>
+          <h3 class="faq-question">Quels types de véhicules composent votre flotte VTC ?</h3>
           <div class="faq-answer">
             <p>
-              Notre Van ID Buzz est configuré pour 7 places (6 passagers + le chauffeur). Il dispose également d'un espace très généreux pour les bagages, même avec 6 passagers à bord, parfait pour les transferts vers l'aéroport.
+              Notre compagnie dispose d'une flotte variée comprenant des <strong>Berlines exécutives</strong> (Mercedes Classe E ou équivalent, 1 à 3 passagers) pour vos rendez-vous d'affaires et transferts solo/couple, ainsi que des <strong>Vans de prestige</strong> (Mercedes Classe V ou équivalent, jusqu'à 7 ou 8 passagers) spécialement conçus pour les familles nombreuses, groupes et bagages encombrants.
             </p>
           </div>
         </div>
+
         <div class="faq-item">
-          <h3 class="faq-question">Pouvez-vous mettre à disposition un siège bébé ou rehausseur ?</h3>
+          <h3 class="faq-question">Comment choisir entre une Berline et un Van ?</h3>
           <div class="faq-answer">
             <p>
-              Absolument. Les sièges enfants et bébés s'installent très facilement dans notre van. Demandez-le simplement lors de votre réservation, ce service est gratuit.
+              Pour 1 à 3 voyageurs avec des valises classiques, la Berline offre une élégance et un confort parfaits. Si vous êtes 4 personnes ou plus, ou si vous transportez un volume important de bagages (matériel de golf, skis, poussettes volumineuses), le Van est indispensable pour voyager avec aisance.
             </p>
           </div>
         </div>
+
         <div class="faq-item">
-          <h3 class="faq-question">Comment réserver le Van pour un groupe ?</h3>
+          <h3 class="faq-question">Comment se déroulent les Excursions & Tours touristiques ?</h3>
           <div class="faq-answer">
             <p>
-              Contactez-nous directement par téléphone au <a href="tel:+33616552811">06 16 55 28 11</a>, par email à <a href="mailto:8888VTC@gmail.com">8888VTC@gmail.com</a> ou via le formulaire. Indiquez le nombre de personnes et de bagages prévus.
+              Nos tours privés sont 100% sur mesure : vous choisissez la durée (demi-journée 4h ou journée 8h), les étapes souhaitées et le véhicule (Berline ou Van). Votre chauffeur vous récupère directement à votre hôtel ou villa, vous guide sur les plus beaux panoramas et vous attend lors de vos visites et déjeuners.
             </p>
           </div>
         </div>
+
         <div class="faq-item">
-          <h3 class="faq-question">S'agit-il vraiment d'un véhicule 100% électrique ?</h3>
+          <h3 class="faq-question">Peut-on réserver plusieurs véhicules pour un événement ou un congrès ?</h3>
           <div class="faq-answer">
             <p>
-              Oui ! Le Volkswagen ID Buzz est la réincarnation moderne et 100% électrique du mythique Combi. Vos trajets seront donc particulièrement silencieux et respectueux de la qualité de l'air de la Côte d'Azur.
+              Oui tout à fait. Nous coordonnons régulièrement des flottes entières (combinaison de plusieurs berlines et vans) pour des séminaires d'entreprise à Cannes, des mariages ou des délégations VIP à Monaco. Contactez-nous pour un devis personnalisé adapté à votre logistique.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-question">Proposez-vous des sièges bébés et rehausseurs ?</h3>
+          <div class="faq-answer">
+            <p>
+              Oui, des sièges enfants et rehausseurs homologués sont mis à votre disposition gratuitement dans nos véhicules sur simple demande lors de votre réservation.
             </p>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- ZONES DESSERVIES -->
+    <section class="container py-xl fade-in-section">
+      <div class="section-title-wrap">
+        <span class="section-kicker">Destinations</span>
+        <h2 class="section-main-heading">Zones Desservies sur la Côte d'Azur & PACA</h2>
+        <p class="section-main-subtitle">
+          Disponibilité continue sur l'ensemble de la Riviera, les aéroports et les stations alpines.
+        </p>
+      </div>
+
+      <ul class="list-unstyled grid-3-cols">
+        <li><a href="/vtc-nice">VTC Nice & Promenade des Anglais</a></li>
+        <li><a href="/vtc-cannes">VTC Cannes & Croisette</a></li>
+        <li><a href="/vtc-monaco">VTC Monaco & Monte-Carlo</a></li>
+        <li><a href="/vtc-antibes">VTC Antibes & Juan-les-Pins</a></li>
+        <li><a href="/vtc-saint-tropez">VTC Saint-Tropez & Ramatuelle</a></li>
+        <li><a href="/vtc-menton">VTC Menton</a></li>
+        <li><a href="/vtc-eze">VTC Èze Village</a></li>
+        <li><a href="/vtc-villefranche-sur-mer">VTC Villefranche-sur-Mer</a></li>
+        <li><a href="/vtc-cap-ferrat">VTC Saint-Jean-Cap-Ferrat</a></li>
+        <li><a href="/vtc-sophia-antipolis">VTC Sophia-Antipolis</a></li>
+        <li><a href="/vtc-frejus-saint-raphael">VTC Fréjus & Saint-Raphaël</a></li>
+        <li><a href="/vtc-mougins">VTC Mougins</a></li>
+      </ul>
+    </section>
+
   </main>
 </BaseLayout>
 
+<script is:inline>
+  // Remplissage rapide destination
+  function quickFillDest(dest) {
+    const input = document.getElementById('hero-dest');
+    if (input) {
+      input.value = dest;
+      input.focus();
+    }
+  }
 
+  // Soumission du formulaire rapide du Héro
+  function submitHeroBooking() {
+    const dep = document.getElementById('hero-depart')?.value || '';
+    const dest = document.getElementById('hero-dest')?.value || '';
+    const date = document.getElementById('hero-date')?.value || '';
+    const veh = document.getElementById('hero-vehicule')?.value || 'Berline';
+
+    if (!dep || !dest) {
+      alert('Veuillez renseigner le départ et la destination.');
+      return;
+    }
+
+    // Date formattée
+    const dateStr = date ? new Date(date).toLocaleDateString('fr-FR') : 'Dès que possible';
+
+    let msg = `Bonjour ECOFUNDRIVE,\n\nJe souhaite estimer/réserver un trajet VTC :\n`;
+    msg += `🚘 Véhicule souhaité : ${veh}\n`;
+    msg += `📍 Départ : ${dep}\n`;
+    msg += `🏁 Destination : ${dest}\n`;
+    msg += `📅 Date : ${dateStr}\n\n`;
+    msg += `Merci de m'indiquer votre tarif et disponibilité.`;
+
+    const waUrl = 'https://wa.me/33616552811?text=' + encodeURIComponent(msg);
+    window.dispatchEvent(new CustomEvent('ecofundrive:lead', { detail: { method: 'whatsapp' } }));
+    window.open(waUrl, '_blank');
+  }
+
+  // Initialisation date minimale à aujourd'hui
+  document.addEventListener('DOMContentLoaded', () => {
+    const dateInput = document.getElementById('hero-date');
+    if (dateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.min = today;
+      dateInput.value = today;
+    }
+  });
+</script>

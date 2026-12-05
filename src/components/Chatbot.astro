@@ -9,44 +9,44 @@ const { lang = 'fr' } = Astro.props;
 // Traductions
 const translations = {
   fr: {
-    label: "Guide VIP",
-    ariaOpen: "Ouvrir le guide touristique",
-    ariaClose: "Fermer le guide touristique",
-    welcomeMessage: "Bonjour ! Je suis votre guide touristique expert sur la Côte d'Azur. Je peux vous conseiller sur les meilleurs endroits à visiter, les restaurants, les plages, et bien plus encore. Que souhaitez-vous découvrir ?",
-    placeholder: "Posez votre question...",
-    ariaInput: "Votre question pour le guide",
+    label: "Concierge VIP Riviera",
+    ariaOpen: "Ouvrir le concierge privé",
+    ariaClose: "Fermer le concierge privé",
+    welcomeMessage: "Bonjour et bienvenue sur la Riviera ! Je suis votre Majordome & Concierge Privé ECOFUNDRIVE. Je peux vous conseiller les tables prestigieuses, les clubs de plage exclusifs, préparer votre circuit touristique ou organiser vos transferts en Berline et Van de prestige. En quoi puis-je vous servir ?",
+    placeholder: "Posez votre question à votre Concierge...",
+    ariaInput: "Votre question pour le concierge",
     ariaSend: "Envoyer votre message",
-    whatsappHint: "Pour les réservations et tarifs, contactez-nous directement sur"
+    whatsappHint: "Pour réserver immédiatement avec un chauffeur disponible :"
   },
   en: {
-    label: "VIP Guide",
-    ariaOpen: "Open tourist guide",
-    ariaClose: "Close tourist guide",
-    welcomeMessage: "Hello! I'm your expert tourist guide for the French Riviera. I can advise you on the best places to visit, restaurants, beaches, and much more. What would you like to discover?",
-    placeholder: "Ask your question...",
-    ariaInput: "Your question for the guide",
-    ariaSend: "Send your message",
-    whatsappHint: "For reservations and pricing, contact us directly on"
+    label: "VIP Riviera Concierge",
+    ariaOpen: "Open VIP concierge",
+    ariaClose: "Close VIP concierge",
+    welcomeMessage: "Welcome to the French Riviera! I am your ECOFUNDRIVE Private Concierge. I can recommend Michelin-star restaurants, exclusive beach clubs, arrange custom sightseeing tours or book your executive Sedan and luxury Van transfers. How may I assist you today?",
+    placeholder: "Ask your Concierge...",
+    ariaInput: "Your question for the concierge",
+    ariaSend: "Send message",
+    whatsappHint: "For immediate booking with an active chauffeur:"
   },
   it: {
-    label: "Guida VIP",
-    ariaOpen: "Apri la guida turistica",
-    ariaClose: "Chiudi la guida turistica",
-    welcomeMessage: "Ciao! Sono la tua guida turistica esperta della Costa Azzurra. Posso consigliarti i posti migliori da visitare, ristoranti, spiagge e molto altro. Cosa vorresti scoprire?",
-    placeholder: "Fai la tua domanda...",
-    ariaInput: "La tua domanda per la guida",
-    ariaSend: "Invia il tuo messaggio",
-    whatsappHint: "Per prenotazioni e prezzi, contattaci direttamente su"
+    label: "Concierge VIP Riviera",
+    ariaOpen: "Apri concierge VIP",
+    ariaClose: "Chiudi concierge VIP",
+    welcomeMessage: "Benvenuti in Costa Azzurra! Sono il vostro Concierge Privato ECOFUNDRIVE. Posso consigliarvi ristoranti rinomati, lidi esclusivi, tour personalizzati o organizzare trasferimenti in Berlina e Van di lusso. Come posso aiutarvi?",
+    placeholder: "Chiedi al tuo Concierge...",
+    ariaInput: "La tua domanda al concierge",
+    ariaSend: "Invia messaggio",
+    whatsappHint: "Per prenotazioni immediate con un autista dedicato:"
   },
   ru: {
-    label: "VIP Гид",
-    ariaOpen: "Открыть туристический гид",
-    ariaClose: "Закрыть туристический гид",
-    welcomeMessage: "Привет! Я ваш эксперт-гид по Лазурному Берегу. Я могу посоветовать лучшие места для посещения, рестораны, пляжи и многое другое. Что бы вы хотели узнать?",
-    placeholder: "Задайте ваш вопрос...",
-    ariaInput: "Ваш вопрос гиду",
+    label: "VIP Консьерж Ривьера",
+    ariaOpen: "Открыть VIP консьерж",
+    ariaClose: "Закрыть VIP консьерж",
+    welcomeMessage: "Добро пожаловать на Лазурный Берег! Я ваш персональный консьерж ECOFUNDRIVE. Помогу выбрать лучшие рестораны, пляжные клубы, спланировать экскурсию или организовать трансфер на седане или минивэне премиум-класса. Чем могу помочь?",
+    placeholder: "Задайте вопрос консьержу...",
+    ariaInput: "Ваш вопрос консьержу",
     ariaSend: "Отправить сообщение",
-    whatsappHint: "Для бронирования и цен свяжитесь с нами напрямую через"
+    whatsappHint: "Для мгновенного бронирования с персональным водителем:"
   }
 };
 
@@ -86,6 +86,12 @@ const t = translations[lang as keyof typeof translations] || translations.fr;
         <div class="message-content">
           <p>{t.welcomeMessage}</p>
         </div>
+      </div>
+      <div class="chatbot-quick-prompts" id="chatbot-quick-prompts">
+        <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Où dîner ce soir à Monaco ou Cannes ?')">🍸 Tables gastronomiques</button>
+        <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Quel est le tarif d\'un transfert aéroport Nice en Berline ou Van ?')">✈️ Transfert Aéroport Nice</button>
+        <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Conseillez-moi une excursion d\'une journée sur la Riviera')">🏰 Excursion sur-mesure</button>
+        <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Tarif pour mise à disposition d\'un chauffeur pour la journée')">⏱️ Chauffeur à disposition</button>
       </div>
     </div>
     <div class="chatbot-input-container">
@@ -281,6 +287,15 @@ const t = translations[lang as keyof typeof translations] || translations.fr;
           }, 100);
         }
       }
+
+      window.sendQuickChatPrompt = function(promptText) {
+        if (input) {
+          input.value = promptText;
+          sendMessage();
+          const promptsEl = document.getElementById('chatbot-quick-prompts');
+          if (promptsEl) promptsEl.style.display = 'none';
+        }
+      };
 
       // Event listeners
       toggle.addEventListener('click', (e) => {

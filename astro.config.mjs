@@ -8,7 +8,7 @@ export default defineConfig({
   site: 'https://www.ecofundrive.com',
   output: 'static',
   adapter: netlify(),
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.endsWith('/reservation/') })],
   build: {
     inlineStylesheets: 'always',
     assets: 'assets'

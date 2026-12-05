@@ -5,12 +5,12 @@ import SectionImageText from '../components/SectionImageText.astro';
 import CategoryCard from '../components/CategoryCard.astro';
 
 const title = "VTC Villeneuve-Loubet – Chauffeur Privé Marina & Plages | ECOFUNDRIVE";
-const description = "Chauffeur privé VTC à Villeneuve-Loubet. Marina Baie des Anges, plages, Marineland, Fondation Escoffier. Entre Nice et Cannes. Service premium 24h/24.";
+const description = "Chauffeur privé VTC à Villeneuve-Loubet. Trajets vers la Marina Baie des Anges, le village, les plages et le Parc Vaugrenier. Entre Nice et Antibes.";
 const keywords = [
   'VTC Villeneuve-Loubet',
   'chauffeur privé Villeneuve-Loubet',
   'VTC Marina Baie des Anges',
-  'transfert Marineland',
+  'chauffeur Marina Baie des Anges',
   'VTC plages Villeneuve-Loubet'
 ];
 ---
@@ -26,13 +26,13 @@ const keywords = [
     { name: "Services", url: "/services" },
     { name: "VTC Villeneuve-Loubet", url: "/vtc-villeneuve-loubet" }
   ]}
-  schema={{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Proposez-vous des transferts Marineland ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nous assurons les transferts vers Marineland, Aquasplash et tous les parcs de la zone."}},{"@type":"Question","name":"Desservez-vous la Marina ?","acceptedAnswer":{"@type":"Answer","text":"Absolument, nous effectuons des prises en charge dans toutes les résidences de la Marina Baie des Anges."}}]}}
+  schema={{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quels lieux desservez-vous à Villeneuve-Loubet ?","acceptedAnswer":{"@type":"Answer","text":"Les demandes peuvent concerner la Marina Baie des Anges, le village, les plages et le Parc Vaugrenier. Le lieu exact est confirmé lors du devis."}},{"@type":"Question","name":"Desservez-vous la Marina Baie des Anges ?","acceptedAnswer":{"@type":"Answer","text":"La prise en charge à la Marina Baie des Anges peut être demandée. Précisez l'adresse exacte lors de la réservation."}}]}}
 >
   <PageHero 
     title="VTC Villeneuve-Loubet"
     subtitle="Entre mer et parc naturel. Marina Baie des Anges, plages et Musée Escoffier de l'Art Culinaire."
     backgroundImage="/assets/img/destinations/destination-nice.webp"
-    badge="MARINA • MARINELAND • ESCOFFIER"
+    badge="MARINA • PLAGES • VILLAGE"
   />
 
   <main id="main-content" class="page-content">
@@ -43,7 +43,7 @@ const keywords = [
       alt="VTC Villeneuve-Loubet"
       imageSide="right"
       ctaText="Réserver un transfert"
-      ctaLink="/reservation"
+      ctaLink="/contact"
     >
       <p class="fade-in-section">
         <strong>Villeneuve-Loubet</strong> est célèbre pour son architecture audacieuse, la <strong>Marina Baie des Anges</strong>, et pour le <strong>Musée Escoffier</strong>, dédié au roi des cuisiniers né dans le village.
@@ -52,9 +52,9 @@ const keywords = [
         Idéalement située entre Nice et Antibes, la ville offre aussi de vastes parcs naturels et plages de galets. ECOFUNDRIVE vous accompagne pour tous vos déplacements.
       </p>
       <div class="distances fade-in-section">
-        <span class="distance-badge">📍 Aéroport : 15 min</span>
-        <span class="distance-badge">📍 Antibes : 10 min</span>
-        <span class="distance-badge">📍 Nice : 20 min</span>
+        <span class="distance-badge">📍 Aéroport Nice</span>
+        <span class="distance-badge">📍 Antibes</span>
+        <span class="distance-badge">📍 Nice</span>
       </div>
     </SectionImageText>
 
@@ -63,7 +63,7 @@ const keywords = [
         <h2 class="section-title text-center mb-xl" style="color: white;">Services Villeneuve</h2>
         <div class="services-grid">
           <div class="service-card"><span class="service-icon">⛵</span><h3>Marina</h3><p>Prise en charge au pied des célèbres pyramides de la Marina.</p></div>
-          <div class="service-card"><span class="service-icon">🐬</span><h3>Marineland</h3><p>Navettes pour le parc marin situé à la limite de Biot.</p></div>
+          <div class="service-card"><span class="service-icon">🏖️</span><h3>Plages et Parc Vaugrenier</h3><p>Précisez le lieu de départ et de destination pour confirmer votre trajet.</p></div>
           <div class="service-card"><span class="service-icon">👨‍🍳</span><h3>Musée Escoffier</h3><p>Visite de la maison natale d'Auguste Escoffier.</p></div>
           <div class="service-card"><span class="service-icon">🌳</span><h3>Parc Vaugrenier</h3><p>Accès au grand parc départemental naturel.</p></div>
         </div>
@@ -73,9 +73,9 @@ const keywords = [
     <section class="container py-xl fade-in-section">
       <h2 class="section-title text-center mb-xl">Découvrez Villeneuve</h2>
       <div class="grid-3-cols">
-        <CategoryCard image="/assets/img/destinations/destination-nice.webp" alt="Marina Baie des Anges" title="⛵ Marina Baie des Anges" description="Architecture iconique classée Patrimoine du XXe siècle. Port et restaurants." link="/reservation" />
-        <CategoryCard image="/assets/img/fun-buzz/interieur.jpg" alt="Musée Escoffier" title="👨‍🍳 Musée Escoffier" description="Temple de l'art culinaire français. Une visite savoureuse au village." link="/reservation" />
-        <CategoryCard image="/assets/img/fun-buzz/2025-Volkswagen-ID.-Buzz_Cabana_Blue-VW-Bus.webp" alt="Plages" title="🏖️ Plages Naturelles" description="4 km de littoral préservé. Idéal pour la promenade et la baignade." link="/reservation" />
+        <CategoryCard image="/assets/img/destinations/destination-nice.webp" alt="Marina Baie des Anges" title="⛵ Marina Baie des Anges" description="Architecture iconique classée Patrimoine du XXe siècle. Port et restaurants." link="/contact" />
+        <CategoryCard image="/assets/img/fun-buzz/interieur.jpg" alt="Musée Escoffier" title="👨‍🍳 Musée Escoffier" description="Temple de l'art culinaire français. Une visite savoureuse au village." link="/contact" />
+        <CategoryCard image="/assets/img/fun-buzz/2025-Volkswagen-ID.-Buzz_Cabana_Blue-VW-Bus.webp" alt="Plages" title="🏖️ Plages Naturelles" description="4 km de littoral préservé. Idéal pour la promenade et la baignade." link="/contact" />
       </div>
     </section>
 
@@ -84,7 +84,7 @@ const keywords = [
         <h2>Réservez votre VTC à Villeneuve-Loubet</h2>
         <p>Marina, village ou bord de mer. Un chauffeur privé pour tous vos trajets.</p>
         <div class="cta-buttons">
-          <a href="/reservation" class="btn-gold">Réserver</a>
+          <a href="/contact" class="btn-gold">Réserver</a>
           <a href="https://wa.me/33616552811" class="btn-outline">WhatsApp</a>
         </div>
       </div>

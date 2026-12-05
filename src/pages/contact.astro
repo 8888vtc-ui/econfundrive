@@ -1,9 +1,9 @@
-﻿---
+---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ContactForm from '../components/ContactForm.astro';
 
-const title = "Contact & Réservation VTC | ECOFUNDRIVE – Chauffeur Privé Premium";
-const description = "Réservez votre chauffeur privé VTC sur la Côte d'Azur. Disponible 24/7 pour transferts aéroport, business et événements. Réponse immédiate.";
+const title = "Contact ECOFUNDRIVE | Chauffeur privé à Villeneuve-Loubet";
+const description = "Contactez ECOFUNDRIVE pour réserver un chauffeur privé à Villeneuve-Loubet, Nice et sur la Côte d'Azur. Téléphone, WhatsApp, e-mail et demande de devis.";
 const keywords = [
   'contact VTC Nice',
   'réservation chauffeur privé',
@@ -89,6 +89,26 @@ const breadcrumbItems = [
 
             <div class="info-card">
               <div class="card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9v12h14V9"></path><path d="M9 21v-7h6v7"></path></svg>
+              </div>
+              <div class="card-text">
+                <h3>Adresse</h3>
+                <address>
+                  1001 Avenue de la Batterie, Marina Baie des Anges – Le Ducal – APP<br />
+                  06270 Villeneuve-Loubet
+                </address>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&amp;query=1001%20Avenue%20de%20la%20Batterie%2C%20Marina%20Baie%20des%20Anges%20-%20Le%20Ducal%20-%20APP%2C%2006270%20Villeneuve-Loubet"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Itinéraire sur Google Maps
+                </a>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               </div>
               <div class="card-text">
@@ -101,11 +121,11 @@ const breadcrumbItems = [
             <div class="advantages-box">
                <h3>Pourquoi ECOFUNDRIVE ?</h3>
                <ul class="advantages-list">
-                 <li>✓ Prix fixe garanti, pas de surprise</li>
-                 <li>✓ Véhicules premium (Volkswagen ID Buzz, Van VW ID Buzz)</li>
-                 <li>✓ Chauffeurs professionnels bilingues</li>
-                 <li>✓ Suivi de vol en temps réel</li>
-                 <li>✓ Annulation gratuite 24h avant</li>
+                 <li>✓ Prix fixe garanti, aucune surprise</li>
+                 <li>✓ Flotte complète : Berlines & Vans de prestige</li>
+                 <li>✓ Chauffeurs professionnels bilingues en costume</li>
+                 <li>✓ Suivi de vol et attente aéroport gratuite</li>
+                 <li>✓ Excursions & tours sur mesure 24/7</li>
                </ul>
             </div>
 
@@ -132,7 +152,7 @@ const breadcrumbItems = [
             <p>Nous intervenons sur toute la Côte d'Azur, de Saint-Tropez à Monaco, ainsi que pour vos transferts longue distance en Europe.</p>
          </div>
          <div class="map-visual">
-            <img src="/assets/img/fun-buzz/OIPblack.jpg" alt="Carte VTC Côte d'Azur" class="map-img-placeholder" width="1200" height="600" loading="lazy" />
+            <img src="/assets/img/hero/fleet-hero.webp" alt="Flotte VTC Côte d'Azur ECOFUNDRIVE" class="map-img-placeholder" width="1200" height="600" loading="lazy" />
             <div class="map-overlay">
                <span>Nice</span>
                <span>Cannes</span>
@@ -165,7 +185,7 @@ const breadcrumbItems = [
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url('/assets/img/fun-buzz/interieur.jpg');
+    background-image: url('/assets/img/hero/fleet-hero.webp');
     background-size: cover;
     background-position: center;
     filter: brightness(0.6);

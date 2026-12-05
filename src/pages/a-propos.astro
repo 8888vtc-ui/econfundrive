@@ -2,17 +2,16 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import SectionImageText from '../components/SectionImageText.astro';
-import CategoryCard from '../components/CategoryCard.astro';
 import { reviewStats, featuredReviews } from '../data/reviews';
 
-const title = "À Propos d'ECOFUNDRIVE | Excellence VTC Côte d'Azur";
-const description = "Découvrez ECOFUNDRIVE, votre partenaire de confiance pour le transport privé sur la Côte d'Azur. Ponctualité, discrétion et excellence depuis 2022.";
+const title = "À propos d'ECOFUNDRIVE | Chauffeur privé sur la Côte d'Azur";
+const description = "Découvrez les services de chauffeur privé et de transfert VTC d'ECOFUNDRIVE sur la Côte d'Azur, les véhicules présentés et les informations pour demander un devis.";
 const keywords = [
   'qui sommes nous ecofundrive',
-  'valeurs VTC Nice',
+  'compagnie VTC Nice',
   'chauffeur privé confiance',
   'histoire ecofundrive',
-  'service premium VTC'
+  'service premium VTC Côte d\'Azur'
 ];
 
 const schema = {
@@ -21,16 +20,10 @@ const schema = {
   "mainEntity": {
     "@type": "Organization",
     "name": "ECOFUNDRIVE",
-    "description": "Service de voiture de transport avec chauffeur (VTC) premium sur la Côte d'Azur.",
-    "foundingDate": "2022",
+    "description": "Compagnie de transport avec chauffeur privé (VTC) et excursions touristiques sur la Côte d'Azur.",
     "areaServed": {
       "@type": "Place",
       "name": "French Riviera"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": reviewStats.averageRating,
-      "reviewCount": reviewStats.totalReviews
     }
   }
 };
@@ -49,118 +42,133 @@ const schema = {
   schema={schema}
 >
   <PageHero 
-    title="L'Esprit Van et Vacances"
-    subtitle="Plus qu'un simple trajet, nous vous offrons une expérience de voyage colorée, chill, et pensée pour les tribus."
-    backgroundImage="/assets/img/fun-buzz/DB2022AU00771_web_1600.jpg"
-    badge="FUN • 100% ÉLECTRIQUE • PREMIUM"
-    reviewCount={`${reviewStats.totalReviews} Avis Vérifiés`}
+    title="L'Excellence du Transport avec Chauffeur"
+    subtitle="Transferts privés, trajets sur réservation et véhicules détaillés sur notre page flotte."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="VTC • BERLINES & VANS • CÔTE D'AZUR"
+    reviewCount={`${reviewStats.totalReviews} avis Trustindex`}
     rating={`${reviewStats.averageRating}`}
   />
 
   <main id="main-content" class="page-content">
     
     <SectionImageText
-      title="Notre Vision du Transport Fun"
-      image="/assets/img/fun-buzz/DB2022AU00771_web_1600.jpg"
-      alt="Van ID Buzz joyeux"
+      title="Notre Vision du Transport Privé Haut de Gamme"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Berline de prestige ECOFUNDRIVE avec chauffeur privé"
       imageSide="right"
       ctaText="Découvrir nos Services"
       ctaLink="/services"
     >
       <p>
-        <strong>ECOFUNDRIVE</strong> est née d'une idée simple : pourquoi le transport privé sur la Côte d'Azur devrait-il être austère et monochrome ?
+        Basée sur la Côte d'Azur, <strong>ECOFUNDRIVE</strong> propose des trajets privés avec chauffeur pour les particuliers et les professionnels. Les itinéraires et disponibilités sont confirmés selon chaque demande.
       </p>
       <p>
-        Nous avons balayé les standards des van ID Buzzs tristes. Place aux <strong>Vans ID Buzz colorés</strong>, à la bonne humeur, tout en conservant une <strong>fiabilité absolue</strong>. Des véhicules spacieux, écologiques et un sourire garanti, que ce soit pour vous conduire à l'aéroport ou animer l'arrivée de vos invités lors d'une fête.
+        Pour préparer votre réservation, indiquez le nombre de passagers, les bagages, l'adresse de départ et la destination. Consultez la page <a href="/notre-flotte">Notre flotte</a> et demandez un devis pour confirmer le véhicule adapté.
       </p>
     </SectionImageText>
 
-    <section class="services-section">
+    <!-- SECTION HISTOIRE & SIGNIFICATION DU NOM -->
+    <section class="container py-xl fade-in-section" style="margin: 2rem auto;">
+      <div style="background: linear-gradient(135deg, rgba(20, 24, 38, 0.95), rgba(11, 13, 23, 0.98)); border: 1px solid rgba(229, 192, 91, 0.35); border-radius: 20px; padding: 3.5rem 2.5rem; box-shadow: 0 16px 40px rgba(0,0,0,0.4);">
+        <div class="text-center mb-xl">
+          <span style="color: #e5c05b; font-weight: 700; letter-spacing: 0.15em; font-size: 0.85rem; text-transform: uppercase;">Notre Philosophie</span>
+          <h2 style="color: #ffffff; font-family: 'Playfair Display', serif; margin-top: 0.5rem; font-size: 2.2rem;">L'Esprit ECOFUNDRIVE : Le Luxe Conscient & l'Art du Voyage</h2>
+          <p style="color: #cbd5e1; max-width: 720px; margin: 0.75rem auto 0; font-size: 1.05rem;">
+            Plus qu'un nom, une promesse gravée dans l'ADN de notre maison de transport sur la Riviera.
+          </p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2.5rem;">
+          <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(229, 192, 91, 0.2); border-radius: 14px; padding: 2rem;">
+            <div style="font-size: 2.2rem; font-weight: 800; color: #e5c05b; font-family: 'Playfair Display', serif; margin-bottom: 0.5rem;">ECO</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">L'Éco-responsabilité & le Luxe Moderne</h3>
+            <p style="color: #94a3b8; line-height: 1.7; font-size: 0.95rem;">
+              ECOFUNDRIVE met en avant une approche attentive au confort des passagers et à la qualité du service. Consultez la page flotte pour connaître les véhicules actuellement présentés.
+            </p>
+          </div>
+
+          <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(229, 192, 91, 0.2); border-radius: 14px; padding: 2rem;">
+            <div style="font-size: 2.2rem; font-weight: 800; color: #e5c05b; font-family: 'Playfair Display', serif; margin-bottom: 0.5rem;">FUN</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">L'Émotion & le Plaisir Retrouvé</h3>
+            <p style="color: #94a3b8; line-height: 1.7; font-size: 0.95rem;">
+              Un trajet privé permet de définir à l'avance les lieux de prise en charge et de destination. Les arrêts supplémentaires et demandes particulières sont à préciser lors du devis.
+            </p>
+          </div>
+
+          <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(229, 192, 91, 0.2); border-radius: 14px; padding: 2rem;">
+            <div style="font-size: 2.2rem; font-weight: 800; color: #e5c05b; font-family: 'Playfair Display', serif; margin-bottom: 0.5rem;">DRIVE</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">L'Art de la Conduite de Maître</h3>
+            <p style="color: #94a3b8; line-height: 1.7; font-size: 0.95rem;">
+              Les trajets sont organisés sur réservation. Les détails de prise en charge, l'horaire et les conditions du service sont confirmés avant le départ.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" style="background:#0b0d17; padding:4rem 0;">
       <div class="container py-xl fade-in-section">
-        <h2 class="section-title text-center mb-xl" style="color: white;">Ce Qui Nous Rend Unique</h2>
+        <h2 class="section-title text-center mb-xl" style="color: white;">Les 4 Piliers de Notre Engagement</h2>
         <div class="services-grid">
-          <div class="service-card"><span class="service-icon">☀️</span><h3>La Bonne Humeur</h3><p>Vos vacances ou vos moments de détente commencent dès que vous apercevez nos vans colorés et le sourire de nos chauffeurs.</p></div>
-          <div class="service-card"><span class="service-icon">⚡</span><h3>100% Électrique</h3><p>Le van VW ID Buzz est puissant, silencieux et préserve la magnifique qualité de l'air de la Riviera.</p></div>
-          <div class="service-card"><span class="service-icon">🏄</span><h3>Espace & Confort</h3><p>Il y a de la place. Beaucoup de place. Pour vos amis, votre famille, vos bagages extralarges et équipements de plage.</p></div>
-          <div class="service-card"><span class="service-icon">🎶</span><h3>L'Ambiance</h3><p>Wi-Fi 4G, prise pour vos téléphones, et playlist personnalisée pour ambiancer chaque trajet à votre guise.</p></div>
+          <div class="service-card" style="background:#111424; border:1px solid rgba(229,192,91,0.2);"><span class="service-icon">📍</span><h3 style="color:#ffffff;">Trajet défini</h3><p style="color:#cbd5e1;">Précisez l'adresse de départ, la destination et l'horaire lors de votre demande.</p></div>
+          <div class="service-card" style="background:#111424; border:1px solid rgba(229,192,91,0.2);"><span class="service-icon">🚘</span><h3 style="color:#ffffff;">Véhicule adapté</h3><p style="color:#cbd5e1;">Les catégories et capacités publiées sont détaillées sur la page Notre flotte.</p></div>
+          <div class="service-card" style="background:#111424; border:1px solid rgba(229,192,91,0.2);"><span class="service-icon">💬</span><h3 style="color:#ffffff;">Demande de devis</h3><p style="color:#cbd5e1;">Le tarif et les modalités sont confirmés selon votre itinéraire et votre demande.</p></div>
+          <div class="service-card" style="background:#111424; border:1px solid rgba(229,192,91,0.2);"><span class="service-icon">⭐</span><h3 style="color:#ffffff;">Avis clients</h3><p style="color:#cbd5e1;">Consultez les avis Trustindex et les informations de réservation avant de choisir.</p></div>
         </div>
       </div>
     </section>
 
     <SectionImageText
-      title="Une Flotte pour Chaque Besoin"
-      image="/assets/img/fun-buzz/interieur.jpg"
-      alt="Flotte VTC Ecofundrive"
+      title="Une Flotte Complète et Polyvalente"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Van Mercedes Classe V ECOFUNDRIVE pour transport groupe"
       imageSide="left"
-      ctaText="Voir la Flotte"
-      ctaLink="/services"
+      ctaText="Découvrir la Flotte"
+      ctaLink="/notre-flotte"
     >
       <p>
-        Notre flotte est composée exclusivement de véhicules récents (moins de 3 ans) et fun et premium.
+        Notre parc automobile répond précisément à la diversité de vos déplacements :
       </p>
       <ul class="fade-in-section">
-        <li><strong>Vans Fun & Colorés :</strong> Une flotte de magnifiques Volkswagen ID Buzz (bleu, blanc, noir, colorés) adaptés à l'ambiance estivale de la région. Idéal pour 1 à 7 passagers avec de la place pour respirer.</li>
-        <li><strong>Zéro Émission :</strong> Optez pour le développement durable en profitant d'un transport qui allie espace démesuré, confort de l'électrique et originalité.</li>
+        <li><strong>Berlines Exécutives (Mercedes Classe E ou équivalent) :</strong> Parfaites pour 1 à 3 passagers, alliant insonorisation de pointe, élégance et assise en cuir premium pour tous vos trajets individuels.</li>
+        <li><strong>Vans de Prestige (Mercedes Classe V ou équivalent) :</strong> Capacité jusqu'à 7 ou 8 passagers avec leurs valises, configuration salon face-à-face, climatisation arrière et espace généreux.</li>
+        <li><strong>Organisation Multi-Véhicules :</strong> Capacité de mobilisation de plusieurs berlines et vans en simultané pour les congrès, mariages et événements privés.</li>
       </ul>
       <p>
-        Tous nos véhicules sont entretenus rigoureusement et nettoyés avant chaque course.
+        Les équipements et la capacité du véhicule doivent être confirmés lors de la réservation.
       </p>
     </SectionImageText>
 
+    <!-- AVIS CLIENTS -->
     <section class="container py-xl fade-in-section">
-      <h2 class="section-title text-center mb-xl">Ils Nous Font Confiance</h2>
+      <h2 class="section-title text-center mb-xl">La Confiance de nos Clients</h2>
       <div class="text-center">
-        <p class="lead mb-lg">Note moyenne de <strong>{reviewStats.averageRating}/5</strong> sur plus de {reviewStats.totalReviews} avis vérifiés.</p>
+        <p class="lead mb-lg">Note affichée par Trustindex : <strong>{reviewStats.averageRating}/5 sur {reviewStats.totalReviews} avis.</strong></p>
         <div class="grid-3-cols">
           {featuredReviews.slice(0, 3).map((review) => (
-             <div class="card p-4 border rounded">
-               <p class="italic">"{review.reviewBody}"</p>
-               <p class="font-bold mt-2">- {review.author}</p>
+             <div class="card p-4 border rounded" style="background:#ffffff; box-shadow:0 10px 30px rgba(0,0,0,0.05); border-radius:16px;">
+               <p class="italic" style="color:#334155;">"{review.reviewBody}"</p>
+               <p class="font-bold mt-2" style="color:#0b0d17;">- {review.author}</p>
              </div>
           ))}
         </div>
-        <div class="mt-8">
-           <a href="https://www.google.com/search?q=ecofundrive+avis" target="_blank" rel="noopener noreferrer" class="cta-link">Lire tous les avis Google →</a>
+        <div class="mt-8" style="margin-top:2rem;">
+           <a href="https://www.google.com/search?q=ecofundrive+avis" target="_blank" rel="noopener noreferrer" class="btn-gold-outline" style="color:#0b0d17; border-color:#c5a059;">Lire tous les avis Google →</a>
         </div>
       </div>
     </section>
 
+    <!-- BANNIÈRE FINALE -->
     <section class="container py-xl fade-in-section">
-      <div class="cta-premium">
-        <h2>Rejoignez le Cercle de l'Excellence</h2>
-        <p>Réservez votre prochain trajet et découvrez la différence.</p>
-        <div class="cta-buttons">
-          <a href="/reservation" class="btn-gold">Réserver Maintenant</a>
-          <a href="/contact" class="btn-outline">Nous Contacter</a>
+      <div class="cta-premium" style="background: linear-gradient(135deg, #0b0d17 0%, #151a2d 100%); border-radius:20px; padding:3rem 2rem; text-align:center; color:white; border:1px solid rgba(229,192,91,0.3);">
+        <h2 style="color:white;">Rejoignez l'Excellence du Transport Privé</h2>
+        <p style="color:#cbd5e1; max-width:600px; margin:0 auto 2rem;">Décrivez votre trajet et demandez la confirmation du véhicule et du tarif avant la réservation.</p>
+        <div class="cta-buttons" style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="/contact#formulaire" class="btn-gold">Réserver un Trajet</a>
+          <a href="/contact" class="btn-gold-outline">Nous Contacter</a>
         </div>
       </div>
     </section>
   </main>
 </BaseLayout>
-
-<style>
-  .bg-gold-light { background: rgba(0, 176, 240, 0.1); }
-  .section-title { font-size: 2rem; color: #1a1a1a; position: relative; }
-  .section-title::after { content: ''; display: block; width: 60px; height: 3px; background: #00b0f0; margin: 1rem auto 0; }
-  .distances { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
-  .distance-badge { background: rgba(0, 176, 240, 0.1); padding: 0.5rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 500; }
-  .services-section { background: linear-gradient(135deg, #0a0c17, #1a1a2e); margin: 3rem 0; }
-  .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
-  @media (max-width: 992px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 600px) { .services-grid { grid-template-columns: 1fr; } }
-  .service-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(0, 176, 240, 0.3); border-radius: 16px; padding: 2rem; text-align: center; }
-  .service-icon { font-size: 2rem; margin-bottom: 1rem; display: block; }
-  .service-card h3 { color: #00b0f0; margin-bottom: 0.75rem; }
-  .service-card p { color: #aaa; font-size: 0.9rem; margin: 0; }
-  .cta-premium { background: linear-gradient(135deg, #0a0c17, #1a1a2e); border-radius: 20px; padding: 4rem 2rem; text-align: center; color: white; }
-  .cta-premium h2 { color: white; margin-bottom: 1rem; }
-  .cta-premium p { color: #aaa; margin: 0 auto 2rem; }
-  .cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
-  .btn-gold { background: linear-gradient(135deg, #00b0f0, #66d0f7); color: #000; padding: 1rem 2rem; border-radius: 50px; font-weight: 700; text-decoration: none; }
-  .btn-outline { border: 2px solid #00b0f0; color: #00b0f0; padding: 1rem 2rem; border-radius: 50px; font-weight: 600; text-decoration: none; }
-  .italic { font-style: italic; color: #555; }
-  .font-bold { font-weight: 700; color: #1a1a1a; }
-  .cta-link { color: #00b0f0; font-weight: 600; text-decoration: none; }
-  .cta-link:hover { text-decoration: underline; }
-  .mt-8 { margin-top: 2rem; }
-</style>

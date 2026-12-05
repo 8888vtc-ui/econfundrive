@@ -4,7 +4,7 @@ import PageHero from '../../components/PageHero.astro';
 import SectionImageText from '../../components/SectionImageText.astro';
 import CategoryCard from '../../components/CategoryCard.astro';
 
-const title = "Cannes Congress Transport - MIPIM, Lions, Festival | ECOFUNDRIVE";
+const title = "Cannes Congress Chauffeur | MIPIM, Lions & Festival";
 const description = "Private chauffeur for Cannes congresses: MIPIM, Film Festival, Cannes Lions. Luxury transfers, punctual service, and business vans available.";
 const keywords = [
   'Cannes congress transfer',
@@ -19,7 +19,7 @@ const schema = {
   "@type": "Article",
   "headline": title,
   "description": description,
-  "image": "https://www.ecofundrive.com/assets/img/cannes-congress.jpg",
+  "image": "https://www.ecofundrive.com/assets/img/destinations/cannes-palais-festivals.webp",
   "author": { "@type": "Organization", "name": "ECOFUNDRIVE" }
 };
 ---
@@ -32,6 +32,7 @@ const schema = {
   canonical="/en/guide-cannes-congress-transport"
   lang="en"
   schema={schema}
+  heroImage="/assets/img/destinations/cannes-palais-festivals.webp"
   breadcrumbItems={[
     { name: "Home", url: "/en" },
     { name: "Guides", url: "/en/guides" },
@@ -41,7 +42,7 @@ const schema = {
   <PageHero 
     title="Cannes Business & Congress"
     subtitle="MIPIM, Lions, Film Festival... Your trusted transport partner for every major event in Cannes."
-    backgroundImage="/assets/img/cannes-congress.jpg"
+    backgroundImage="/assets/img/destinations/cannes-palais-festivals.webp"
     badge="BUSINESS • CONGRESS • VIP"
   />
 
@@ -99,8 +100,8 @@ const schema = {
     <section class="container py-xl fade-in-section">
       <h2 class="section-title text-center mb-xl">Additional Services</h2>
       <div class="grid-3-cols">
-        <CategoryCard image="/assets/img/fun-buzz/2025-Volkswagen-ID.-Buzz_Cabana_Blue-VW-Bus.webp" alt="Nice Airport" title="✈️ Airport Transfer" description="Meet & Greet at Nice (NCE) or Cannes Mandelieu (CEQ). Flight tracking included." link="/en/booking" />
-        <CategoryCard image="/assets/img/destinations/destination-monaco.webp" alt="Business Dinners" title="🍽️ Business Dinners" description="Transport to Michelin-starred restaurants for your client meetings." link="/en/booking" />
+        <CategoryCard image="/assets/img/fun-buzz/2025-Volkswagen-ID.-Buzz_Cabana_Blue-VW-Bus.webp" alt="Nice Airport" title="✈️ Airport Transfer" description="Meet & Greet at Nice (NCE) or Cannes Mandelieu (CEQ). Flight tracking included." link="/en/contact" />
+        <CategoryCard image="/assets/img/destinations/destination-monaco.webp" alt="Business Dinners" title="🍽️ Business Dinners" description="Transport to Michelin-starred restaurants for your client meetings." link="/en/contact" />
         <CategoryCard image="/assets/img/fun-buzz/OIPblack.jpg" alt="Roadshows" title="📈 Roadshows" description="Complex logistics for your presentation tours." link="/en/contact" />
       </div>
     </section>

@@ -5,7 +5,7 @@ const initCookieBanner = () => {
     banner.className = 'cookie-banner';
     banner.innerHTML = `
         <p>Nous utilisons des cookies pour le bon fonctionnement du site et, avec votre accord, pour des mesures d'audience anonymisées. 
-        <a href="/mentions-legales-rgpd.html">Politique de confidentialité</a></p>
+        <a href="/mentions-legales-rgpd/">Politique de confidentialité</a></p>
         <div class="cookie-buttons">
           <button id="accept-cookies" class="cookie-btn cookie-btn-accept">Accepter</button>
           <button id="reject-cookies" class="cookie-btn cookie-btn-reject">Refuser</button>

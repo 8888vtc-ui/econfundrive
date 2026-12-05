@@ -5,11 +5,11 @@ import SectionImageText from '../components/SectionImageText.astro';
 import CategoryCard from '../components/CategoryCard.astro';
 
 const title = "Côte d'Azur en Famille : Guide & Transport VTC | ECOFUNDRIVE";
-const description = "Découvrez la Côte d'Azur avec vos enfants sans stress. Marineland, Musée Océanographique, plages. Chauffeur VTC équipé de sièges auto et d'espace.";
+const description = "Préparez vos sorties en famille sur la Côte d'Azur : Musée Océanographique, Parc Phoenix et plages. Demandez les équipements enfants lors de la réservation.";
 const keywords = [
   'VTC famille Côte d\'Azur',
   'chauffeur siège bébé Nice',
-  'visiter Marineland navette',
+  'sortie famille Côte d\'Azur',
   'transport famille aéroport Nice',
   'activités enfants Côte d\'Azur'
 ];
@@ -39,14 +39,14 @@ const keywords = [
       "logo": { "@type": "ImageObject", "url": "https://www.ecofundrive.com/assets/img/logo/logo.webp" }
     },
     "datePublished": "2024-03-01",
-    "dateModified": new Date().toISOString().split('T')[0]
+    "dateModified": "2026-12-05"
   }}
 >
   <PageHero 
     title="La Côte d'Azur en Famille"
-    subtitle="Voyagez sereinement avec vos enfants. Sièges auto gratuits, véhicules spacieux et itinéraires adaptés."
+    subtitle="Voyagez avec vos enfants. Précisez vos besoins en sièges auto et la composition du groupe lors de la demande."
     backgroundImage="/assets/img/fun-buzz/OIPint.jpg"
-    badge="SIÈGES BÉBÉ GRATUITS • VAN 7 PLACES"
+    badge="FAMILLE • ÉQUIPEMENTS SUR DEMANDE"
   />
 
   <main class="page-content">
@@ -58,21 +58,19 @@ const keywords = [
       alt="VTC Van VW ID Buzz V-Class famille"
       imageSide="right"
       ctaText="Réserver un Van Familial"
-      ctaLink="/reservation"
+      ctaLink="/contact"
     >
       <p class="fade-in-section">
         Oubliez la galère des transports en commun bondés ou la fatigue de la conduite. Nos <strong>Vans Van VW ID Buzz 7 places</strong> peuvent accueillir confortablement jusqu'à 7 passagers et tous vos bagages.
       </p>
       <p class="fade-in-section">
-        <strong>La sécurité avant tout :</strong> Sur simple demande, nous équipons le véhicule de sièges bébé et de rehausseurs adaptés à l'âge de vos enfants, <strong>sans aucun supplément</strong>.
+        <strong>Pour les équipements enfants :</strong> indiquez l'âge et la taille de chaque enfant lors de la réservation afin de confirmer la disponibilité et l'adaptation des sièges.
       </p>
       <div class="family-features fade-in-section">
-        <div class="feature">✅ Sièges bébé gratuits</div>
-        <div class="feature">✅ Rehausseurs disponibles</div>
-        <div class="feature">✅ Climatisation individuelle</div>
-        <div class="feature">✅ Prises USB pour tablettes</div>
-        <div class="feature">✅ Espace poussettes</div>
-        <div class="feature">✅ Conduite douce garantie</div>
+        <div class="feature">✅ Équipements enfants sur demande</div>
+        <div class="feature">✅ Besoins confirmés à la réservation</div>
+        <div class="feature">✅ Capacité et bagages à préciser</div>
+        <div class="feature">✅ Itinéraire défini avec le chauffeur</div>
       </div>
     </SectionImageText>
 
@@ -81,57 +79,30 @@ const keywords = [
       <h2 class="section-title text-center mb-xl">🎢 Les Meilleures Activités Famille</h2>
       <div class="grid-3-cols">
         <CategoryCard
-          image="/assets/img/destinations/vtc-antibes.webp"
-          alt="Marineland Antibes"
-          title="Marineland"
-          description="Le plus grand parc marin d'Europe ! Orques, dauphins, otaries... Un spectacle inoubliable pour petits et grands. Aquasplash juste à côté."
-          link="/reservation"
-        />
-        <CategoryCard
           image="/assets/img/destinations/destination-monaco.webp"
           alt="Musée Océanographique Monaco"
           title="Musée Océanographique"
           description="Un temple de la mer accroché à la falaise. Lagon aux requins, bassin tactile pour toucher les étoiles de mer, et vue panoramique."
-          link="/reservation"
+          link="/contact"
         />
         <CategoryCard
-          image="/assets/img/hero/hero-ete.webp"
+          image="/assets/img/hero/fleet-hero.webp"
           alt="Plages surveillées Nice"
           title="Plages & Baignades"
-          description="Des plages surveillées l'été, des criques secrètes, des parcs aquatiques... La Méditerranée à 26°C pour des baignades inoubliables."
-          link="/reservation"
+          description="Choisissez votre plage et précisez l'adresse souhaitée lors de la demande de trajet."
+          link="/contact"
         />
       </div>
     </section>
 
-    <!-- MARINELAND SECTION -->
-    <SectionImageText
-      title="Journée Parc à Marineland (Antibes)"
-      image="/assets/img/fun-buzz/OIPhh.jpg"
-      alt="Marineland parc marin Antibes"
-      imageSide="left"
-      ctaText="Navette Marineland"
-      ctaLink="/reservation"
-    >
-      <p class="fade-in-section">
-        Vivez une journée magique au plus grand parc marin d'Europe. <strong>Orques, dauphins, otaries</strong>... Un spectacle inoubliable pour les petits comme pour les grands.
-      </p>
-      <p class="fade-in-section">
-        Pour éviter le stress du parking (souvent complet en été), nous vous déposons <strong>juste devant l'entrée</strong> du parc et nous revenons vous chercher à l'heure qui vous convient, même après le spectacle nocturne.
-      </p>
-      <p class="fade-in-section">
-        Profitez aussi d'<strong>Aquasplash</strong> juste à côté pour une journée 100% aquatique !
-      </p>
-    </SectionImageText>
-
     <!-- MONACO AVEC ENFANTS -->
     <SectionImageText
       title="Monaco avec les Enfants"
-      image="/assets/img/destinations/destination-mont-carlo.webp"
+      image="/assets/img/destinations/destination-monaco.webp"
       alt="Musée Océanographique Monaco famille"
       imageSide="right"
       ctaText="Excursion Monaco Famille"
-      ctaLink="/reservation"
+      ctaLink="/contact"
     >
       <p class="fade-in-section">
         Monaco n'est pas que glamour et casinos ! Le <strong>Musée Océanographique</strong> est fascinant pour les enfants : lagon aux requins, bassin tactile où ils peuvent toucher des étoiles de mer, et l'Île aux Tortues sur le toit-terrasse.
@@ -147,7 +118,7 @@ const keywords = [
       <div class="ideas-grid">
         <div class="idea-card">
           <h3>🌴 Parc Phoenix (Nice)</h3>
-          <p>Un immense jardin botanique et zoologique à l'entrée de Nice. Idéal pour une balade tranquille au milieu des plantes exotiques et des animaux. <strong>Entrée gratuite pour les enfants !</strong></p>
+          <p>Un jardin botanique et zoologique situé à Nice. Vérifiez les informations pratiques et les horaires auprès du parc avant votre visite.</p>
         </div>
         <div class="idea-card">
           <h3>🏝️ Île Sainte-Marguerite (Cannes)</h3>
@@ -170,7 +141,7 @@ const keywords = [
         <h2>Prêts pour des Vacances Zen ?</h2>
         <p>Réservez dès maintenant votre transport familial et assurez-vous de la disponibilité des sièges auto adaptés à l'âge de vos enfants.</p>
         <div class="cta-buttons">
-          <a href="/reservation" class="btn-gold">Réserver mon Van Familial</a>
+          <a href="/contact" class="btn-gold">Réserver mon Van Familial</a>
           <a href="https://wa.me/33616552811" class="btn-outline">Question WhatsApp</a>
         </div>
         <p class="cta-tip">💡 Précisez l'âge de vos enfants lors de la réservation pour les sièges adaptés.</p>

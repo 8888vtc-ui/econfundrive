@@ -1,0 +1,527 @@
+---
+// Interactive Riviera Tour Planner - "Composez Votre Circuit Privé"
+---
+
+<div class="tour-planner-wrapper py-xl" id="planificateur-tour">
+  <div class="container">
+    <div class="section-title-wrap text-center fade-in-section">
+      <span class="section-kicker">100% Personnalisable</span>
+      <h2 class="section-main-heading">Composez Votre Excursion Privée</h2>
+      <p class="section-main-subtitle">
+        Cochez les lieux emblématiques que vous rêvez de visiter. Notre algorithme calcule votre temps d'escale conseillé et configure votre devis sur-mesure.
+      </p>
+    </div>
+
+    <div class="planner-box fade-in-section">
+      <div class="planner-grid">
+        
+        <!-- COLONNE GAUCHE : SÉLECTEUR D'ÉTAPES -->
+        <div class="planner-stops-col">
+          <div class="col-header">
+            <h3>1. Choisissez vos Étapes Favorites</h3>
+            <span class="badge-hint">Cliquez pour ajouter au circuit</span>
+          </div>
+
+          <div class="stops-selection-grid">
+            
+            <button type="button" class="stop-btn active" data-id="eze" data-name="Èze Village Perché & Parfumerie" data-hours="1.5" onclick="toggleTourStop(this)">
+              <div class="stop-btn-check">✓</div>
+              <div class="stop-btn-info">
+                <span class="stop-name">Èze Village Perché & Parfumerie</span>
+                <span class="stop-time">⏱️ 1h30 conseillée • Panorama féerique à 400m d'altitude</span>
+              </div>
+            </button>
+
+            <button type="button" class="stop-btn active" data-id="monaco" data-name="Monaco Monte-Carlo & Palais Princier" data-hours="2" onclick="toggleTourStop(this)">
+              <div class="stop-btn-check">✓</div>
+              <div class="stop-btn-info">
+                <span class="stop-name">Monaco Monte-Carlo & Palais Princier</span>
+                <span class="stop-time">⏱️ 2h conseillées • Relève de la garde, Casino & F1 circuit</span>
+              </div>
+            </button>
+
+            <button type="button" class="stop-btn" data-id="nice" data-name="Nice Promenade & Colline du Château" data-hours="1" onclick="toggleTourStop(this)">
+              <div class="stop-btn-check">+</div>
+              <div class="stop-btn-info">
+                <span class="stop-name">Nice Promenade & Colline du Château</span>
+                <span class="stop-time">⏱️ 1h conseillée • Vue baie des Anges et cascade</span>
+              </div>
+            </button>
+
+            <button type="button" class="stop-btn" data-id="bellet" data-name="Dégustation Vignoble Château de Bellet" data-hours="2" onclick="toggleTourStop(this)">
+              <div class="stop-btn-check">+</div>
+              <div class="stop-btn-info">
+                <span class="stop-name">Dégustation Vignobles de Bellet</span>
+                <span class="stop-time">⏱️ 2h conseillées • Vins de prestige & caves privées</span>
+              </div>
+            </button>
+
+            <button type="button" class="stop-btn" data-id="capferrat" data-name="Saint-Jean-Cap-Ferrat & Villa Rothschild" data-hours="1.5" onclick="toggleTourStop(this)">
+              <div class="stop-btn-check">+</div>
+              <div class="stop-btn-info">
+                <span class="stop-name">Cap-Ferrat & Villa Ephrussi de Rothschild</span>
+                <span class="stop-time">⏱️ 1h30 conseillée • Jardins remarquables et mer azur</span>
+              </div>
+            </button>
+
+            <button type="button" class="stop-btn" data-id="stpaul" data-name="Saint-Paul-de-Vence Cité d'Artistes" data-hours="1.5" onclick="toggleTourStop(this)">
+              <div class="stop-btn-check">+</div>
+              <div class="stop-btn-info">
+                <span class="stop-name">Saint-Paul-de-Vence Cité d'Artistes</span>
+                <span class="stop-time">⏱️ 1h30 conseillée • Galeries d'art, remparts & ruelles</span>
+              </div>
+            </button>
+
+            <button type="button" class="stop-btn" data-id="cannes" data-name="Cannes - La Croisette & Palais" data-hours="1.5" onclick="toggleTourStop(this)">
+              <div class="stop-btn-check">+</div>
+              <div class="stop-btn-info">
+                <span class="stop-name">Cannes - La Croisette & Palais</span>
+                <span class="stop-time">⏱️ 1h30 conseillée • Marches du Festival, boutiques luxe</span>
+              </div>
+            </button>
+
+          </div>
+        </div>
+
+        <!-- COLONNE DROITE : RÉSUMÉ EN DIRECT DU CIRCUIT -->
+        <div class="planner-summary-col">
+          <div class="summary-card">
+            <div class="summary-card-header">
+              <span class="badge-prestige">VOTRE PROGRAMME SUR-MESURE</span>
+              <h3 id="tour-summary-formula">Formule Demi-Journée Conseillée</h3>
+            </div>
+
+            <div class="summary-stats-grid">
+              <div class="summary-stat-box">
+                <span class="stat-value" id="tour-total-stops">2</span>
+                <span class="stat-label">Étapes choisies</span>
+              </div>
+              <div class="summary-stat-box">
+                <span class="stat-value" id="tour-total-hours">3.5h</span>
+                <span class="stat-label">Temps estimé</span>
+              </div>
+            </div>
+
+            <!-- CHOIX NOMBRE DE PASSAGERS -->
+            <div class="passengers-choice">
+              <label>Nombre de voyageurs :</label>
+              <div class="passengers-btns">
+                <button type="button" class="pass-btn active" data-pass="1-3" onclick="selectPassengerTier(this)">
+                  <span>Couple / Solo (1-3 pers)</span>
+                  <small>Berline Mercedes</small>
+                </button>
+                <button type="button" class="pass-btn" data-pass="4-8" onclick="selectPassengerTier(this)">
+                  <span>Groupe / Famille (4-8 pers)</span>
+                  <small>Van Mercedes V</small>
+                </button>
+              </div>
+            </div>
+
+            <!-- ITINÉRAIRE EN COURS -->
+            <div class="active-itinerary-preview">
+              <span class="preview-title">Itinéraire composé :</span>
+              <ul id="tour-stops-list">
+                <li>📍 Prise en charge à votre hôtel ou villa</li>
+                <li>✓ Èze Village Perché & Parfumerie</li>
+                <li>✓ Monaco Monte-Carlo & Palais Princier</li>
+                <li>🏁 Retour à votre convenance</li>
+              </ul>
+            </div>
+
+            <!-- PRIX INDICATIF ET BOUTON D'ACTION -->
+            <div class="pricing-cta-box">
+              <div class="price-display">
+                <span class="price-from">Tarif indicatif tout compris :</span>
+                <span class="price-val" id="tour-estimated-price">Dès 280€</span>
+              </div>
+              <button type="button" class="btn-gold gold-shimmer" onclick="sendCustomTourBooking()" style="width:100%;">
+                <span>💬 Réserver ce circuit via WhatsApp</span>
+              </button>
+              <a href="/contact#formulaire" class="btn-gold-outline" style="width:100%; margin-top:0.75rem; text-align:center;">
+                Demander un devis détaillé par email
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .tour-planner-wrapper {
+    background: #0b0d17;
+    color: #ffffff;
+    border-top: 1px solid rgba(229, 192, 91, 0.2);
+  }
+
+  .planner-box {
+    max-width: 1150px;
+    margin: 0 auto;
+    background: #111424;
+    border: 1px solid rgba(229, 192, 91, 0.35);
+    border-radius: 24px;
+    padding: 2.5rem;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+  }
+
+  @media (max-width: 768px) {
+    .planner-box {
+      padding: 1.5rem 1rem;
+    }
+  }
+
+  .planner-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 2.5rem;
+  }
+
+  @media (max-width: 992px) {
+    .planner-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .col-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .col-header h3 {
+    color: #ffffff;
+    font-size: 1.25rem;
+    margin: 0;
+  }
+
+  .badge-hint {
+    font-size: 0.75rem;
+    color: #e5c05b;
+    background: rgba(229, 192, 91, 0.15);
+    padding: 0.25rem 0.65rem;
+    border-radius: 50px;
+    border: 1px solid rgba(229, 192, 91, 0.3);
+  }
+
+  .stops-selection-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .stop-btn {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #0b0d17;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+    color: #e2e8f0;
+    font-family: inherit;
+  }
+
+  .stop-btn:hover {
+    border-color: rgba(229, 192, 91, 0.5);
+    background: rgba(229, 192, 91, 0.05);
+    transform: translateX(4px);
+  }
+
+  .stop-btn.active {
+    border-color: #e5c05b;
+    background: rgba(229, 192, 91, 0.12);
+  }
+
+  .stop-btn-check {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    flex-shrink: 0;
+    transition: all 0.2s;
+  }
+
+  .stop-btn.active .stop-btn-check {
+    background: #e5c05b;
+    color: #0b0d17;
+  }
+
+  .stop-name {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.2rem;
+  }
+
+  .stop-time {
+    display: block;
+    font-size: 0.8rem;
+    color: #94a3b8;
+  }
+
+  /* RÉSUMÉ CARTE */
+  .summary-card {
+    background: #0b0d17;
+    border: 1px solid rgba(229, 192, 91, 0.3);
+    border-radius: 18px;
+    padding: 2rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .badge-prestige {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #e5c05b;
+    letter-spacing: 0.08em;
+    display: block;
+    margin-bottom: 0.4rem;
+  }
+
+  .summary-card-header h3 {
+    color: #ffffff;
+    font-size: 1.35rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-stat-box {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .stat-value {
+    display: block;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #e5c05b;
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+    color: #94a3b8;
+  }
+
+  .passengers-choice {
+    margin-bottom: 1.5rem;
+  }
+
+  .passengers-choice label {
+    display: block;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .passengers-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .pass-btn {
+    background: #111424;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 0.75rem 0.5rem;
+    cursor: pointer;
+    color: #e2e8f0;
+    text-align: center;
+    transition: all 0.2s;
+    font-family: inherit;
+  }
+
+  .pass-btn span {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+
+  .pass-btn small {
+    display: block;
+    font-size: 0.75rem;
+    color: #94a3b8;
+  }
+
+  .pass-btn.active {
+    border-color: #e5c05b;
+    background: rgba(229, 192, 91, 0.15);
+  }
+
+  .active-itinerary-preview {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+    flex: 1;
+  }
+
+  .preview-title {
+    display: block;
+    font-size: 0.8rem;
+    color: #e5c05b;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+  }
+
+  .active-itinerary-preview ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .pricing-cta-box {
+    margin-top: auto;
+  }
+
+  .price-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .price-from {
+    font-size: 0.85rem;
+    color: #94a3b8;
+  }
+
+  .price-val {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #e5c05b;
+  }
+</style>
+
+<script is:inline>
+  let tourPlannerState = {
+    selectedStops: [
+      { id: 'eze', name: 'Èze Village Perché & Parfumerie', hours: 1.5 },
+      { id: 'monaco', name: 'Monaco Monte-Carlo & Palais Princier', hours: 2 }
+    ],
+    tier: '1-3'
+  };
+
+  function toggleTourStop(btn) {
+    const id = btn.dataset.id;
+    const name = btn.dataset.name;
+    const hours = parseFloat(btn.dataset.hours);
+
+    const checkEl = btn.querySelector('.stop-btn-check');
+
+    const index = tourPlannerState.selectedStops.findIndex(s => s.id === id);
+    if (index > -1) {
+      if (tourPlannerState.selectedStops.length <= 1) {
+        alert('Veuillez conserver au moins 1 étape dans votre circuit.');
+        return;
+      }
+      tourPlannerState.selectedStops.splice(index, 1);
+      btn.classList.remove('active');
+      if (checkEl) checkEl.textContent = '+';
+    } else {
+      tourPlannerState.selectedStops.push({ id, name, hours });
+      btn.classList.add('active');
+      if (checkEl) checkEl.textContent = '✓';
+    }
+
+    renderTourSummary();
+  }
+
+  function selectPassengerTier(btn) {
+    document.querySelectorAll('.pass-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    tourPlannerState.tier = btn.dataset.pass;
+    renderTourSummary();
+  }
+
+  function renderTourSummary() {
+    const count = tourPlannerState.selectedStops.length;
+    let totalHours = tourPlannerState.selectedStops.reduce((acc, s) => acc + s.hours, 0);
+
+    const stopsCountEl = document.getElementById('tour-total-stops');
+    const hoursEl = document.getElementById('tour-total-hours');
+    const formulaEl = document.getElementById('tour-summary-formula');
+    const priceEl = document.getElementById('tour-estimated-price');
+    const listEl = document.getElementById('tour-stops-list');
+
+    if (stopsCountEl) stopsCountEl.textContent = count;
+    if (hoursEl) hoursEl.textContent = totalHours + 'h';
+
+    let isFullDay = totalHours > 4;
+    if (formulaEl) {
+      formulaEl.textContent = isFullDay ? 'Formule Journée Complète Conseillée' : 'Formule Demi-Journée Conseillée';
+    }
+
+    // Prix indicatif selon le véhicule et la durée
+    let basePrice = 0;
+    if (tourPlannerState.tier === '1-3') {
+      basePrice = isFullDay ? 550 : 280;
+    } else {
+      basePrice = isFullDay ? 750 : 380;
+    }
+    if (priceEl) priceEl.textContent = `Dès ${basePrice}€`;
+
+    // Liste des arrêts
+    if (listEl) {
+      listEl.innerHTML = `
+        <li>📍 Prise en charge à votre hôtel ou villa</li>
+        ${tourPlannerState.selectedStops.map(s => `<li>✓ ${s.name}</li>`).join('')}
+        <li>🏁 Retour personnalisé à votre convenance</li>
+      `;
+    }
+  }
+
+  function sendCustomTourBooking() {
+    const stopsNames = tourPlannerState.selectedStops.map(s => s.name).join(' ➔ ');
+    const vehName = tourPlannerState.tier === '1-3' ? 'Berline Mercedes (1-3 passagers)' : 'Van Mercedes Classe V (4-8 passagers)';
+    let totalHours = tourPlannerState.selectedStops.reduce((acc, s) => acc + s.hours, 0);
+
+    let msg = `🌟 PROJET D'EXCURSION PRIVÉE SUR-MESURE - ECOFUNDRIVE\n\n`;
+    msg += `🗺️ Étapes souhaitées : ${stopsNames}\n`;
+    msg += `⏱️ Durée estimée : ~${totalHours} heures\n`;
+    msg += `🚘 Véhicule conseillé : ${vehName}\n\n`;
+    msg += `Pouvez-vous me proposer un programme détaillé et un tarif fixe ?`;
+
+    const waUrl = 'https://wa.me/33616552811?text=' + encodeURIComponent(msg);
+    window.open(waUrl, '_blank');
+  }
+
+  document.addEventListener('DOMContentLoaded', renderTourSummary);
+</script>

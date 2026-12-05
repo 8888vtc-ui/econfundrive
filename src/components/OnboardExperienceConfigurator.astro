@@ -1,0 +1,503 @@
+---
+// Onboard VIP Experience Configurator - "The Riviera Bespoke Drive"
+// Module d'expérience sur-mesure à bord pour VTC de prestige
+---
+
+<section class="onboard-configurator-section py-xl" id="experience-sur-mesure">
+  <div class="container">
+    <div class="section-title-wrap text-center fade-in-section">
+      <span class="section-kicker">L'Art du Voyage Sur-Mesure</span>
+      <h2 class="section-main-heading">Personnalisez Votre Expérience à Bord</h2>
+      <p class="section-main-subtitle">
+        Bien plus qu'un simple trajet. Choisissez l'ambiance, la température et les attentions de votre chauffeur privé avant même de monter à bord.
+      </p>
+    </div>
+
+    <div class="configurator-card-wrapper fade-in-section">
+      <div class="configurator-inner">
+
+        <!-- ÉTAPE 1 : VÉHICULE -->
+        <div class="config-block">
+          <div class="config-header">
+            <span class="config-num">1</span>
+            <div class="config-titles">
+              <h3>Sélectionnez votre Catégorie</h3>
+              <p>Berline raffinée ou Van d'affaires grand volume</p>
+            </div>
+          </div>
+          <div class="config-options-grid vehicle-grid">
+            <button type="button" class="config-opt-btn active" data-group="vehicle" data-value="Berline Executive (Mercedes Classe E)" onclick="selectConfigOption(this)">
+              <div class="opt-badge">1 à 3 passagers</div>
+              <div class="opt-icon">🚘</div>
+              <div class="opt-title">Berline Executive</div>
+              <div class="opt-sub">Mercedes Classe E • Cuir & Silence</div>
+            </button>
+            <button type="button" class="config-opt-btn" data-group="vehicle" data-value="Van Prestige (Mercedes Classe V)" onclick="selectConfigOption(this)">
+              <div class="opt-badge">Jusqu'à 8 passagers</div>
+              <div class="opt-icon">🚐</div>
+              <div class="opt-title">Van Prestige</div>
+              <div class="opt-sub">Mercedes Classe V • Salon d'affaires</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- ÉTAPE 2 : AMBIANCE SONORE -->
+        <div class="config-block">
+          <div class="config-header">
+            <span class="config-num">2</span>
+            <div class="config-titles">
+              <h3>Ambiance Sonore & Acoustique</h3>
+              <p>Quelle musique vous accompagnera sur les corniches de la Riviera ?</p>
+            </div>
+          </div>
+          <div class="config-options-grid">
+            <button type="button" class="config-opt-btn active" data-group="music" data-value="Riviera Jazz & Lounge" onclick="selectConfigOption(this)">
+              <span class="opt-emoji">🎷</span>
+              <span class="opt-text">Riviera Jazz & Lounge</span>
+            </button>
+            <button type="button" class="config-opt-btn" data-group="music" data-value="Deep House Sunset" onclick="selectConfigOption(this)">
+              <span class="opt-emoji">🌅</span>
+              <span class="opt-text">Deep House Sunset</span>
+            </button>
+            <button type="button" class="config-opt-btn" data-group="music" data-value="Silence Absolu & Concentration" onclick="selectConfigOption(this)">
+              <span class="opt-emoji">🤫</span>
+              <span class="opt-text">Silence Absolu & Repos</span>
+            </button>
+            <button type="button" class="config-opt-btn" data-group="music" data-value="Bluetooth Libre (Votre Playlist)" onclick="selectConfigOption(this)">
+              <span class="opt-emoji">📱</span>
+              <span class="opt-text">Connexion Bluetooth Libre</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ÉTAPE 3 : TEMPÉRATURE & CLIMAT -->
+        <div class="config-block">
+          <div class="config-header">
+            <span class="config-num">3</span>
+            <div class="config-titles">
+              <h3>Température de Cabine Idéale</h3>
+              <p>Votre véhicule sera préparé et tempéré dès l'accueil</p>
+            </div>
+          </div>
+          <div class="config-options-grid temp-grid">
+            <button type="button" class="config-opt-btn" data-group="temp" data-value="20°C (Frais Vivifiant)" onclick="selectConfigOption(this)">
+              <span class="opt-emoji">❄️</span>
+              <span class="opt-text">20°C (Frais & Tonique)</span>
+            </button>
+            <button type="button" class="config-opt-btn active" data-group="temp" data-value="21°C (Température Parfaite)" onclick="selectConfigOption(this)">
+              <span class="opt-emoji">✨</span>
+              <span class="opt-text">21°C (Température Idéale)</span>
+            </button>
+            <button type="button" class="config-opt-btn" data-group="temp" data-value="22°C (Douceur Chaleureuse)" onclick="selectConfigOption(this)">
+              <span class="opt-emoji">☀️</span>
+              <span class="opt-text">22°C (Douceur Confort)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ÉTAPE 4 : RAFRAÎCHISSEMENTS & ATTENTIONS -->
+        <div class="config-block">
+          <div class="config-header">
+            <span class="config-num">4</span>
+            <div class="config-titles">
+              <h3>Attentions & Privilèges Inclus</h3>
+              <p>Cochez les attentions que vous souhaitez à bord</p>
+            </div>
+          </div>
+          <div class="config-checkboxes-grid">
+            <label class="custom-check-card">
+              <input type="checkbox" id="check-water" checked value="Eaux minérales fraîches (Plate & Pétillante)">
+              <span class="check-box"></span>
+              <div class="check-content">
+                <strong>💧 Bouteilles d'eau fraîches</strong>
+                <span>Evian & San Pellegrino au frais</span>
+              </div>
+            </label>
+            <label class="custom-check-card">
+              <input type="checkbox" id="check-press" checked value="Presse quotidienne & chargeurs multi-formats">
+              <span class="check-box"></span>
+              <div class="check-content">
+                <strong>📰 Presse & Chargeurs rapides</strong>
+                <span>Financial Times, Les Échos, câbles iPhone & USB-C</span>
+              </div>
+            </label>
+            <label class="custom-check-card">
+              <input type="checkbox" id="check-child" value="Siège enfant ou bébé sécurisé">
+              <span class="check-box"></span>
+              <div class="check-content">
+                <strong>👶 Siège bébé / Rehausseur</strong>
+                <span>Installé gratuitement selon l'âge de votre enfant</span>
+              </div>
+            </label>
+            <label class="custom-check-card">
+              <input type="checkbox" id="check-champagne" value="Option Champagne de prestige au frais">
+              <span class="check-box"></span>
+              <div class="check-content">
+                <strong>🍾 Champagne & Flûtes en cristal</strong>
+                <span>Mise au frais sur demande préalable</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- PANNEAU RÉCAPITULATIF & ACTION -->
+        <div class="config-summary-bar">
+          <div class="summary-left">
+            <span class="summary-badge">⭐ VOTRE CONFIGURATION PRESTIGE</span>
+            <div id="config-live-summary" class="summary-text">
+              Berline Executive • Riviera Jazz • 21°C • Eaux fraîches & Presse
+            </div>
+          </div>
+          <div class="summary-right">
+            <button type="button" class="btn-gold gold-shimmer" onclick="confirmBespokeExperience()">
+              <span>Valider & Réserver ce Voyage</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .onboard-configurator-section {
+    background: #0b0d17;
+    color: #ffffff;
+    position: relative;
+    border-top: 1px solid rgba(229, 192, 91, 0.2);
+    border-bottom: 1px solid rgba(229, 192, 91, 0.2);
+  }
+
+  .configurator-card-wrapper {
+    max-width: 1050px;
+    margin: 0 auto;
+    background: #111424;
+    border: 1px solid rgba(229, 192, 91, 0.3);
+    border-radius: 24px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), 0 0 40px rgba(229, 192, 91, 0.08);
+    overflow: hidden;
+  }
+
+  .configurator-inner {
+    padding: 3rem;
+  }
+
+  @media (max-width: 768px) {
+    .configurator-inner {
+      padding: 1.75rem 1.25rem;
+    }
+  }
+
+  .config-block {
+    margin-bottom: 2.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    padding-bottom: 2.5rem;
+  }
+
+  .config-block:last-of-type {
+    border-bottom: none;
+    margin-bottom: 1.5rem;
+  }
+
+  .config-header {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .config-num {
+    width: 38px;
+    height: 38px;
+    background: linear-gradient(135deg, #e5c05b 0%, #c5a059 100%);
+    color: #0b0d17;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .config-titles h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+  }
+
+  .config-titles p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  /* BOUTONS D'OPTIONS */
+  .config-options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+
+  .vehicle-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 640px) {
+    .vehicle-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .config-opt-btn {
+    background: #0b0d17;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 1.25rem 1rem;
+    color: #e2e8f0;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    position: relative;
+    font-family: inherit;
+  }
+
+  .config-opt-btn:hover {
+    border-color: rgba(229, 192, 91, 0.6);
+    background: rgba(229, 192, 91, 0.05);
+    transform: translateY(-2px);
+  }
+
+  .config-opt-btn.active {
+    border-color: #e5c05b;
+    background: rgba(229, 192, 91, 0.12);
+    box-shadow: 0 0 20px rgba(229, 192, 91, 0.2);
+  }
+
+  .opt-badge {
+    position: absolute;
+    top: 0.85rem;
+    right: 0.85rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #f4d375;
+    background: rgba(229, 192, 91, 0.15);
+    padding: 0.2rem 0.6rem;
+    border-radius: 50px;
+    border: 1px solid rgba(229, 192, 91, 0.3);
+  }
+
+  .opt-icon {
+    font-size: 1.75rem;
+  }
+
+  .opt-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+  }
+
+  .opt-sub {
+    font-size: 0.8rem;
+    color: #94a3b8;
+  }
+
+  .opt-emoji {
+    font-size: 1.25rem;
+  }
+
+  .opt-text {
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+
+  /* CHECKBOXES ATTENTIONS */
+  .config-checkboxes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  @media (max-width: 768px) {
+    .config-checkboxes-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .custom-check-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #0b0d17;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .custom-check-card:hover {
+    border-color: rgba(229, 192, 91, 0.4);
+    background: rgba(229, 192, 91, 0.04);
+  }
+
+  .custom-check-card input[type="checkbox"] {
+    display: none;
+  }
+
+  .check-box {
+    width: 22px;
+    height: 22px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+    display: inline-block;
+    flex-shrink: 0;
+    position: relative;
+    transition: all 0.2s;
+  }
+
+  .custom-check-card input[type="checkbox"]:checked + .check-box {
+    background: #e5c05b;
+    border-color: #e5c05b;
+  }
+
+  .custom-check-card input[type="checkbox"]:checked + .check-box::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #0b0d17;
+    font-weight: 900;
+    font-size: 14px;
+  }
+
+  .check-content strong {
+    display: block;
+    font-size: 0.95rem;
+    color: #ffffff;
+    margin-bottom: 0.15rem;
+  }
+
+  .check-content span {
+    display: block;
+    font-size: 0.8rem;
+    color: #94a3b8;
+  }
+
+  /* BARRE RÉCAPITULATIF */
+  .config-summary-bar {
+    background: rgba(11, 13, 23, 0.9);
+    border: 1px solid rgba(229, 192, 91, 0.35);
+    border-radius: 16px;
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+  }
+
+  .summary-badge {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #e5c05b;
+    letter-spacing: 0.08em;
+    display: block;
+    margin-bottom: 0.35rem;
+  }
+
+  .summary-text {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #f8fafc;
+  }
+
+  @media (max-width: 768px) {
+    .config-summary-bar {
+      flex-direction: column;
+      align-items: stretch;
+      padding: 1.25rem;
+    }
+
+    .summary-right button {
+      width: 100%;
+    }
+  }
+</style>
+
+<script is:inline>
+  let bespokeConfig = {
+    vehicle: 'Berline Executive (Mercedes Classe E)',
+    music: 'Riviera Jazz & Lounge',
+    temp: '21°C (Température Parfaite)',
+    perks: ['Eaux minérales fraîches', 'Presse & Chargeurs rapides']
+  };
+
+  function selectConfigOption(btn) {
+    const group = btn.dataset.group;
+    const value = btn.dataset.value;
+
+    // Désélectionne les autres du même groupe
+    document.querySelectorAll(`.config-opt-btn[data-group="${group}"]`).forEach(b => {
+      b.classList.remove('active');
+    });
+
+    // Active celui cliqué
+    btn.classList.add('active');
+    bespokeConfig[group] = value;
+    updateLiveSummary();
+  }
+
+  function updateLiveSummary() {
+    const perksList = [];
+    if (document.getElementById('check-water')?.checked) perksList.push('Eaux fraîches');
+    if (document.getElementById('check-press')?.checked) perksList.push('Presse & Chargeurs');
+    if (document.getElementById('check-child')?.checked) perksList.push('Siège Enfant');
+    if (document.getElementById('check-champagne')?.checked) perksList.push('Champagne VIP');
+
+    bespokeConfig.perks = perksList;
+
+    const summaryEl = document.getElementById('config-live-summary');
+    if (summaryEl) {
+      const vehShort = bespokeConfig.vehicle.split(' ')[0] + ' ' + bespokeConfig.vehicle.split(' ')[1];
+      const musicShort = bespokeConfig.music.split(' ')[0];
+      const tempShort = bespokeConfig.temp.split(' ')[0];
+      const perksShort = perksList.length > 0 ? perksList.join(', ') : 'Standard';
+
+      summaryEl.textContent = `${vehShort} • Musique : ${musicShort} • Clim : ${tempShort} • ${perksShort}`;
+    }
+  }
+
+  // Écoute des cases à cocher
+  document.addEventListener('DOMContentLoaded', () => {
+    ['check-water', 'check-press', 'check-child', 'check-champagne'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener('change', updateLiveSummary);
+    });
+    updateLiveSummary();
+  });
+
+  // Valider et rediriger vers la réservation avec toutes les options pré-formatées
+  function confirmBespokeExperience() {
+    updateLiveSummary();
+    const perksStr = bespokeConfig.perks.length > 0 ? bespokeConfig.perks.join(', ') : 'Aucun';
+
+    let msg = `✨ RÉSERVATION EXPÉRIENCE SUR-MESURE VTC - ECOFUNDRIVE\n\n`;
+    msg += `🚘 Catégorie : ${bespokeConfig.vehicle}\n`;
+    msg += `🎶 Ambiance sonore : ${bespokeConfig.music}\n`;
+    msg += `🌡️ Climatisation : ${bespokeConfig.temp}\n`;
+    msg += `💎 Attentions souhaitées : ${perksStr}\n\n`;
+    msg += `Merci de m'indiquer vos disponibilités pour finaliser mon itinéraire.`;
+
+    const waUrl = 'https://wa.me/33616552811?text=' + encodeURIComponent(msg);
+    window.open(waUrl, '_blank');
+  }
+</script>

@@ -21,63 +21,66 @@ const breadcrumbItems = [
   breadcrumbItems={breadcrumbItems}
   keywords={["blog VTC", "actualités Côte d'Azur", "conseils voyage Nice", "chauffeur privé blog"]}
 >
-  <HeroBanner
-    title="Blog & Actualités"
-    subtitle="Conseils voyage, destinations et actualités VTC Côte d'Azur"
-    ctaText="Réserver un VTC"
-    ctaLink="/contact"
-    backgroundImage="/assets/img/fun-buzz/OIPhh.jpg"
-  />
+  <main>
+    <HeroBanner
+      title="Blog & Actualités"
+      subtitle="Conseils voyage, destinations et actualités VTC Côte d'Azur"
+      ctaText="Réserver un VTC"
+      ctaLink="/contact"
+      image="/assets/img/hero/fleet-hero.webp"
+      alt=""
+    />
 
-  <section class="blog-section">
-    <div class="container">
-      <div class="blog-intro">
-        <h2>Nos derniers articles</h2>
-        <p>Explorez la Côte d'Azur à travers nos conseils, découvrez les meilleures destinations et restez informé de nos actualités.</p>
-      </div>
+    <section class="blog-section">
+      <div class="container">
+        <div class="blog-intro">
+          <h2>Nos derniers articles</h2>
+          <p>Explorez la Côte d'Azur à travers nos conseils, découvrez les meilleures destinations et restez informé de nos actualités.</p>
+        </div>
 
-      <div class="blog-grid">
-        {posts.length > 0 ? (
-          posts.map((post) => (
-            <article class="blog-card">
-              {post.frontmatter.image && (
-                <div class="blog-card-image">
-                  <img 
-                    src={post.frontmatter.image} 
-                    alt={post.frontmatter.title}
-                    loading="lazy"
-                    width="400"
-                    height="250"
-                  />
+        <div class="blog-grid">
+          {posts.length > 0 ? (
+            posts.map((post) => (
+              <article class="blog-card">
+                {post.frontmatter.image && (
+                  <div class="blog-card-image">
+                    <img
+                      src={post.frontmatter.image}
+                      alt={post.frontmatter.title}
+                      loading="lazy"
+                      width="400"
+                      height="250"
+                    />
+                  </div>
+                )}
+                <div class="blog-card-content">
+                  <div class="blog-card-meta">
+                    <time datetime={post.frontmatter.date}>
+                      {new Date(post.frontmatter.date).toLocaleDateString('fr-FR', {
+                        year: 'numeric',
+                        month: 'long',
+                        day: 'numeric'
+                      })}
+                    </time>
+                    {post.frontmatter.category && (
+                      <span class="blog-category">{post.frontmatter.category}</span>
+                    )}
+                  </div>
+                  <h3><a href={post.url}>{post.frontmatter.title}</a></h3>
+                  <p>{post.frontmatter.excerpt}</p>
+                  <a href={post.url} class="blog-read-more">Lire la suite →</a>
                 </div>
-              )}
-              <div class="blog-card-content">
-                <div class="blog-card-meta">
-                  <time datetime={post.frontmatter.date}>
-                    {new Date(post.frontmatter.date).toLocaleDateString('fr-FR', {
-                      year: 'numeric',
-                      month: 'long',
-                      day: 'numeric'
-                    })}
-                  </time>
-                  {post.frontmatter.category && (
-                    <span class="blog-category">{post.frontmatter.category}</span>
-                  )}
-                </div>
-                <h3><a href={post.url}>{post.frontmatter.title}</a></h3>
-                <p>{post.frontmatter.excerpt}</p>
-                <a href={post.url} class="blog-read-more">Lire la suite →</a>
-              </div>
-            </article>
-          ))
-        ) : (
-          <div class="blog-empty">
-            <p>🚧 Les articles arrivent bientôt ! En attendant, <a href="/contact">contactez-nous</a> pour vos besoins de transport.</p>
-          </div>
-        )}
+              </article>
+            ))
+          ) : (
+            <div class="blog-empty">
+              <p>🚧 Les articles arrivent bientôt ! En attendant, <a href="/contact">contactez-nous</a> pour vos besoins de transport.</p>
+            </div>
+          )}
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 </BaseLayout>
 
 <style>

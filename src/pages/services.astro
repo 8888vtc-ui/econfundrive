@@ -1,15 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const title = "Services VTC Premium Côte d'Azur | ECOFUNDRIVE – Transfert, Business & Mariage";
-const description = "Découvrez l'excellence ECOFUNDRIVE. Transferts aéroport Nice, navettes privées Saint-Tropez & Monaco, chauffeurs business et organisation de transport événementiel.";
+const title = "Services VTC Côte d'Azur | Chauffeur privé – ECOFUNDRIVE";
+const description = "Services complets de transport avec chauffeur privé sur la Côte d'Azur. Transferts aéroport Nice, mise à disposition, trajets d'affaires et flottes événementielles.";
 const keywords = [
   "service VTC premium",
   "chauffeur privé Nice",
   "transfert aéroport Nice VTC",
   "location voiture avec chauffeur mariage",
   "chauffeur business Sophia Antipolis",
-  "navette festival de cannes"
+  "navette festival de cannes",
+  "flotte berline van vtc"
 ];
 
 const breadcrumbItems = [
@@ -30,452 +31,155 @@ const breadcrumbItems = [
     
     <!-- HERO SECTION -->
     <section class="services-hero">
-      <div class="hero-bg"></div>
+      <div class="hero-bg" style="background-image: url('/assets/img/hero/fleet-hero.webp'); background-size: cover; background-position: center;"></div>
       <div class="hero-overlay"></div>
       <div class="container hero-content fade-in-section">
-        <span class="hero-subtitle">VIBE CHILL & TRANSPORT PREMIUM</span>
-        <h1>Nos Services en Van ID Buzz</h1>
-        <p class="lead">Bien plus qu'un simple transport. Une expérience de mobilité colorée, fun et 100% électrique sur la French Riviera.</p>
+        <span class="hero-subtitle">EXCELLENCE & RIGUEUR PROFESSIONNELLE</span>
+        <h1>Nos Services de Transport VTC</h1>
+        <p class="lead">Une compagnie de transport complète disposant d'une flotte variée de Berlines et de Vans pour tous vos besoins privés, professionnels et événementiels.</p>
         <div class="hero-buttons">
-            <a href="/reservation" class="btn-gold">Réserver un Chauffeur</a>
-            <a href="#services-list" class="btn-outline">Découvrir nos offres</a>
+          <a href="/contact#formulaire" class="btn-gold">Réserver un Chauffeur</a>
+          <a href="#services-list" class="btn-outline">Découvrir nos offres</a>
         </div>
       </div>
     </section>
 
     <!-- SERVICES LIST SECTION -->
     <section id="services-list" class="services-wrapper">
-        <div class="container">
-            
-            <!-- Service 1 : Aéroport -->
-            <div class="service-card full-width fade-in-section">
-                <div class="service-image-box">
-                    <img src="/assets/img/fun-buzz/OIPblan.jpg" alt="Transfert Aéroport Nice VTC" loading="lazy" />
-                </div>
-                <div class="service-content">
-                    <div class="service-icon">✈️</div>
-                    <h2>Transferts Aéroports & Gares</h2>
-                    <p class="service-desc">
-                        Liaisons privées depuis et vers l'Aéroport Nice Côte d'Azur (NCE), l'aviation d'affaires de Cannes-Mandelieu et les gares TGV.
-                        Accueil pancarte, suivi de vol en temps réel et gestion des bagages. Commencez ou terminez votre voyage en toute sérénité.
-                    </p>
-                    <ul class="service-features">
-                        <li>Accueil VIP avec pancarte</li>
-                        <li>Attente gratuite en cas de retard</li>
-                        <li>Aide aux bagages</li>
-                    </ul>
-                    <a href="/reservation" class="link-gold">Réserver un transfert →</a>
-                </div>
-            </div>
-
-            <!-- Service 2 : Mise à disposition -->
-            <div class="service-card full-width reverse fade-in-section">
-                <div class="service-image-box">
-                    <img src="/assets/img/fun-buzz/681263469_10241088269927762_2493126442291772736_n.jpg" alt="Mise à disposition chauffeur privé" loading="lazy" />
-                </div>
-                <div class="service-content">
-                    <div class="service-icon">⏳</div>
-                    <h2>Mise à Disposition</h2>
-                    <p class="service-desc">
-                        Votre chauffeur personnel pour quelques heures ou plusieurs jours. Idéal pour le shopping à Monaco, les rendez-vous d'affaires multiples ou une visite touristique sans contraintes.
-                        Gardez une liberté totale sur votre emploi du temps.
-                    </p>
-                    <ul class="service-features">
-                        <li>Tarification à l'heure ou journée</li>
-                        <li>Itinéraire 100% flexible</li>
-                        <li>Chauffeur bilingue et discret</li>
-                    </ul>
-                    <a href="/contact" class="link-gold">Demander un forfait journée →</a>
-                </div>
-            </div>
-
-            <!-- Service 3 : Business & Événements -->
-            <div class="service-card full-width fade-in-section">
-                <div class="service-image-box">
-                    <img src="/assets/img/fun-buzz/OIPblan.jpg" alt="Chauffeur business congrès Cannes" loading="lazy" />
-                </div>
-                <div class="service-content">
-                    <div class="service-icon">💼</div>
-                    <h2>Team-Building & Événements</h2>
-                    <p class="service-desc">
-                        L'allié idéal pour des arrivées remarquées et pleines de bonne humeur ! Événements, mariages, soirées de gala ou team-buildings sur la côte.
-                        Nous transportons votre tribu dans un van au succès esthétique garanti.
-                    </p>
-                    <ul class="service-features">
-                        <li>Navettes événementielles</li>
-                        <li>Vans ID Buzz colorés</li>
-                        <li>Coordination logistique sur site</li>
-                    </ul>
-                    <a href="/vtc-mariage-cote-azur" class="link-gold">Voir nos offres mariages & events →</a>
-                </div>
-            </div>
-
+      <div class="container">
+        
+        <!-- Service 1 : Aéroports & Gares -->
+        <div class="service-card full-width fade-in-section">
+          <div class="service-image-box">
+            <img src="/assets/img/hero/hero-aeroport-nice.webp" alt="Transfert Aéroport Nice Côte d'Azur VTC" loading="lazy" />
+          </div>
+          <div class="service-content">
+            <div class="service-icon">✈️</div>
+            <h2>Transferts Aéroports & Gares</h2>
+            <p class="service-desc">
+              Liaisons privées directes depuis et vers l'Aéroport Nice Côte d'Azur (Terminal 1 & 2), l'aviation d'affaires de Cannes-Mandelieu et les gares TGV (Nice-Ville, Cannes, Antibes, Monaco-Monte-Carlo).
+              Accueil personnalisé avec pancarte nominative en zone d'arrivée, suivi des vols et des trains en temps réel avec attente gratuite en cas de retard, et prise en charge intégrale de vos bagages.
+            </p>
+            <ul class="service-features">
+              <li>Accueil VIP avec tablette / pancarte à votre nom</li>
+              <li>Attente sans frais supplémentaires lors des retards aériens</li>
+              <li>Véhicule adapté : Berline (1-3 pers) ou Van (jusqu'à 8 pers)</li>
+            </ul>
+            <a href="/contact?vehicule=berline#formulaire" class="link-gold">Réserver un transfert aéroport →</a>
+          </div>
         </div>
+
+        <!-- Service 2 : Déplacements Professionnels & Événements -->
+        <div class="service-card full-width reverse fade-in-section">
+          <div class="service-image-box">
+            <img src="/assets/img/hero/hero-business.webp" alt="Chauffeur business congrès Cannes et séminaires Monaco" loading="lazy" />
+          </div>
+          <div class="service-content">
+            <div class="service-icon">💼</div>
+            <h2>Déplacements Professionnels & Événements</h2>
+            <p class="service-desc">
+              Pour vos congrès au Palais des Festivals de Cannes (MIPIM, Cannes Lions, Festival du Film), le Grand Prix de Monaco, vos séminaires à Sophia-Antipolis ou vos mariages de prestige sur la Riviera.
+              Nous coordonnons des flottes entières de plusieurs véhicules avec chauffeurs en costume sombre, garantissant ponctualité, discrétion et professionnalisme.
+            </p>
+            <ul class="service-features">
+              <li>Coordination logistique de flottes multi-véhicules</li>
+              <li>Chauffeurs bilingues, discrets et courtois</li>
+              <li>Facturation groupée pour les entreprises</li>
+            </ul>
+            <a href="/contact?vehicule=flotte#formulaire" class="link-gold">Demander un devis événementiel →</a>
+          </div>
+        </div>
+
+        <!-- Service 3 : Trajets Toutes Distances -->
+        <div class="service-card full-width fade-in-section">
+          <div class="service-image-box">
+            <img src="/assets/img/fleet/berline-mercedes-classe-e.webp" alt="Liaisons toutes distances PACA et Italie" loading="lazy" />
+          </div>
+          <div class="service-content">
+            <div class="service-icon">🛣️</div>
+            <h2>Trajets Toutes Distances</h2>
+            <p class="service-desc">
+              Voyagez d'une ville à l'autre en toute sérénité. Que ce soit pour une liaison entre Nice, Cannes, Monaco et Saint-Tropez, un déplacement vers la Provence (Aix-en-Provence, Marseille) ou une liaison internationale vers l'Italie (Sanremo, Milan, Gênes) et les stations de ski alpines (Courchevel, Valberg, Isola 2000).
+            </p>
+            <ul class="service-features">
+              <li>Tarif fixe garanti dès la réservation</li>
+              <li>Grand confort sur les longs parcours avec rafraîchissements</li>
+              <li>Alternative premium au train et aux vols intérieurs</li>
+            </ul>
+            <a href="/transferts-longue-distance-paca" class="link-gold">Consulter nos trajets longue distance →</a>
+          </div>
+        </div>
+
+        <!-- Service 4 : Mise à Disposition -->
+        <div class="service-card full-width reverse fade-in-section">
+          <div class="service-image-box">
+            <img src="/assets/img/services/service-mise-disposition.webp" alt="Mise à disposition chauffeur privé van et berline" loading="lazy" />
+          </div>
+          <div class="service-content">
+            <div class="service-icon">⏳</div>
+            <h2>Mise à Disposition (À l'heure / À la journée)</h2>
+            <p class="service-desc">
+              Bénéficiez d'un chauffeur privé et de son véhicule exclusivement dédiés à vos besoins pendant quelques heures ou plusieurs journées. Idéal pour vos tournées de shopping à Monaco et Cannes, vos déjeuners d'affaires multiples ou vos soirées privées sans vous soucier du stationnement ni du retour.
+            </p>
+            <ul class="service-features">
+              <li>Formules flexibles à la demi-journée ou journée complète</li>
+              <li>Itinéraire modulable à volonté en temps réel</li>
+              <li>Attente continue de votre chauffeur sur place</li>
+            </ul>
+            <a href="/contact#formulaire" class="link-gold">Réserver une mise à disposition →</a>
+          </div>
+        </div>
+
+      </div>
     </section>
 
     <!-- PREMIUM FEATURES GRID -->
     <section class="features-section">
-        <div class="container fade-in-section">
-            <div class="section-title text-center">
-                <h2>L'Expérience ID Buzz Fun</h2>
-                <p>Voyager fun, oui. Mais toujours avec un confort ultra-premium !</p>
-            </div>
-            
-            <div class="features-grid">
-                <div class="feature-box">
-                    <div class="feature-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                    </div>
-                    <h3>Sécurité & Confidentialité</h3>
-                    <p>Chauffeurs agréés VTC, assurance professionnelle complète et discrétion absolue garantie.</p>
-                </div>
-                
-                <div class="feature-box">
-                    <div class="feature-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
-                    </div>
-                    <h3>Confort à bord</h3>
-                    <p>Wi-Fi 4G, chargeurs, bouteilles d'eau, bonbons et playlist personnalisée sur demande.</p>
-                </div>
-
-                <div class="feature-box">
-                    <div class="feature-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                    </div>
-                    <h3>Ponctualité 100%</h3>
-                    <p>Nous arrivons 15 minutes avant l'heure prévue. Votre sérénité est notre priorité.</p>
-                </div>
-            </div>
+      <div class="container fade-in-section">
+        <div class="section-title text-center">
+          <h2>Les Standards de la Flotte ECOFUNDRIVE</h2>
+          <p>Un niveau de service constant sur l'ensemble de notre gamme de véhicules.</p>
         </div>
+        
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+            <h3>Sécurité & Confidentialité</h3>
+            <p>Chauffeurs titulaires de la carte professionnelle VTC, assurances transport de personnes illimitées et secret professionnel garanti.</p>
+          </div>
+          
+          <div class="feature-box">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
+            </div>
+            <h3>Confort Haut de Gamme</h3>
+            <p>Wi-Fi 4G, chargeurs multi-formats, bouteilles d'eau minérale, climatisation régulée et propreté exemplaire à chaque départ.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <h3>Ponctualité Sans Faille</h3>
+            <p>Arrivée systématique de votre chauffeur 15 minutes avant l'heure prévue. Gestion rigoureuse des conditions de circulation azuréennes.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- CALL TO ACTION -->
-    <section class="cta-banner">
-        <div class="overlay"></div>
-        <div class="container cta-content fade-in-section">
-            <h2>Prêt pour un voyage d'exception ?</h2>
-            <p>Réservez votre chauffeur en quelques clics ou contactez-nous pour une demande sur mesure.</p>
-            <div class="cta-buttons">
-                <a href="/reservation" class="btn-gold">Réserver maintenant</a>
-                <a href="https://wa.me/33616552811" class="btn-whatsapp">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></path></svg>
-                    WhatsApp
-                </a>
-            </div>
+    <!-- SECTION CTA -->
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Prêt à organiser votre déplacement ?</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Contactez-nous pour recevoir un devis immédiat adapté à votre itinéraire et à la taille de votre groupe.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/contact#formulaire" class="btn-gold">Demander un Devis</a>
+          <a href="tel:+33616552811" class="btn-gold-outline">Appeler le 06 16 55 28 11</a>
         </div>
+      </div>
     </section>
 
   </main>
 </BaseLayout>
-
-<style>
-    /* HERO */
-    .services-hero {
-        position: relative;
-        height: 70vh;
-        min-height: 500px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        color: white;
-        margin-bottom: 2rem;
-    }
-
-    .hero-bg {
-        position: absolute;
-        inset: 0;
-        background-image: url('/assets/img/fun-buzz/682131531_10241074812431333_7704841538393990651_n.jpg');
-        background-size: cover;
-        background-position: center;
-        filter: brightness(0.7);
-        z-index: 1;
-    }
-
-    .hero-overlay {
-        position: absolute;
-        inset: 0;
-        background: linear-gradient(0deg, rgba(10,10,10,1) 0%, rgba(10,10,10,0.4) 50%, rgba(10,10,10,0.4) 100%);
-        z-index: 2;
-    }
-
-    .hero-content {
-        position: relative;
-        z-index: 3;
-        max-width: 900px;
-    }
-
-    .hero-subtitle {
-        display: inline-block;
-        padding: 5px 15px;
-        border: 1px solid rgba(0, 176, 240,0.5);
-        border-radius: 50px;
-        color: #00b0f0;
-        font-size: 0.8rem;
-        letter-spacing: 0.2rem;
-        margin-bottom: 1.5rem;
-        text-transform: uppercase;
-        background: rgba(10,10,10,0.5);
-        backdrop-filter: blur(5px);
-    }
-
-    .services-hero h1 {
-        font-size: clamp(2.5rem, 6vw, 4.5rem);
-        margin-bottom: 1.5rem;
-        font-weight: 700;
-        line-height: 1.1;
-        color: white;
-    }
-
-    .services-hero .lead {
-        font-size: 1.25rem;
-        color: #e0e0e0;
-        margin-bottom: 2.5rem;
-        font-weight: 300;
-    }
-
-    .hero-buttons {
-        display: flex;
-        gap: 1.5rem;
-        justify-content: center;
-        flex-wrap: wrap;
-    }
-
-    /* BUTTONS */
-    .btn-gold {
-        background: #00b0f0;
-        color: black;
-        padding: 1rem 2rem;
-        border-radius: 50px;
-        font-weight: 600;
-        text-decoration: none;
-        transition: all 0.3s;
-    }
-    .btn-gold:hover {
-        background: white;
-        transform: translateY(-3px);
-    }
-
-    .btn-outline {
-        border: 1px solid white;
-        color: white;
-        padding: 1rem 2rem;
-        border-radius: 50px;
-        font-weight: 600;
-        text-decoration: none;
-        transition: all 0.3s;
-    }
-    .btn-outline:hover {
-        background: white;
-        color: black;
-    }
-
-    /* SERVICES LIST */
-    .services-wrapper {
-        padding: 4rem 0;
-    }
-
-    .service-card {
-        display: flex;
-        align-items: center;
-        gap: 4rem;
-        margin-bottom: 6rem;
-    }
-
-    .service-card.reverse {
-        flex-direction: row-reverse;
-    }
-
-    .service-image-box {
-        flex: 1;
-        position: relative;
-    }
-
-    .service-image-box img {
-        width: 100%;
-        height: auto;
-        border-radius: 20px;
-        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
-        transition: transform 0.5s ease;
-    }
-
-    .service-card:hover .service-image-box img {
-        transform: scale(1.02);
-    }
-
-    .service-content {
-        flex: 1;
-        padding: 2rem;
-    }
-
-    .service-icon {
-        font-size: 2.5rem;
-        margin-bottom: 1rem;
-    }
-
-    .service-card h2 {
-        font-size: 2.5rem;
-        color: #1a1a1a;
-        margin-bottom: 1.5rem;
-        font-weight: 700;
-    }
-
-    .service-desc {
-        font-size: 1.1rem;
-        color: #555;
-        line-height: 1.7;
-        margin-bottom: 2rem;
-    }
-
-    .service-features li {
-        margin-bottom: 1rem;
-        position: relative;
-        padding-left: 25px;
-        color: #333;
-        font-weight: 500;
-        list-style: none;
-    }
-
-    .service-features li::before {
-        content: '✓';
-        color: #00b0f0;
-        position: absolute;
-        left: 0;
-        font-weight: bold;
-    }
-
-    .link-gold {
-        color: #00b0f0;
-        text-decoration: none;
-        font-weight: 700;
-        font-size: 1.1rem;
-        display: inline-block;
-        margin-top: 1rem;
-        transition: color 0.3s;
-    }
-    
-    .link-gold:hover {
-        color: #006b8c;
-        transform: translateX(5px);
-    }
-
-    /* FEATURES GRID */
-    .features-section {
-        background-color: #f8f8f8;
-        background-image: radial-gradient(#00b0f0 0.5px, transparent 0.5px), radial-gradient(#00b0f0 0.5px, #f8f8f8 0.5px);
-        background-size: 20px 20px;
-        background-position: 0 0, 10px 10px;
-        background-attachment: fixed;
-        padding: 6rem 0;
-    }
-    
-    .section-title h2 { font-size: 2.5rem; margin-bottom: 1rem; }
-    .section-title p { margin-bottom: 4rem; color: #666; font-size: 1.1rem; }
-
-    .features-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 2rem;
-    }
-
-    .feature-box {
-        background: white;
-        padding: 2.5rem;
-        border-radius: 20px;
-        text-align: center;
-        transition: transform 0.3s;
-        box-shadow: 0 5px 20px rgba(0,0,0,0.05);
-    }
-
-    .feature-box:hover {
-        transform: translateY(-10px);
-    }
-
-    .feature-icon {
-        width: 60px;
-        height: 60px;
-        background: rgba(0, 176, 240, 0.1);
-        color: #00b0f0;
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin: 0 auto 1.5rem;
-    }
-
-    .feature-box h3 {
-        margin-bottom: 1rem;
-        color: #1a1a1a;
-        font-size: 1.25rem;
-    }
-
-    .feature-box p {
-        color: #666;
-        font-size: 0.95rem;
-    }
-
-    /* CTA BANNER */
-    .cta-banner {
-        position: relative;
-        padding: 6rem 0;
-        background-image: url('/assets/img/hero/fun-buzz/2025-Volkswagen-ID.-Buzz_Cabana_Blue-VW-Bus.webp');
-        background-attachment: fixed;
-        background-size: cover;
-        background-position: center;
-        color: white;
-        text-align: center;
-    }
-
-    .cta-banner .overlay {
-        position: absolute;
-        inset: 0;
-        background: rgba(10,10,10,0.85);
-    }
-
-    .cta-content {
-        position: relative;
-        z-index: 2;
-    }
-    
-    .cta-content h2 { font-size: 2.5rem; margin-bottom: 1rem; }
-    .cta-content p { font-size: 1.2rem; color: #ccc; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; }
-
-    .cta-buttons {
-        display: flex;
-        justify-content: center;
-        gap: 1.5rem;
-        flex-wrap: wrap;
-    }
-    
-    .btn-whatsapp {
-        background: #25D366;
-        color: white;
-        padding: 1rem 2rem;
-        border-radius: 50px;
-        font-weight: 600;
-        text-decoration: none;
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-    }
-    
-    .btn-whatsapp:hover { background: #1ebc57; }
-
-    /* RESPONSIVE */
-    @media (max-width: 992px) {
-        .service-card, .service-card.reverse {
-            flex-direction: column;
-            gap: 2rem;
-            margin-bottom: 4rem;
-        }
-        
-        .service-image-box { width: 100%; }
-        .service-content { padding: 0; }
-        
-        .features-grid { grid-template-columns: 1fr; }
-    }
-    
-    @media (max-width: 768px) {
-        .services-hero h1 { font-size: 2.5rem; }
-    }
-</style>

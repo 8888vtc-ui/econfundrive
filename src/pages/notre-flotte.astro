@@ -1,0 +1,149 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = "Flotte VTC Côte d'Azur | Berlines & Vans – ECOFUNDRIVE";
+const description = "Découvrez la flotte de transport privé ECOFUNDRIVE sur la Côte d'Azur : Berlines exécutives (Mercedes Classe E) et Vans spacieux (Mercedes Classe V jusqu'à 8 places).";
+const keywords = [
+  'flotte VTC Côte d\'Azur',
+  'berline Mercedes chauffeur Nice',
+  'van Mercedes Classe V Nice',
+  'minibus luxe chauffeur Cannes',
+  'véhicule 7 places avec chauffeur Monaco',
+  'transport groupe VTC PACA'
+];
+
+const breadcrumbItems = [
+  { name: "Accueil", url: "/" },
+  { name: "Notre Flotte", url: "/notre-flotte" }
+];
+---
+
+<BaseLayout 
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="flotte"
+  canonical="/notre-flotte"
+  heroImage="/assets/img/hero/fleet-hero.webp"
+  breadcrumbItems={breadcrumbItems}
+>
+  <main id="main-content">
+    
+    <!-- HERO FLOTTE -->
+    <section class="services-hero">
+      <div class="hero-bg" style="background-image: url('/assets/img/hero/fleet-hero.webp'); background-size: cover; background-position: center;"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content fade-in-section">
+        <span class="hero-subtitle">EXCELLENCE, CONFORT & SÉCURITÉ</span>
+        <h1>Notre Flotte de Véhicules</h1>
+        <p class="lead">Des berlines haut de gamme et des vans spacieux récents, rigoureusement entretenus pour satisfaire les plus hautes exigences de transport.</p>
+        <div class="hero-buttons">
+          <a href="/contact#formulaire" class="btn-gold">Réserver un Véhicule</a>
+          <a href="#details-flotte" class="btn-outline">Découvrir les modèles</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRÉSENTATION DES CATÉGORIES -->
+    <section class="container py-xl fade-in-section" id="details-flotte">
+      
+      <!-- BERLINE -->
+      <div class="service-card full-width fade-in-section" style="margin-bottom: 4rem;">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/fleet/berline-mercedes-classe-e.webp" 
+            alt="Berline Mercedes Classe E chauffeur privé VTC Côte d'Azur" 
+            width="720"
+            height="405"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#c5a059; padding:4px 14px; border-radius:50px; font-weight:700; font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.75rem;">
+            ECOFUNDRIVE Executive Line • Confort & Affaires
+          </span>
+          <h2>Catégorie Berline (Mercedes Classe E ou équivalent)</h2>
+          <p class="service-desc">
+            La berline executive par excellence. Conçue pour offrir un silence de roulement exceptionnel et une assise ergonomique de premier ordre. Idéale pour les transferts vers les aéroports de Nice et Cannes-Mandelieu, ainsi que pour les rendez-vous professionnels et diplomatiques à Monaco.
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Capacité :</strong> 1 à 3 passagers | 3 valises standard</li>
+            <li><strong>Intérieur :</strong> Sellerie cuir grand confort, vitres teintées anti-regards</li>
+            <li><strong>Services à bord :</strong> Wi-Fi 4G haut débit, chargeurs smartphone multi-embouts, bouteilles d'eau minérale, lingettes rafraîchissantes</li>
+            <li><strong>Discrétion :</strong> Véhicule sobre, épuré, sans lettrage intrusif</li>
+          </ul>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="/contact?vehicule=berline#formulaire" class="btn-gold">Réserver la Berline</a>
+            <a href="https://wa.me/33616552811?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20Berline%20VTC" class="btn-gold-outline" target="_blank" rel="noopener noreferrer">Devis WhatsApp rapide</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- VAN -->
+      <div class="service-card full-width reverse fade-in-section">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/fleet/van-mercedes-classe-v.webp" 
+            alt="Van Mercedes Classe V de luxe avec salon cuir et portes coulissantes" 
+            width="720"
+            height="405"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#c5a059; padding:4px 14px; border-radius:50px; font-weight:700; font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.75rem;">
+            ECOFUNDRIVE Prestige Van Collection • Groupe & Famille
+          </span>
+          <h2>Catégorie Van (Mercedes Classe V ou équivalent)</h2>
+          <p class="service-desc">
+            L'espace et le raffinement réunis. Le Mercedes Classe V offre une modularité incomparable pour transporter votre équipe d'entreprise, votre famille ou vos invités d'honneur. Grâce à sa configuration salon et ses portes coulissantes électriques, chaque passager bénéficie d'une liberté de mouvement totale.
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Capacité :</strong> Jusqu'à 7 ou 8 passagers | 7 à 8 valises grand format</li>
+            <li><strong>Configuration :</strong> Salon face-à-face modulable ou rangées selon vos préférences</li>
+            <li><strong>Coffre :</strong> Volume généreux pour sacs de golf, housses à skis, poussettes ou matériel technique</li>
+            <li><strong>Services à bord :</strong> Climatisation arrière indépendante, prises électriques/USB, Wi-Fi, rafraîchissements</li>
+          </ul>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="/contact?vehicule=van#formulaire" class="btn-gold">Réserver le Van</a>
+            <a href="https://wa.me/33616552811?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20Van%20VTC%20(7-8%20places)" class="btn-gold-outline" target="_blank" rel="noopener noreferrer">Devis WhatsApp rapide</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SECTION LOGISTIQUE MULTI-VÉHICULES -->
+    <section class="features-section" style="background:#0b0d17; color:#ffffff; padding: 4rem 0;">
+      <div class="container fade-in-section">
+        <div class="section-title text-center" style="margin-bottom: 3rem;">
+          <h2 style="color:#ffffff;">Coordination Multi-Véhicules & Événements</h2>
+          <p style="color:#cbd5e1;">Vous organisez un congrès, un mariage ou un séminaire ? Nous coordonnons simultanément plusieurs berlines et vans.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box" style="background:#111424; border:1px solid rgba(255,255,255,0.08);">
+            <div class="feature-icon" style="color:#e5c05b;">📋</div>
+            <h3 style="color:#ffffff;">Un Interlocuteur Dédié</h3>
+            <p style="color:#94a3b8;">Un coordinateur de transport supervise vos plannings, vos arrivées d'avions et gère la logistique chauffeur en direct.</p>
+          </div>
+
+          <div class="feature-box" style="background:#111424; border:1px solid rgba(255,255,255,0.08);">
+            <div class="feature-icon" style="color:#e5c05b;">🚐</div>
+            <h3 style="color:#ffffff;">Capacité Modulaire</h3>
+            <p style="color:#94a3b8;">Combinaison sur-mesure de berlines pour vos VIPs et de vans pour vos équipes ou invités jusqu'à plusieurs dizaines de personnes.</p>
+          </div>
+
+          <div class="feature-box" style="background:#111424; border:1px solid rgba(255,255,255,0.08);">
+            <div class="feature-icon" style="color:#e5c05b;">⚡</div>
+            <h3 style="color:#ffffff;">Facturation Centralisée</h3>
+            <p style="color:#94a3b8;">Facturation claire, groupée avec TVA pour les sociétés et récapitulatif détaillé de chaque course.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>

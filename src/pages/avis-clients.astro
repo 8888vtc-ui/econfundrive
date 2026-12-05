@@ -1,10 +1,9 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ReviewsSchema from '../components/ReviewsSchema.astro';
 import { allReviews } from '../data/reviews.ts';
 
 const title = "Avis Clients | ECOFUNDRIVE – Chauffeur Privé VTC Côte d'Azur";
-const description = "Découvrez les avis de nos clients satisfaits. ECOFUNDRIVE : 5.0/5 avec 26 avis vérifiés. Chauffeur privé professionnel, ponctuel et attentionné sur la Côte d'Azur.";
+const description = "Consultez une sélection de témoignages clients ECOFUNDRIVE et la fiche Trustindex pour la note et le nombre d'avis à jour.";
 const keywords = [
   'avis clients',
   'témoignages VTC',
@@ -28,8 +27,6 @@ const breadcrumbItems = [
   canonical="/avis-clients"
   breadcrumbItems={breadcrumbItems}
 >
-  <ReviewsSchema reviews={allReviews} />
-  
   <main class="page-content">
     <div class="container">
       <section class="reviews-hero">
@@ -40,7 +37,7 @@ const breadcrumbItems = [
           <div class="rating-display">
             <div class="rating-stars">★★★★★</div>
             <div class="rating-value">5.0 / 5.0</div>
-            <div class="rating-count">26 avis vérifiés</div>
+            <div class="rating-count">27 avis sur Trustindex</div>
             <div class="rating-source">
               <span>Source : </span>
               <a href="https://www.trustindex.io/reviews/ecofundrive.com" target="_blank" rel="noopener noreferrer" class="trustindex-link">
@@ -59,7 +56,7 @@ const breadcrumbItems = [
       </section>
 
       <section class="reviews-grid">
-        <h2>Tous nos avis clients</h2>
+        <h2>Sélection d'avis clients</h2>
         <div class="reviews-list">
           {allReviews.map((review) => (
             <article class="review-card">

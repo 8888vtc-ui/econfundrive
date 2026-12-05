@@ -1,73 +1,100 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Transfert aéroport Nice : Guide complet 2025"
-excerpt: "Tout ce qu'il faut savoir pour votre transfert depuis l'aéroport Nice Côte d'Azur : options, tarifs, conseils et réservation."
+title: "Arriver à l’aéroport de Nice : organiser son transfert"
+excerpt: "Terminal 1 ou 2, tram, bus, taxi officiel ou chauffeur réservé : les repères vérifiés pour rejoindre Nice et la Côte d’Azur sans erreur de rendez-vous."
 date: "2025-01-01"
-category: "Conseils"
+dateModified: "2026-12-05"
+category: "Conseils pratiques"
 image: "/assets/img/hero/hero-aeroport-nice.webp"
 author: "David Chemla"
-readingTime: 4
-tags: ["aéroport Nice", "transfert", "VTC", "navette", "taxi"]
+readingTime: 6
+tags: ["aéroport Nice", "transfert aéroport Nice", "transports Nice", "arrivée Côte d’Azur"]
 ---
 
-L'aéroport Nice Côte d'Azur (NCE) est le troisième aéroport de France et la porte d'entrée principale de la French Riviera. Voici notre guide complet pour organiser votre transfert.
+À l’arrivée à l’aéroport Nice Côte d’Azur, le bon transfert dépend surtout de quatre éléments : votre terminal, votre destination exacte, le nombre de voyageurs et vos bagages. Ce guide rassemble les repères utiles pour choisir entre transports en commun, taxi officiel et chauffeur réservé, puis préparer une prise en charge sans confusion.
 
-## L'aéroport Nice Côte d'Azur en chiffres
+Les informations sur les transports ci-dessous ont été vérifiées sur les pages officielles de l’aéroport le 5 décembre 2026. Les horaires, accès et tarifs peuvent évoluer : consultez les liens officiels avant votre départ.
 
-- **14 millions** de passagers par an
-- **2 terminaux** (T1 et T2)
-- **À 6 km** du centre-ville de Nice
-- Desservi par **plus de 100 compagnies aériennes**
+## Avant d’atterrir : préparez les informations utiles
 
-## Les options de transfert
+Gardez ces éléments à portée de main, que vous preniez le tram, un taxi ou un chauffeur réservé :
 
-### 1. VTC / Chauffeur privé ⭐
+- le numéro de vol et la date d’arrivée ;
+- le terminal indiqué par la compagnie ;
+- l’adresse complète de destination, avec le nom de l’hôtel ou de la résidence ;
+- le nombre de voyageurs, enfants compris, et le volume des bagages ;
+- les besoins particuliers à annoncer à l’avance : siège enfant, mobilité réduite ou équipement encombrant ;
+- un numéro de téléphone joignable après l’atterrissage.
 
-**La solution premium** pour un transfert sans stress :
-- Chauffeur vous attendant à la sortie avec panneau nominatif
-- Véhicule confortable et climatisé
-- WiFi, eau fraîche, chargeurs
-- Prix fixe convenu à l'avance
-- Pas de surprise, pas d'attente
+Pour un chauffeur réservé, demandez avant le voyage le point de rendez-vous exact et la procédure à suivre si votre vol change. Ne supposez pas que le lieu de rencontre d’un VTC est le même que la station de taxi.
 
-**Tarifs indicatifs ECOFUNDRIVE :**
-- Nice centre : 35-50€
-- Cannes : 80-100€
-- Monaco : 70-90€
-- Saint-Tropez : 250-300€
+## Terminal 1 ou Terminal 2 : vérifiez avant de rejoindre votre transport
 
-### 2. Taxi
+Vérifiez le terminal sur les informations de votre vol, puis suivez la signalétique une fois les bagages récupérés. Les points de départ ne sont pas identiques selon le mode de transport : un trajet vers la mauvaise porte peut vous faire perdre du temps.
 
-- File d'attente à la sortie
-- Compteur (peut varier selon trafic)
-- Moins personnalisé
+Si vous devez passer d’un terminal à l’autre, l’aéroport indique que la liaison en tram entre les terminaux est gratuite et dure environ trois minutes. Les lignes 2 et B desservent cette liaison. Consultez les [informations officielles sur les navettes et le tram entre terminaux](https://www.nice.aeroport.fr/acces/navettes-t1-t2) avant de vous déplacer.
 
-### 3. Bus / Tram
+## Quel transport choisir depuis l’aéroport ?
 
-- Économique (1,50€)
-- Ligne 2 du tram depuis T2
-- Plus long et moins confortable avec bagages
+### Tramway : pratique pour rejoindre Nice
 
-### 4. Location de voiture
+La ligne 2 relie les terminaux au centre de Nice, avec un arrêt à Jean-Médecin, puis au port de Nice à Port Lympia. L’aéroport annonce un trajet de moins de 30 minutes jusqu’à Jean-Médecin. C’est une option à considérer si votre destination est proche d’un arrêt et que vous voyagez avec des bagages faciles à transporter.
 
-- Agences sur place
-- Nécessite de conduire dans une région inconnue
-- Stationnement difficile et cher
+Les horaires et titres de transport peuvent changer. Vérifiez les informations de la [page officielle des transports en commun de l’aéroport](https://www.nice.aeroport.fr/acces/transports-en-commun) et celles du réseau Lignes d’Azur avant de partir.
 
-## Pourquoi choisir un VTC ?
+### Bus : vérifiez la ligne, le quai et le billet
 
-1. **Ponctualité** : Suivi de vol en temps réel
-2. **Confort** : Berlines premium ou vans
-3. **Flexibilité** : Arrêts en chemin possibles
-4. **Service** : Aide avec les bagages
+Des lignes de bus desservent Nice et plusieurs destinations de la région. Les départs, arrêts et conditions de vente varient selon la ligne. L’aéroport publie notamment les accès aux bus régionaux ZOU! pour Cannes, Antibes, Monaco, Menton et d’autres destinations.
 
-## Conseils pour votre arrivée
+Avant de monter, vérifiez l’arrêt exact, le quai, l’horaire et le mode d’achat du billet sur la page officielle des [transports en commun à l’aéroport de Nice](https://www.nice.aeroport.fr/acces/transports-en-commun). Certaines lignes exigent d’acheter le titre avant l’embarquement.
 
-- **Informez votre chauffeur** de votre terminal et numéro de vol
-- **Prévoyez 15-20 min** entre l'atterrissage et la sortie
-- **Gardez votre téléphone chargé** pour le contact
-- **Réservez à l'avance** surtout en haute saison
+### Taxi officiel : suivez les panneaux de la station
 
-## Réservez votre transfert
+L’aéroport indique les stations de taxis niçois aux arrivées :
 
-Contactez ECOFUNDRIVE pour un devis personnalisé. Réponse rapide garantie !
+- **Terminal 1 : porte A1** ;
+- **Terminal 2 : porte A3**.
+
+Suivez les panneaux « TAXIS » jusqu’à la station. L’aéroport recommande de refuser les propositions de transport faites directement par des personnes qui vous aborderaient dans le terminal ; les taxis officiels doivent prendre les clients à leurs stations. Retrouvez les détails sur la page [Taxis et réservations de l’aéroport](https://www.nice.aeroport.fr/acces/taxis).
+
+### Chauffeur privé réservé : confirmez votre point de rencontre
+
+Un transfert pré-réservé peut être adapté si vous souhaitez organiser le trajet à l’avance, voyagez en groupe ou avez des besoins particuliers. Le point de rencontre dépend des consignes du transporteur et des règles d’accès en vigueur à l’aéroport : confirmez-le avant le départ et suivez les instructions reçues.
+
+Pour obtenir un devis adapté, précisez le terminal, le numéro de vol, l’adresse de destination, le nombre de passagers et les bagages. Pour une famille, indiquez aussi l’âge des enfants et les sièges nécessaires. Vous pouvez [demander un devis à ECOFUNDRIVE](/contact) ou consulter notre [comparatif VTC et taxi à l’aéroport de Nice](/guide-vtc-ou-taxi-aeroport-nice).
+
+## À l’arrivée : une séquence simple pour éviter les erreurs
+
+1. Récupérez vos bagages et vérifiez les messages de votre transporteur.
+2. Rejoignez uniquement le point de départ correspondant à votre mode de transport et à votre terminal.
+3. Pour un chauffeur réservé, utilisez le numéro et le point de rendez-vous confirmés avant le voyage ; contactez le transporteur si vous ne trouvez pas la personne ou le véhicule.
+4. N’acceptez pas une proposition de transport non sollicitée dans le terminal.
+5. Si le vol est retardé, annulé ou changé de terminal, informez le transporteur dès que vous le pouvez. Ne présumez pas qu’un changement est automatiquement pris en compte.
+
+## Préparer aussi le trajet retour
+
+Pour un départ depuis Nice, confirmez l’adresse de prise en charge, le terminal de départ, le nombre de voyageurs et les bagages. Demandez au transporteur de convenir d’une heure de départ qui tient compte de votre adresse et des conditions de circulation prévues. Évitez de vous baser sur une durée trouvée dans un ancien article : les conditions routières varient selon l’heure et la saison.
+
+Si vous choisissez le tram ou le bus, vérifiez les horaires et les éventuelles perturbations le jour même. Un itinéraire adapté à l’aller ne l’est pas toujours au retour, notamment avec des bagages, des enfants ou un départ tôt le matin.
+
+## Questions fréquentes
+
+### Le trajet entre les terminaux est-il payant ?
+
+L’aéroport indique que la liaison en tram entre les terminaux 1 et 2 est gratuite et dure environ trois minutes. Consultez la page officielle des [navettes entre terminaux](https://www.nice.aeroport.fr/acces/navettes-t1-t2) pour vérifier les informations à jour.
+
+### Où trouver un taxi officiel ?
+
+Selon l’aéroport, les stations se trouvent porte A1 au Terminal 1 et porte A3 au Terminal 2. Suivez la signalétique « TAXIS » et consultez la page officielle des [taxis à l’aéroport de Nice](https://www.nice.aeroport.fr/acces/taxis).
+
+### Un chauffeur VTC attend-il à la station de taxi ?
+
+Ne le supposez pas. Demandez au transporteur le point de rencontre exact et les instructions propres à votre réservation avant le voyage.
+
+### Que faut-il indiquer pour réserver un transfert ?
+
+Communiquez au minimum la date, le numéro de vol, le terminal, l’adresse exacte, le nombre de passagers et le volume des bagages. Signalez à l’avance les sièges enfants ou autres besoins particuliers.
+
+---
+
+*Informations pratiques vérifiées le 5 décembre 2026. Les horaires, tarifs et consignes de l’aéroport peuvent évoluer ; les pages officielles liées dans ce guide font foi.*

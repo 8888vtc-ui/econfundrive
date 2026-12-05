@@ -81,20 +81,18 @@ const basePath = lang === 'fr' ? '' : `/${lang}`;
 
     <div class="reviews-grid">
       {reviewsToShow.map((review) => (
-        <article class="review-card" itemscope itemtype="https://schema.org/Review">
-          <div class="review-rating" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+        <article class="review-card">
+          <div class="review-rating">
             <span class="stars">{'★'.repeat(review.rating)}</span>
-            <meta itemprop="ratingValue" content={review.rating.toString()} />
-            <meta itemprop="bestRating" content="5" />
           </div>
-          <div class="review-body" itemprop="reviewBody">
+          <div class="review-body">
             <p>"{review.reviewBody}"</p>
           </div>
           <div class="review-footer">
-            <div class="review-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
-              <strong itemprop="name">{review.author}</strong>
+            <div class="review-author">
+              <strong>{review.author}</strong>
             </div>
-            <time class="review-date" datetime={review.datePublished} itemprop="datePublished">
+            <time class="review-date" datetime={review.datePublished}>
               {new Date(review.datePublished).toLocaleDateString(dateLocale, { 
                 year: 'numeric', 
                 month: 'long', 
@@ -107,7 +105,7 @@ const basePath = lang === 'fr' ? '' : `/${lang}`;
     </div>
 
     <div class="reviews-cta">
-      <a href={`${basePath}/avis-clients`} class="btn btn-secondary">{tr.seeAll}</a>
+      <a href="/avis-clients" class="btn btn-secondary">{tr.seeAll}</a>
       <a 
         href="https://www.trustindex.io/reviews/ecofundrive.com" 
         target="_blank" 

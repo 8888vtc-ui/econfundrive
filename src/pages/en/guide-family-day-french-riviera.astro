@@ -5,11 +5,11 @@ import SectionImageText from '../../components/SectionImageText.astro';
 import CategoryCard from '../../components/CategoryCard.astro';
 
 const title = "Family Day Trip French Riviera – Private Driver & Van | ECOFUNDRIVE";
-const description = "Plan the perfect family day on the French Riviera. Marineland, Oceanographic Museum, kid-friendly customized tours. Safe Van VW ID Buzz V-Class vans with car seats.";
+const description = "Plan a family day on the French Riviera with transport to places such as the Oceanographic Museum and Phoenix Park. Request and confirm child-seat needs when booking.";
 const keywords = [
   'family day trip Nice',
   'family driver French Riviera',
-  'Marineland private transfer',
+  'family day trip French Riviera',
   'Oceanographic Museum Monaco transport',
   'family van rental with driver'
 ];
@@ -19,7 +19,7 @@ const schema = {
   "@type": "Article",
   "headline": title,
   "description": description,
-  "image": "https://www.ecofundrive.com/assets/img/family-riviera.jpg",
+  "image": "https://www.ecofundrive.com/assets/img/fleet/van-mercedes-classe-v.webp",
   "author": { "@type": "Organization", "name": "ECOFUNDRIVE" }
 };
 ---
@@ -40,16 +40,16 @@ const schema = {
 >
   <PageHero 
     title="Riviera Family Adventures"
-    subtitle="Safe, comfortable, and tailored to your rhythm. Discover the best of the Côte d'Azur with your children."
-    backgroundImage="/assets/img/family-riviera.jpg" // Ensure this image exists, or use a fallback like hero-ete.webp
-    badge="FAMILY • KIDS • SAFETY"
+    subtitle="Plan your trip with children and share passenger, luggage, and child-seat requirements when requesting a quote."
+    backgroundImage="/assets/img/fleet/van-mercedes-classe-v.webp" // Ensure this image exists, or use a fallback like hero-ete.webp
+    badge="FAMILY • CHILD SEATS ON REQUEST"
   />
 
   <main id="main-content" class="page-content">
     
     <SectionImageText
       title="Travel in Comfort & Safety"
-      image="/assets/img/family-riviera.jpg"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
       alt="Family Van Transfer"
       imageSide="right"
       ctaText="Book a Van"
@@ -60,12 +60,11 @@ const schema = {
         <strong>ECOFUNDRIVE</strong> offers spacious **Van VW ID Buzz V-Class Vans** (up to 7 passengers), ensuring everyone travels together safely.
       </p>
       <p class="fade-in-section">
-        Safety is our priority: we provide **high-quality baby seats and booster seats** free of charge upon request. Our drivers are patient, friendly, and drive smoothly to ensure a relaxing journey for the little ones.
+        If you need a child seat or booster, tell us each child's age and height when requesting a quote so availability and suitability can be confirmed before travel.
       </p>
       <div class="distances fade-in-section">
-        <span class="distance-badge">👶 Free Car Seats</span>
-        <span class="distance-badge">🚐 Spacious 7-Seater</span>
-        <span class="distance-badge">❄️ AC & Water</span>
+        <span class="distance-badge">👶 Child seats on request</span>
+        <span class="distance-badge">🚐 Capacity confirmed for your booking</span>
       </div>
     </SectionImageText>
 
@@ -73,10 +72,9 @@ const schema = {
       <div class="container py-xl fade-in-section">
         <h2 class="section-title text-center mb-xl" style="color: white;">Kids' Favorites</h2>
         <div class="services-grid">
-          <div class="service-card"><span class="service-icon">🐬</span><h3>Marineland</h3><p>Europe's largest marine park in Antibes. Orcas, dolphins, and sharks.</p></div>
+          <div class="service-card"><span class="service-icon">🌿</span><h3>Phoenix Park</h3><p>A botanical and zoological park in Nice. Check current visitor information before your visit.</p></div>
           <div class="service-card"><span class="service-icon">🐠</span><h3>Monaco Aquarium</h3><p>The Oceanographic Museum. A cliffside wonder with sharks and turtles.</p></div>
           <div class="service-card"><span class="service-icon">🦜</span><h3>Phoenix Park</h3><p>Nice's giant greenhouse. Exotic animals, plants, and huge playgrounds.</p></div>
-          <div class="service-card"><span class="service-icon">🌊</span><h3>Aquasplash</h3><p>Giant water slides next to Marineland. Perfect for hot summer days.</p></div>
         </div>
       </div>
     </section>
@@ -85,15 +83,15 @@ const schema = {
       <h2 class="section-title text-center mb-xl">Custom Family Tours</h2>
       <div class="grid-3-cols">
         <CategoryCard image="/assets/img/guides/villages-perches.webp" alt="Eze Village" title="🏰 Medieval Magic" description="Visit Eze Village. It feels like a fairytale castle. Stop at the Fragonard perfumery." link="/en/eze-private-driver" />
-        <CategoryCard image="/assets/img/hero/hero-ete.webp" alt="Beach Day" title="🏖️ Beach Day" description="We drop you at the most kid-friendly sandy beaches (Juan-les-Pins or Villefranche)." link="/en/booking" />
-        <CategoryCard image="/assets/img/services/service-business.png" alt="Sweet Treats" title="🍦 Sweet Treats" description="A tour of the best ice cream shops in Nice (Fenocchio) or Monaco." link="/en/booking" />
+        <CategoryCard image="/assets/img/hero/fleet-hero.webp" alt="Beach Day" title="🏖️ Beach Day" description="We drop you at the most kid-friendly sandy beaches (Juan-les-Pins or Villefranche)." link="/en/contact" />
+        <CategoryCard image="/assets/img/services/service-business.png" alt="Sweet Treats" title="🍦 Sweet Treats" description="A tour of the best ice cream shops in Nice (Fenocchio) or Monaco." link="/en/contact" />
       </div>
     </section>
 
     <section class="container py-xl fade-in-section">
       <div class="cta-premium">
         <h2>Ready for a Family Adventure?</h2>
-        <p>Book your spacious Van today. Don't forget to request the car seats!</p>
+        <p>Share your group size, luggage, and any child-seat requirements when requesting a quote.</p>
         <div class="cta-buttons">
           <a href="/en/booking" class="btn-gold">Get a Family Quote</a>
           <a href="https://wa.me/33616552811" class="btn-outline">WhatsApp</a>

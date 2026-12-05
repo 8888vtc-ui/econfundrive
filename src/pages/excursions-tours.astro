@@ -1,0 +1,151 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import InteractiveTourPlanner from '../components/InteractiveTourPlanner.astro';
+
+const title = "Tours privés Côte d'Azur | VTC avec chauffeur – ECOFUNDRIVE";
+const description = "Découvrez la Côte d'Azur et la Provence en excursion privée VTC : Monaco, Nice, Èze, Saint-Tropez, route des vins et routes panoramiques des Corniches en Berline ou Van.";
+const keywords = [
+  'excursion privée Côte d\'Azur VTC',
+  'tour Monaco Nice chauffeur privé',
+  'circuit touristique van Provence',
+  'route des vins Bellet chauffeur',
+  'visite guidée Èze Monaco VTC',
+  'tour panoramique Corniches Nice'
+];
+
+const breadcrumbItems = [
+  { name: "Accueil", url: "/" },
+  { name: "Excursions & Tours", url: "/excursions-tours" }
+];
+---
+
+<BaseLayout 
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="tours"
+  canonical="/excursions-tours"
+  heroImage="/assets/img/tours/tour-patrimoine-monaco.webp"
+  breadcrumbItems={breadcrumbItems}
+>
+  <main id="main-content">
+    
+    <!-- HERO TOURS -->
+    <section class="services-hero">
+      <div class="hero-bg" style="background-image: url('/assets/img/tours/tour-patrimoine-monaco.webp'); background-size: cover; background-position: center;"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content fade-in-section">
+        <span class="hero-subtitle">CIRCUITS TOURISTIQUES SUR MESURE</span>
+        <h1>Excursions & Tours Privés sur la Riviera</h1>
+        <p class="lead">Explorez les trésors de la Côte d'Azur et de la Provence sans contrainte de stationnement, en couple en berline ou en famille en van spacieux avec un chauffeur local passionné.</p>
+        <div class="hero-buttons">
+          <a href="#circuits" class="btn-gold">Découvrir nos Circuits</a>
+          <a href="/contact?tour=Sur-Mesure#formulaire" class="btn-outline">Créer un Tour Sur Mesure</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LES CIRCUITS DÉTAILLÉS -->
+    <section class="container py-xl fade-in-section" id="circuits">
+      <div class="section-title-wrap">
+        <span class="section-kicker">Expériences Uniques</span>
+        <h2 class="section-main-heading">Nos 3 Circuits Phares</h2>
+        <p class="section-main-subtitle">
+          Chaque tour est entièrement personnalisable selon vos souhaits. Votre chauffeur vous prend en charge directement à votre hôtel, villa ou terminal de croisière.
+        </p>
+      </div>
+
+      <!-- TOUR 1 -->
+      <div class="service-card full-width fade-in-section" style="margin-bottom: 4rem;">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/tours/tour-patrimoine-monaco.webp" 
+            alt="Tour privé Monaco Monte Carlo et Èze Village" 
+            width="640"
+            height="400"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#c5a059; padding:4px 12px; border-radius:50px; font-weight:700; font-size:0.85rem; text-transform:uppercase; margin-bottom:0.75rem;">
+            Demi-journée (4h) ou Journée (8h)
+          </span>
+          <h2>Tour Découverte & Patrimoine : Nice, Èze & Monaco</h2>
+          <p class="service-desc">
+            Plongez dans l'histoire et le glamour de la French Riviera. Départ de votre hébergement, découverte de la colline du Château et de la baie des Anges à Nice, halte au sublime village médiéval d'Èze perché au-dessus de la mer avec visite des parfumeries Fragonard, puis entrée magistrale dans la Principauté de Monaco (Palais Princier, relève de la garde, port d'Hercule et place du Casino de Monte-Carlo).
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Points forts :</strong> Vues plongeantes sur la Méditerranée, village d'Èze piétonnier, circuit Formule 1 de Monaco</li>
+            <li><strong>Véhicules :</strong> Berline prestige (1-3 pers) ou Van spacieux (jusqu'à 8 pers)</li>
+            <li><strong>Inclus :</strong> Prise en charge à domicile, bouteilles d'eau, Wi-Fi, temps d'attente à chaque arrêt</li>
+          </ul>
+          <a href="/contact?tour=Decouverte-Patrimoine-Monaco#formulaire" class="btn-gold">Demander ce programme sur mesure</a>
+        </div>
+      </div>
+
+      <!-- TOUR 2 -->
+      <div class="service-card full-width reverse fade-in-section" style="margin-bottom: 4rem;">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/tours/tour-vignoble-gastronomie.webp" 
+            alt="Tour vignobles de Bellet et gastronomie provençale" 
+            width="640"
+            height="400"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#c5a059; padding:4px 12px; border-radius:50px; font-weight:700; font-size:0.85rem; text-transform:uppercase; margin-bottom:0.75rem;">
+            Journée complète (7h - 8h)
+          </span>
+          <h2>Tour Gastronomie & Vignobles de Provence</h2>
+          <p class="service-desc">
+            Une journée d'éveil sensoriel entre terroirs réputés et paysages viticoles baignés de soleil. Visite privée des domaines de l'AOP Bellet sur les hauteurs de Nice ou des châteaux viticoles des Côtes de Provence. Rencontrez des vignerons passionnés, dégustez des crus exceptionnels et savourez un déjeuner typique dans une auberge provençale sélectionnée avec soin.
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Points forts :</strong> Dégustations de vins en toute quiétude grâce à votre chauffeur sobre, découverte des cépages rares (Folle Noire, Braquet)</li>
+            <li><strong>Véhicules :</strong> Idéal en Van pour les groupes d'amis et familles d'épicuriens</li>
+            <li><strong>Inclus :</strong> Réservation de vos visites de domaines et de votre table gourmande</li>
+          </ul>
+          <a href="/contact?tour=Gastronomie-Vignobles-Provence#formulaire" class="btn-gold">Demander ce programme sur mesure</a>
+        </div>
+      </div>
+
+      <!-- TOUR 3 -->
+      <div class="service-card full-width fade-in-section">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/tours/tour-panoramique-corniche.webp" 
+            alt="Tour panoramique des Corniches et villages d'artistes" 
+            width="640"
+            height="400"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#c5a059; padding:4px 12px; border-radius:50px; font-weight:700; font-size:0.85rem; text-transform:uppercase; margin-bottom:0.75rem;">
+            Journée complète (6h - 8h)
+          </span>
+          <h2>Tour Panoramique & Nature : Les 3 Corniches & Arrière-Pays</h2>
+          <p class="service-desc">
+            Vivez le frisson des routes mythiques du cinéma. Des falaises vertigineuses de la Grande Corniche jusqu'au charme préservé de Saint-Jean-Cap-Ferrat et de Villefranche-sur-Mer. Poursuivez vers Saint-Paul-de-Vence, cité des artistes peintres (Chagall, Matisse), et terminez par les impressionnantes cascades des Gorges du Loup.
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Points forts :</strong> Belvédères panoramiques à couper le souffle, galeries d'art de Saint-Paul-de-Vence, fraîcheur des gorges</li>
+            <li><strong>Véhicules :</strong> Berline panoramique ou Van avec grandes surfaces vitrées</li>
+            <li><strong>Inclus :</strong> Itinéraire adaptable en temps réel selon le trafic et votre humeur</li>
+          </ul>
+          <a href="/contact?tour=Panoramique-Nature-Corniches#formulaire" class="btn-gold">Demander ce programme sur mesure</a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- MODULE INTERACTIF : COMPOSEZ VOTRE TOUR SUR-MESURE -->
+    <InteractiveTourPlanner />
+
+  </main>
+</BaseLayout>

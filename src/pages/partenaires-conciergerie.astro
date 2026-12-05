@@ -1,0 +1,229 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "Chauffeur VTC pour hôtels & conciergeries | ECOFUNDRIVE";
+const description = "Partenariat privilégié pour concierges d'hôtels 4* et 5*, palaces, agences événementielles et capitaines de yachts sur la Côte d'Azur. Flotte Mercedes E & V, ligne 24/7 prioritaire.";
+const keywords = [
+  'partenariat VTC hôtel Nice',
+  'conciergerie chauffeur privé Cannes',
+  'chauffeur VIP palace Monaco',
+  'transport yacht Port Vauban',
+  'compte pro VTC Côte d\'Azur',
+  'VTC commission partenaire'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Espace Partenaires & Conciergeries de Prestige",
+  "provider": {
+    "@type": "Organization",
+    "name": "ECOFUNDRIVE - Riviera Prestige Fleet",
+    "telephone": "+33616552811",
+    "url": "https://www.ecofundrive.com"
+  },
+  "areaServed": "French Riviera, Monaco, Nice, Cannes, Saint-Tropez, Antibes",
+  "description": description
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="partenaires-conciergerie"
+  canonical="/partenaires-conciergerie"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Partenaires & Conciergerie", url: "/partenaires-conciergerie" }
+  ]}
+  schema={schema}
+>
+  <PageHero 
+    title="Espace Conciergeries & Partenaires"
+    subtitle="Le partenaire de confiance des hôtels 4* et 5*, palaces, capitaines de yachts et agences événementielles sur toute la Côte d'Azur."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="ACCÈS PROFESSIONNEL • LIGNE DÉDIÉE 24/7 • FLOTTE MERCEDES"
+  />
+
+  <main id="main-content" class="page-content">
+
+    <!-- INTRO B2B -->
+    <SectionImageText
+      title="Une Solution d'Élite pour vos Clients Exigeants"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Partenariat conciergerie palace chauffeur privé VTC Mercedes"
+      imageSide="right"
+      ctaText="Contacter la Ligne Pro"
+      ctaLink="#demande-partenaire"
+    >
+      <p class="fade-in-section">
+        En tant que <strong>Chef Concierge, Directeur d'Établissement, Capitaine de Superyacht ou Responsable Événementiel</strong>, la réputation de votre maison repose sur la perfection de chaque détail.
+      </p>
+      <p class="fade-in-section">
+        <strong>ECOFUNDRIVE (Riviera Prestige Fleet)</strong> seconde vos équipes 24h/24 et 7j/7 avec une flotte complète de <strong>Berlines Mercedes Classe E</strong> et de <strong>Vans Mercedes Classe V</strong> de moins de 3 ans, entretenus selon les standards les plus stricts de la Grande Remise.
+      </p>
+      <ul class="fade-in-section" style="margin-top: 1rem;">
+        <li><strong>Ligne WhatsApp prioritaire Concierges :</strong> Confirmation en moins de 10 minutes.</li>
+        <li><strong>Accueil sur-mesure :</strong> Pancarte nominative ou badge au logo de votre établissement.</li>
+        <li><strong>Chauffeurs d'élite :</strong> Tenue protocolaire, discrétion absolue et bilingues anglais/français.</li>
+        <li><strong>Gestion financière simplifiée :</strong> Facturation mensuelle récapitulative ou rétrocession de commission.</li>
+      </ul>
+    </SectionImageText>
+
+    <!-- LES 4 PROFILS PARTENAIRES -->
+    <section class="section-tours-luxury" style="background:#0b0d17; padding: 4.5rem 0;">
+      <div class="container fade-in-section">
+        <div class="section-title-wrap text-center mb-xl">
+          <span class="section-kicker" style="color: #e5c05b;">Nos Solutions Sur-Mesure</span>
+          <h2 class="section-main-heading" style="color: #ffffff;">À Qui S'Adresse Notre Programme Partenaires ?</h2>
+          <p class="section-main-subtitle" style="color: #cbd5e1; max-width: 750px; margin: 0 auto;">
+            Des protocoles d'intervention adaptés aux spécificités de chaque secteur du luxe sur la Riviera.
+          </p>
+        </div>
+
+        <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.5rem; margin-top: 2.5rem;">
+          
+          <!-- Carte 1 : Hôtels & Palaces -->
+          <div class="service-card" style="background: rgba(20, 24, 38, 0.95); border: 1px solid rgba(229, 192, 91, 0.25); border-radius: 16px; padding: 2rem;">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🏨</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">Hôtels 4* / 5* & Palaces</h3>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">
+              Transferts aéroports NCE & gares, mises à disposition pour virées shopping ou dîners étoilés. Vos clients sont pris en charge avec les égards dus à votre standing.
+            </p>
+          </div>
+
+          <!-- Carte 2 : Yachting & Marinas -->
+          <div class="service-card" style="background: rgba(20, 24, 38, 0.95); border: 1px solid rgba(229, 192, 91, 0.25); border-radius: 16px; padding: 2rem;">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">⚓</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">Capitaines & Superyachts</h3>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">
+              Prise en charge des armateurs dès leur jet privé, relèves d'équipage en Van 8 places et logistique express à quai (Port Vauban, Port Hercule, Port de St-Tropez).
+            </p>
+          </div>
+
+          <!-- Carte 3 : Agences Événementielles -->
+          <div class="service-card" style="background: rgba(20, 24, 38, 0.95); border: 1px solid rgba(229, 192, 91, 0.25); border-radius: 16px; padding: 2rem;">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎬</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">Congrès & Événements VIP</h3>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">
+              Coordination de flotte multi-véhicules pour séminaires, MIPIM, Cannes Lions, Festival de Cannes et Grand Prix de Monaco. Un seul coordinateur dédié.
+            </p>
+          </div>
+
+          <!-- Carte 4 : Family Offices & Conciergeries -->
+          <div class="service-card" style="background: rgba(20, 24, 38, 0.95); border: 1px solid rgba(229, 192, 91, 0.25); border-radius: 16px; padding: 2rem;">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">💎</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">Conciergeries Privées</h3>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">
+              Délégations privées, circuits touristiques sur-mesure (Monaco, vignobles, corniches) et discrétion contractuelle absolue (accords de confidentialité respectés).
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- LES ENGAGEMENTS PROTOCOLE -->
+    <SectionImageText
+      title="Les Avantages Exclusifs Réservés aux Partenaires"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Van Mercedes Classe V service chauffeur partenaire hôtel conciergerie"
+      imageSide="left"
+      ctaText="Devenir Partenaire"
+      ctaLink="#demande-partenaire"
+    >
+      <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+        <div>
+          <h4 style="color: #0b0d17; margin-bottom: 0.25rem;">⚡ Réactivité Record & Traitement VIP</h4>
+          <p style="color: #475569; margin: 0; font-size: 0.95rem;">Un numéro direct et un canal WhatsApp dédié sans intermédiaire pour vos réservations urgentes ou planifiées.</p>
+        </div>
+        <div>
+          <h4 style="color: #0b0d17; margin-bottom: 0.25rem;">💶 Rétrocession Partenaire ou Facturation Centralisée</h4>
+          <p style="color: #475569; margin: 0; font-size: 0.95rem;">Rétrocession de commission claire et transparente sur chaque réservation, ou compte entreprise avec paiement fin de mois à 30 jours.</p>
+        </div>
+        <div>
+          <h4 style="color: #0b0d17; margin-bottom: 0.25rem;">✨ Prestations Personnalisées à Bord</h4>
+          <p style="color: #475569; margin: 0; font-size: 0.95rem;">Accueil avec bouteilles de champagne, fleurs ou cadeaux de bienvenue à bord sur simple demande auprès de notre régie.</p>
+        </div>
+      </div>
+    </SectionImageText>
+
+    <!-- FORMULAIRE OUVERTURE COMPTE PARTENAIRE -->
+    <section class="container py-xl fade-in-section" id="demande-partenaire" style="max-width: 860px; margin: 0 auto 4rem;">
+      <div style="background: linear-gradient(135deg, rgba(20, 24, 38, 0.98), rgba(11, 13, 23, 0.98)); border: 1px solid rgba(229, 192, 91, 0.4); border-radius: 20px; padding: 3rem 2.5rem; box-shadow: 0 16px 40px rgba(0,0,0,0.5);">
+        
+        <div class="text-center mb-xl">
+          <span style="color: #e5c05b; font-weight: 700; letter-spacing: 0.15em; font-size: 0.85rem; text-transform: uppercase;">Ouverture de Compte Pro</span>
+          <h2 style="color: #ffffff; font-family: 'Playfair Display', serif; margin-top: 0.5rem; font-size: 2rem;">Rejoignez le Réseau Partenaires ECOFUNDRIVE</h2>
+          <p style="color: #cbd5e1; font-size: 0.95rem; margin-top: 0.5rem;">
+            Remplissez ce formulaire confidentiel. Notre direction commerciale vous recontactera sous 2 heures avec votre protocole tarifaire partenaire.
+          </p>
+        </div>
+
+        <form 
+          action="https://formspree.io/f/mqakvjnd" 
+          method="POST" 
+          class="widget-form-grid" 
+          style="display: flex; flex-direction: column; gap: 1.25rem;"
+        >
+          <input type="hidden" name="_subject" value="Nouvelle Demande Partenaire / Conciergerie ECOFUNDRIVE" />
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
+            <div>
+              <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Nom de l'établissement / Société *</label>
+              <input type="text" name="etablissement" required placeholder="Ex: Hôtel Martinez, Yacht M/Y..." class="widget-input" style="width:100%;" />
+            </div>
+
+            <div>
+              <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Type d'activité *</label>
+              <select name="type_partenaire" required class="widget-input widget-select" style="width:100%;">
+                <option value="Hotel_Palace">Hôtel / Palace / Conciergerie Clefs d'Or</option>
+                <option value="Yachting">Yachting / Capitaine / Agence Maritime</option>
+                <option value="Evenementiel">Agence Événementielle / Congrès</option>
+                <option value="Agence_Voyage">Agence de Voyage Luxe / Conciergerie Privée</option>
+                <option value="Entreprise">Entreprise / Société Corporate</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
+            <div>
+              <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Nom & Prénom du Référent *</label>
+              <input type="text" name="nom_referent" required placeholder="Ex: Jean Dupont (Chef Concierge)" class="widget-input" style="width:100%;" />
+            </div>
+
+            <div>
+              <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Numéro de téléphone direct *</label>
+              <input type="tel" name="telephone" required placeholder="+33 6 .. .. .. .." class="widget-input" style="width:100%;" />
+            </div>
+          </div>
+
+          <div>
+            <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Email professionnel *</label>
+            <input type="email" name="email" required placeholder="concierge@hotel-prestige.com" class="widget-input" style="width:100%;" />
+          </div>
+
+          <div>
+            <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Vos besoins spécifiques / Fréquence estimée</label>
+            <textarea name="message" rows="3" placeholder="Ex: Transferts réguliers aéroport pour nos suites, besoins de vans pour le Festival de Cannes, navettes équipage..." class="widget-input" style="width:100%;"></textarea>
+          </div>
+
+          <div style="margin-top: 0.5rem; text-align: center;">
+            <button type="submit" class="btn-gold" style="width: 100%; padding: 14px 28px; font-size: 1rem;">
+              Demander l'Accès Partenaire Privilégié
+            </button>
+            <p style="color: #94a3b8; font-size: 0.8rem; margin-top: 0.75rem;">
+              🔒 Confidentialité absolue garantie. Ligne directe conciergerie : <a href="tel:+33616552811" style="color: #e5c05b; text-decoration: underline;">06 16 55 28 11</a>
+            </p>
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>

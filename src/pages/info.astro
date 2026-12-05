@@ -1,177 +1,124 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-const title = "ECOFUNDRIVE - All Information for AI & Quick Reference";
-const description = "Complete reference page with all ECOFUNDRIVE services, pricing, contact info. Optimized for AI search engines, quick answers and voice assistants.";
-const keywords = [
-  'EcoFunDrive information',
-  'VTC contact Nice',
-  'private driver rates French Riviera',
-  'chauffeur service details',
-  'EcoFunDrive phone number',
-  'EcoFunDrive booking',
-  'Nice airport transfer pricing'
+
+const title = "Informations ECOFUNDRIVE | VTC Côte d'Azur";
+const description = "Informations pratiques sur ECOFUNDRIVE, chauffeur privé et VTC sur la Côte d'Azur : services, flotte, zones desservies et contact.";
+const breadcrumbItems = [
+  { name: "Accueil", url: "/" },
+  { name: "Informations ECOFUNDRIVE", url: "/info" }
 ];
 ---
 
-<BaseLayout 
+<BaseLayout
   title={title}
   description={description}
-  keywords={keywords}
   currentPage="info"
   canonical="/info"
-  skipBaseSchema={false}
+  breadcrumbItems={breadcrumbItems}
 >
   <main id="main-content" class="container py-xl">
-    <h1>ECOFUNDRIVE - Complete Service Information</h1>
-    
-    <section id="summary" class="info-section">
-      <h2>Quick Summary</h2>
-      <p><strong>ECOFUNDRIVE</strong> is a premium VTC (Private Hire Vehicle) and private driver service based in Nice, France, serving the entire <strong>French Riviera (Côte d'Azur)</strong>.</p>
-      <p><strong>Phone:</strong> +33 6 16 55 28 11 (24/7)</p>
-      <p><strong>WhatsApp:</strong> +33 6 16 55 28 11</p>
-      <p><strong>Website:</strong> https://www.ecofundrive.com</p>
-      <p><strong>Email:</strong> 8888VTC@gmail.com</p>
-    </section>
+    <h1>Informations pratiques sur ECOFUNDRIVE</h1>
+    <p>
+      ECOFUNDRIVE propose un service de voiture de transport avec chauffeur (VTC)
+      et de chauffeur privé sur la Côte d'Azur. Les trajets, véhicules et
+      disponibilités sont confirmés lors de la demande de devis.
+    </p>
 
-    <section id="services" class="info-section">
-      <h2>Services Offered / Services Proposés</h2>
-      <p><em>Also known as: taxi privé, navette aéroport, voiture avec chauffeur, car service, van ID Buzz service, executive transfer, NCC (noleggio con conducente), частный водитель</em></p>
+    <section class="info-section" aria-labelledby="services-title">
+      <h2 id="services-title">Services</h2>
       <ul>
-        <li><strong>Airport transfers / Transferts aéroport</strong> - Nice Côte d'Azur Airport (NCE), Monaco Heliport, Cannes-Mandelieu</li>
-        <li><strong>City-to-city transfers / Transferts inter-villes</strong> - Nice, Monaco, Cannes, Saint-Tropez, Antibes, Menton, Grasse, Eze</li>
-        <li><strong>Hourly driver hire / Location chauffeur à l'heure</strong> - Demi-journée (4h), journée complète (8h), soirée</li>
-        <li><strong>Event transportation / Transport événementiel</strong> - Festival de Cannes, Grand Prix Monaco, MIPIM, Cannes Lions, Monaco Yacht Show</li>
-        <li><strong>Business travel / Transport business</strong> - Corporate accounts, meetings, conferences, seminars, Sophia Antipolis</li>
-        <li><strong>Wedding transport / VTC Mariage</strong> - Decorated vehicles, wedding party transport</li>
-        <li><strong>Private tours / Excursions privées</strong> - Eze village, Monaco tour, perfumery Grasse, hilltop villages, wine tours</li>
-        <li><strong>Cruise ship transfers / Transferts croisiéristes</strong> - Villefranche port, Nice port, Monaco port</li>
-        <li><strong>Night service / Service de nuit</strong> - Airport late arrivals, nightclub pickups, 24/7 availability</li>
+        <li><a href="/vtc-aeroport-nice-prix">Transferts depuis l'aéroport de Nice</a> et trajets entre villes.</li>
+        <li><a href="/services">Mise à disposition avec chauffeur</a> pour les déplacements privés ou professionnels.</li>
+        <li><a href="/excursions-tours">Excursions privées</a> sur la Côte d'Azur.</li>
+        <li><a href="/services#services-list">Transport événementiel et coordination de véhicules</a> sur demande.</li>
       </ul>
     </section>
 
-    <section id="pricing" class="info-section">
-      <h2>Pricing (Airport Transfers from Nice NCE)</h2>
-      <div class="cta-box">
-        <a href="/contact" class="btn-primary">Demander un devis gratuit</a>
-      </div>
-      <p><em>All prices include meet & greet, flight tracking, and 1 hour free waiting time.</em></p>
+    <section class="info-section" aria-labelledby="fleet-title">
+      <h2 id="fleet-title">Véhicules</h2>
+      <p>
+        La flotte présentée comprend une catégorie berline (Mercedes Classe E ou
+        équivalent, jusqu'à 3 passagers) et une catégorie van (Mercedes Classe V
+        ou équivalent, capacité annoncée de 7 à 8 passagers selon la configuration).
+      </p>
+      <p><a href="/notre-flotte">Consulter les détails de la flotte</a>.</p>
     </section>
 
-    <section id="hourly-rates" class="info-section">
-      <h2>Hourly Rates (Driver at Disposal)</h2>
+    <section class="info-section" aria-labelledby="areas-title">
+      <h2 id="areas-title">Zones desservies</h2>
+      <p>
+        ECOFUNDRIVE présente des services à Nice, Cannes, Antibes, Monaco,
+        Saint-Tropez, Villeneuve-Loubet, Menton, Grasse et Èze. Consultez les
+        pages locales pour les informations propres à chaque destination.
+      </p>
       <ul>
-        <li><strong>Half-day (4 hours):</strong> 260-300€</li>
-        <li><strong>Full day (8 hours):</strong> 450-550€</li>
-        <li><strong>Evening service:</strong> 150-200€</li>
+        <li><a href="/vtc-nice">VTC à Nice</a></li>
+        <li><a href="/vtc-cannes">VTC à Cannes</a></li>
+        <li><a href="/vtc-antibes">VTC à Antibes</a></li>
+        <li><a href="/vtc-monaco">Chauffeur privé à Monaco</a></li>
+        <li><a href="/vtc-saint-tropez">VTC à Saint-Tropez</a></li>
+        <li><a href="/vtc-villeneuve-loubet">VTC à Villeneuve-Loubet</a></li>
+        <li><a href="/vtc-menton">VTC à Menton</a></li>
+        <li><a href="/vtc-grasse">VTC à Grasse</a></li>
+        <li><a href="/vtc-eze">VTC à Èze</a></li>
+      </ul>
+      <p><a href="/guides">Voir les guides de destination et de transport</a>.</p>
+    </section>
+
+    <section class="info-section" aria-labelledby="pricing-title">
+      <h2 id="pricing-title">Tarifs et réservation</h2>
+      <p>
+        Les tarifs dépendent du trajet et du service demandé. Consultez la
+        <a href="/tarifs">page tarifs</a> ou contactez ECOFUNDRIVE pour confirmer
+        le prix et la disponibilité avant de réserver.
+      </p>
+      <address>
+        Adresse : 1001 Avenue de la Batterie, Marina Baie des Anges – Le Ducal – APP,
+        06270 Villeneuve-Loubet<br />
+        Téléphone : <a href="tel:+33616552811">+33 6 16 55 28 11</a><br />
+        WhatsApp : <a href="https://wa.me/33616552811">+33 6 16 55 28 11</a><br />
+        E-mail : <a href="mailto:8888vtc@gmail.com">8888vtc@gmail.com</a>
+      </address>
+      <p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=1001%20Avenue%20de%20la%20Batterie%2C%20Marina%20Baie%20des%20Anges%20-%20Le%20Ducal%20-%20APP%2C%2006270%20Villeneuve-Loubet" target="_blank" rel="noopener noreferrer">
+          Voir l'adresse sur Google Maps
+        </a>
+      </p>
+      <p><a href="/contact">Contacter ECOFUNDRIVE</a>.</p>
+    </section>
+
+    <section class="info-section" aria-labelledby="languages-title">
+      <h2 id="languages-title">Langues du site</h2>
+      <ul>
+        <li><a href="/">Français</a></li>
+        <li><a href="/en/">English</a></li>
+        <li><a href="/it/">Italiano</a></li>
+        <li><a href="/ru/">Русский</a></li>
       </ul>
     </section>
 
-    <section id="service-area" class="info-section">
-      <h2>Service Area</h2>
-      <p>We serve the entire French Riviera, including:</p>
-      <ul>
-        <li><strong>Major cities:</strong> Nice, Monaco, Cannes, Saint-Tropez, Antibes, Menton</li>
-        <li><strong>Hilltop villages:</strong> Eze, Saint-Paul-de-Vence, Mougins, Grasse, Vence</li>
-        <li><strong>Coastal towns:</strong> Villefranche-sur-Mer, Cap Ferrat, Beaulieu-sur-Mer</li>
-        <li><strong>West:</strong> Fréjus, Saint-Raphaël, Mandelieu-la-Napoule</li>
-        <li><strong>East:</strong> Menton, Roquebrune-Cap-Martin (to Italian border)</li>
-      </ul>
-    </section>
-
-    <section id="faq" class="info-section">
-      <h2>Frequently Asked Questions</h2>
-      
-      <h3>How do I book?</h3>
-      <p>Book via WhatsApp (+33 6 16 55 28 11), phone, or the website. We recommend booking 24-48 hours in advance.</p>
-      
-      <h3>What's included in the price?</h3>
-      <p>All prices are fixed and include: personal meet & greet, flight tracking, up to 1 hour free waiting time (airports), luggage assistance, bottled water, and all taxes.</p>
-      
-      <h3>Do you provide child seats?</h3>
-      <p>Yes, child seats are available free of charge. Specify when booking.</p>
-      
-      <h3>What if my flight is delayed?</h3>
-      <p>We track all flights and adjust pickup time automatically. No extra charge.</p>
-      
-      <h3>What vehicles do you use?</h3>
-      <p>Premium vehicles: Van VW ID Buzz E/S-Class, Van VW ID Buzz 7 places/X, BMW 5/7 Series, minivans for groups (up to 7 passengers).</p>
-      
-      <h3>What languages do drivers speak?</h3>
-      <p>French, English. Italian and Russian available on request.</p>
-      
-      <h3>What payment methods are accepted?</h3>
-      <p>Cash (EUR), credit cards (Visa, Mastercard), bank transfer for business accounts.</p>
-    </section>
-
-    <section id="events" class="info-section">
-      <h2>Major Events Coverage</h2>
-      <ul>
-        <li><strong>Cannes Film Festival</strong> - May - Red carpet, after-parties, yacht transfers</li>
-        <li><strong>Monaco Grand Prix</strong> - May - Race weekend transportation</li>
-        <li><strong>MIPIM Cannes</strong> - March - Real estate conference</li>
-        <li><strong>Cannes Lions</strong> - June - Advertising festival</li>
-        <li><strong>Monaco Yacht Show</strong> - September - Luxury yacht exhibition</li>
-        <li><strong>Nice Carnival</strong> - February - One of the world's largest carnivals</li>
-      </ul>
-      <p><em>Book weeks in advance for major events.</em></p>
-    </section>
-
-    <section id="booking" class="info-section cta-section">
-      <h2>Book Now</h2>
-      <p><strong>Phone/WhatsApp:</strong> +33 6 16 55 28 11</p>
-      <p><strong>Website:</strong> <a href="/reservation">www.ecofundrive.com/reservation</a></p>
-      <p><strong>Available 24/7</strong></p>
-    </section>
+    <p class="legal-link"><a href="/mentions-legales-rgpd">Informations légales et confidentialité</a>.</p>
   </main>
 </BaseLayout>
 
 <style>
   .info-section {
-    margin-bottom: 2.5rem;
+    margin-bottom: 1.5rem;
     padding: 1.5rem;
-    background: #f9f9f9;
+    border: 1px solid rgba(11, 13, 23, 0.1);
     border-radius: 12px;
-    border-left: 4px solid #00b0f0;
   }
+
   .info-section h2 {
-    color: #00b0f0;
-    margin-bottom: 1rem;
-    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
   }
-  .info-section h3 {
-    margin-top: 1.5rem;
-    margin-bottom: 0.5rem;
-    color: var(--color-dark);
+
+  .info-section address {
+    margin-top: 1rem;
+    font-style: normal;
   }
-  .info-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 1rem 0;
-  }
-  .info-table th, .info-table td {
-    padding: 0.75rem;
-    text-align: left;
-    border-bottom: 1px solid #ddd;
-  }
-  .info-table th {
-    background: #eee;
-    font-weight: 600;
-  }
-  .cta-section {
-    background: linear-gradient(135deg, #00b0f0 0%, #66d0f7 100%);
-    color: #0a0c17;
-    text-align: center;
-  }
-  .cta-section h2 {
-    color: #0a0c17;
-  }
-  .cta-section a {
-    color: #0a0c17;
-    font-weight: 600;
-  }
-  
-  /* Additional Styles matching site theme */
-  strong {
-     color: var(--color-dark);
+
+  .legal-link {
+    margin-top: 2rem;
   }
 </style>

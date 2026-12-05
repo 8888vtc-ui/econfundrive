@@ -32,33 +32,39 @@
 
 .logo-title {
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 800;
   color: #ffffff;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   line-height: 1.2;
 }
 
 .logo-subtitle {
-  font-size: 0.75rem;
-  color: #00b0f0;
-  letter-spacing: 0.05em;
-  font-weight: 500;
+  font-size: 0.65rem;
+  color: var(--gold-primary, #e5c05b);
+  letter-spacing: 0.22em;
+  font-weight: 700;
+  text-transform: uppercase;
   line-height: 1.2;
 }
 
 @media (max-width: 768px) {
   .logo-icon svg {
-    width: 50px;
-    height: 50px;
+    width: 40px;
+    height: 40px;
   }
 
   .logo-title {
-    font-size: 1rem;
+    font-size: 0.875rem;
+    letter-spacing: 0.06em;
   }
 
   .logo-subtitle {
-    font-size: 0.65rem;
+    display: none;
+  }
+
+  .logo-luxe {
+    gap: 0.5rem;
   }
 }
 
@@ -135,16 +141,27 @@
   }
 }
 
-/* --- FUN BUZZ GRADIENTS --- */
+/* --- LUXURY VTC THEME PALETTE --- */
 :root {
-  --gold-gradient: linear-gradient(135deg, #00b0f0, #33ccff, #008ab5, #66d0f7, #006b8c);
-  --gold-text: #00b0f0;
-  --buzz-yellow: #ffcc00;
-  --buzz-blue: #00b0f0;
-  --buzz-dark: #006b8c;
-  --buzz-light: #e6f7ff;
-  --buzz-gradient-fun: linear-gradient(135deg, #00b0f0 0%, #00d4aa 50%, #ffcc00 100%);
-  --buzz-gradient-warm: linear-gradient(135deg, #ff6b6b 0%, #ffcc00 50%, #00b0f0 100%);
+  --gold-gradient: linear-gradient(135deg, #e5c05b 0%, #c5a059 50%, #9a7b38 100%);
+  --gold-primary: #e5c05b;
+  --gold-secondary: #c5a059;
+  --gold-dark: #8c6e28;
+  --gold-light: #fef7dc;
+  --navy-deep: #0b0d17;
+  --navy-dark: #111424;
+  --navy-card: #151a2d;
+  --navy-border: rgba(229, 192, 91, 0.25);
+  --electric-blue: #00a3ff;
+  --electric-blue-hover: #008be5;
+  --luxury-dark-gradient: linear-gradient(135deg, #0b0d17 0%, #141829 100%);
+  --gold-text: #e5c05b;
+  --buzz-yellow: #e5c05b;
+  --buzz-blue: #00a3ff;
+  --buzz-dark: #0b0d17;
+  --buzz-light: #f5f7fa;
+  --buzz-gradient-fun: linear-gradient(135deg, #e5c05b 0%, #c5a059 50%, #00a3ff 100%);
+  --buzz-gradient-warm: linear-gradient(135deg, #e5c05b 0%, #c5a059 100%);
 }
 
 /* --- HERO CTA BUTTON --- */
@@ -527,4 +544,830 @@ img {
     width: 100% !important;
     position: absolute;
   }
+}
+
+/* =========================================================
+   LUXURY VTC FLEET & TOURS COMPONENTS
+   ========================================================= */
+
+/* --- HERO OVERHAUL WITH INTEGRATED BOOKING WIDGET --- */
+.hero-banner-luxury {
+  position: relative;
+  width: 100%;
+  min-height: 820px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4rem 1rem 5rem;
+}
+
+.hero-luxury-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(11, 13, 23, 0.72) 0%, rgba(17, 20, 36, 0.88) 70%, #0b0d17 100%);
+  z-index: 1;
+}
+
+.hero-luxury-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-badge-prestige {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(229, 192, 91, 0.15);
+  border: 1px solid rgba(229, 192, 91, 0.4);
+  color: #f4d375;
+  padding: 0.4rem 1.25rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.hero-luxury-title {
+  font-size: 3.25rem;
+  font-weight: 800;
+  line-height: 1.18;
+  color: #ffffff;
+  max-width: 980px;
+  margin: 0 auto 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.hero-luxury-title .text-gold {
+  background: linear-gradient(135deg, #fef7dc 0%, #e5c05b 50%, #c5a059 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-luxury-subtitle {
+  font-size: 1.25rem;
+  color: #cbd5e1;
+  max-width: 820px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.6;
+}
+
+/* WIDGET DE RÉSERVATION RAPIDE INTÉGRÉ AU HÉRO */
+.hero-booking-widget {
+  background: rgba(17, 20, 36, 0.94);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(229, 192, 91, 0.35);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5), 0 0 35px rgba(229, 192, 91, 0.12);
+  max-width: 1050px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.widget-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.widget-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.widget-subtitle {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.widget-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) 1.2fr 1fr;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+@media (max-width: 992px) {
+  .widget-form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .widget-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.widget-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.widget-field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.widget-input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background: #0b0d17;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.widget-input:focus {
+  outline: none;
+  border-color: #e5c05b;
+  box-shadow: 0 0 0 3px rgba(229, 192, 91, 0.2);
+}
+
+.widget-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e5c05b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1em;
+  padding-right: 2.5rem;
+}
+
+.widget-btn-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #e5c05b 0%, #c5a059 100%);
+  color: #0b0d17;
+  font-weight: 800;
+  font-size: 0.95rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 15px rgba(229, 192, 91, 0.35);
+  height: 48px;
+  width: 100%;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.widget-btn-submit:hover {
+  background: linear-gradient(135deg, #f4d375 0%, #d4af37 100%);
+  box-shadow: 0 6px 25px rgba(229, 192, 91, 0.55);
+  transform: translateY(-2px);
+}
+
+.widget-quick-dest {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.widget-dest-pill {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+  padding: 0.25rem 0.65rem;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+}
+
+.widget-dest-pill:hover {
+  background: rgba(229, 192, 91, 0.2);
+  border-color: #e5c05b;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .hero-banner-luxury {
+    min-height: 0;
+    align-items: flex-start;
+    padding: 1.5rem 0.75rem 2rem;
+    background: #0b0d17;
+  }
+
+  .hero-image-container,
+  .hero-luxury-overlay {
+    height: 560px;
+  }
+
+  .hero-luxury-title {
+    font-size: clamp(1.75rem, 8vw, 2.4rem);
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+
+  .hero-luxury-subtitle {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-badge-prestige {
+    max-width: 100%;
+    justify-content: center;
+    padding: 0.4rem 0.75rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+  }
+
+  .hero-booking-widget {
+    padding: 1rem;
+    border-radius: 16px;
+    backdrop-filter: none;
+  }
+
+  .widget-header-row {
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .widget-title {
+    font-size: 1rem;
+  }
+
+  .widget-subtitle {
+    font-size: 0.75rem;
+  }
+
+  .widget-quick-dest {
+    gap: 0.4rem;
+    font-size: 0.75rem;
+  }
+
+  .widget-dest-pill {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.72rem;
+  }
+}
+
+/* --- SECTION NOTRE FLOTTE --- */
+.section-fleet-luxury {
+  padding: 5rem 0;
+  background: #ffffff;
+}
+
+.section-title-wrap {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 3.5rem;
+}
+
+.section-kicker {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #c5a059;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.section-main-heading {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0b0d17;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+.section-main-subtitle {
+  font-size: 1.1rem;
+  color: #475569;
+  line-height: 1.7;
+}
+
+.fleet-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+}
+
+@media (max-width: 900px) {
+  .fleet-showcase-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fleet-card-luxury {
+  background: #0b0d17;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(229, 192, 91, 0.25);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+  color: #ffffff;
+}
+
+.fleet-card-luxury:hover {
+  transform: translateY(-8px);
+  border-color: rgba(229, 192, 91, 0.7);
+  box-shadow: 0 25px 60px rgba(11, 13, 23, 0.3), 0 0 30px rgba(229, 192, 91, 0.15);
+}
+
+.fleet-image-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #111424;
+}
+
+.fleet-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.fleet-card-luxury:hover .fleet-image-wrap img {
+  transform: scale(1.05);
+}
+
+.fleet-badge-floating {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: rgba(11, 13, 23, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(229, 192, 91, 0.5);
+  color: #f4d375;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.35rem 0.85rem;
+  border-radius: 50px;
+}
+
+.fleet-content-wrap {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.fleet-card-title {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+}
+
+.fleet-model-tag {
+  font-size: 0.95rem;
+  color: #c5a059;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  display: block;
+}
+
+.fleet-specs-bar {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.fleet-spec-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.fleet-spec-item svg {
+  color: #e5c05b;
+}
+
+.fleet-card-desc {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+.fleet-perks-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+  margin-bottom: 0.6rem;
+}
+
+.fleet-perks-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.fleet-perks-list li {
+  font-size: 0.85rem;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.fleet-card-cta-row {
+  margin-top: auto;
+  display: flex;
+  gap: 1rem;
+}
+
+/* --- SECTION EXCURSIONS & TOURS --- */
+.section-tours-luxury {
+  padding: 5rem 0;
+  background: #0b0d17;
+  color: #ffffff;
+  position: relative;
+}
+
+.tours-grid-luxury {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 992px) {
+  .tours-grid-luxury {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .tours-grid-luxury {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tour-card-luxury {
+  background: #111424;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.tour-card-luxury:hover {
+  transform: translateY(-6px);
+  border-color: rgba(229, 192, 91, 0.5);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
+}
+
+.tour-image-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.tour-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.tour-card-luxury:hover .tour-image-wrap img {
+  transform: scale(1.06);
+}
+
+.tour-duration-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: rgba(11, 13, 23, 0.85);
+  border: 1px solid rgba(229, 192, 91, 0.4);
+  color: #f4d375;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3rem 0.75rem;
+  border-radius: 50px;
+}
+
+.tour-content-wrap {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.tour-card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+}
+
+.tour-card-desc {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+.tour-highlights-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 1rem;
+}
+
+.tour-highlights-list li {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.tour-card-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: 1px solid #e5c05b;
+  color: #f4d375;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  margin-top: auto;
+}
+
+.tour-card-btn:hover {
+  background: #e5c05b;
+  color: #0b0d17;
+  box-shadow: 0 4px 15px rgba(229, 192, 91, 0.3);
+}
+
+/* --- SECTION SERVICES 4 CARTES --- */
+.services-luxury-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 992px) {
+  .services-luxury-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .services-luxury-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.service-card-luxury {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.service-card-luxury:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+  border-color: rgba(229, 192, 91, 0.5);
+}
+
+.service-card-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.service-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.service-card-luxury:hover .service-card-img-wrap img {
+  transform: scale(1.05);
+}
+
+.service-card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.service-icon-luxury {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  display: inline-block;
+}
+
+.service-card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0b0d17;
+  margin-bottom: 0.6rem;
+  line-height: 1.3;
+}
+
+.service-card-text {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+.service-card-link {
+  color: #c5a059;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: all 0.2s;
+}
+
+.service-card-link:hover {
+  color: #8c6e28;
+  transform: translateX(4px);
+}
+
+/* --- SECTION ENGAGEMENTS & RASSURANCE --- */
+.section-commitments {
+  padding: 5rem 0;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.commitments-grid-luxury {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 992px) {
+  .commitments-grid-luxury {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .commitments-grid-luxury {
+    grid-template-columns: 1fr;
+  }
+}
+
+.commitment-item-luxury {
+  background: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.commitment-item-luxury:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  border-color: rgba(229, 192, 91, 0.4);
+}
+
+.commitment-icon-wrap {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1.25rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(229, 192, 91, 0.15) 0%, rgba(197, 160, 89, 0.25) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c5a059;
+}
+
+.commitment-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0b0d17;
+  margin-bottom: 0.6rem;
+}
+
+.commitment-desc {
+  font-size: 0.9rem;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* --- BOUTONS LUXE --- */
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e5c05b 0%, #c5a059 100%);
+  color: #0b0d17;
+  font-weight: 700;
+  padding: 0.9rem 2rem;
+  border-radius: 10px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(229, 192, 91, 0.35);
+  transition: all 0.25s ease;
+  font-size: 0.95rem;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, #f4d375 0%, #d4af37 100%);
+  box-shadow: 0 8px 25px rgba(229, 192, 91, 0.55);
+  transform: translateY(-2px);
+  color: #000000;
+}
+
+.btn-gold-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 2px solid #e5c05b;
+  color: #f4d375;
+  font-weight: 700;
+  padding: 0.85rem 1.85rem;
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-size: 0.95rem;
+}
+
+.btn-gold-outline:hover {
+  background: rgba(229, 192, 91, 0.15);
+  border-color: #f4d375;
+  color: #ffffff;
+  transform: translateY(-2px);
 }
