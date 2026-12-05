@@ -34,7 +34,7 @@ const {
   title,
   description,
   currentPage = "",
-  ogImage = "https://www.ecofundrive.com/assets/img/hero/fleet-hero.webp",
+  ogImage = "https://ecofundrive.com/assets/img/hero/fleet-hero.webp",
   canonical,
   robots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   schema,
@@ -47,12 +47,12 @@ const {
 
 const canonicalUrl = canonical || Astro.url.pathname;
 const normalizePath = (path: string) => path.replace(/\/+$/, '') || '/';
-const canonicalPath = normalizePath(new URL(canonicalUrl, 'https://www.ecofundrive.com').pathname);
+const canonicalPath = normalizePath(new URL(canonicalUrl, 'https://ecofundrive.com').pathname);
 const toCanonicalPath = (path: string) => {
-  const normalizedPath = normalizePath(new URL(path, 'https://www.ecofundrive.com').pathname);
+  const normalizedPath = normalizePath(new URL(path, 'https://ecofundrive.com').pathname);
   return normalizedPath === '/' ? '/' : `${normalizedPath}/`;
 };
-const fullCanonical = `https://www.ecofundrive.com${toCanonicalPath(canonicalUrl)}`;
+const fullCanonical = `https://ecofundrive.com${toCanonicalPath(canonicalUrl)}`;
 
 // Détection de la langue depuis le chemin
 const pathLang = Astro.url.pathname.split('/')[1];
@@ -112,9 +112,9 @@ const hreflangLinks = currentTranslationGroup
   ? [
       ...Object.entries(currentTranslationGroup).map(([lang, path]) => ({
         lang: lang === 'fr' ? 'fr-FR' : lang,
-        href: `https://www.ecofundrive.com${toCanonicalPath(path)}`
+        href: `https://ecofundrive.com${toCanonicalPath(path)}`
       })),
-      { lang: 'x-default', href: `https://www.ecofundrive.com${toCanonicalPath(currentTranslationGroup.fr)}` }
+      { lang: 'x-default', href: `https://ecofundrive.com${toCanonicalPath(currentTranslationGroup.fr)}` }
     ]
   : [];
 ---
@@ -154,8 +154,8 @@ const hreflangLinks = currentTranslationGroup
     <meta name="publisher" content="ECOFUNDRIVE" />
     
     <!-- Performance hints -->
-    <link rel="dns-prefetch" href="https://www.ecofundrive.com" />
-    <link rel="preconnect" href="https://www.ecofundrive.com" crossorigin />
+    <link rel="dns-prefetch" href="https://ecofundrive.com" />
+    <link rel="preconnect" href="https://ecofundrive.com" crossorigin />
     
     <!-- Hreflang tags for multilingual SEO -->
     {hreflangLinks.map(link => (
@@ -207,14 +207,14 @@ const hreflangLinks = currentTranslationGroup
         "@graph": [
           {
             "@type": ["LocalBusiness", "TaxiService"],
-            "@id": "https://www.ecofundrive.com/#localbusiness",
+            "@id": "https://ecofundrive.com/#localbusiness",
             "name": "ECOFUNDRIVE",
             "legalName": "DAVID CHEMLA",
             "alternateName": "ECOFUN DRIVE",
             "foundingDate": "2022-03-30",
             "description": "Compagnie de transport VTC et chauffeur privé haut de gamme sur la Côte d'Azur : flotte de Berlines Mercedes Classe E et Vans Classe V (8 places). Transferts Aéroport Nice, Monaco, Cannes, Saint-Tropez et longue distance 24/7.",
-            "url": "https://www.ecofundrive.com/",
-            "image": "https://www.ecofundrive.com/assets/img/hero/fleet-hero.webp",
+            "url": "https://ecofundrive.com/",
+            "image": "https://ecofundrive.com/assets/img/hero/fleet-hero.webp",
             "telephone": "+33616552811",
             "email": "contact@ecofundrive.com",
             "priceRange": "€€€",
@@ -282,13 +282,13 @@ const hreflangLinks = currentTranslationGroup
           },
           {
             "@type": "WebSite",
-            "@id": "https://www.ecofundrive.com/#website",
-            "url": "https://www.ecofundrive.com/",
+            "@id": "https://ecofundrive.com/#website",
+            "url": "https://ecofundrive.com/",
             "name": "ECOFUNDRIVE",
             "description": "Service VTC et chauffeur privé sur la Côte d'Azur.",
             "inLanguage": ["fr-FR", "en", "it", "ru"],
             "publisher": {
-              "@id": "https://www.ecofundrive.com/#localbusiness"
+              "@id": "https://ecofundrive.com/#localbusiness"
             }
           }
         ]
@@ -304,7 +304,7 @@ const hreflangLinks = currentTranslationGroup
           "@type": "ListItem",
           "position": index + 1,
           "name": item.name,
-          "item": `https://www.ecofundrive.com${item.url}`
+          "item": `https://ecofundrive.com${item.url}`
         }))
       })} />
     )}

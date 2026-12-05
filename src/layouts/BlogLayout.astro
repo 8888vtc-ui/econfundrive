@@ -15,23 +15,23 @@ const articleSchema = {
   "@type": "Article",
   "headline": frontmatter.title,
   "description": frontmatter.excerpt,
-  "image": frontmatter.image ? `https://www.ecofundrive.com${frontmatter.image}` : undefined,
+  "image": frontmatter.image ? `https://ecofundrive.com${frontmatter.image}` : undefined,
   "datePublished": frontmatter.date,
   "dateModified": frontmatter.dateModified || frontmatter.date,
   "author": frontmatter.author
     ? { "@type": "Person", "name": frontmatter.author }
-    : { "@type": "Organization", "name": "ECOFUNDRIVE", "url": "https://www.ecofundrive.com/" },
+    : { "@type": "Organization", "name": "ECOFUNDRIVE", "url": "https://ecofundrive.com/" },
   "publisher": {
     "@type": "Organization",
     "name": "ECOFUNDRIVE",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://www.ecofundrive.com/assets/img/logo/logo-ecofundrive.svg"
+      "url": "https://ecofundrive.com/assets/img/logo/logo-ecofundrive.svg"
     }
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": `https://www.ecofundrive.com${Astro.url.pathname}`
+    "@id": `https://ecofundrive.com${Astro.url.pathname}`
   }
 };
 ---
@@ -42,7 +42,7 @@ const articleSchema = {
   currentPage="blog"
   breadcrumbItems={breadcrumbItems}
   schema={articleSchema}
-  ogImage={frontmatter.image ? `https://www.ecofundrive.com${frontmatter.image}` : undefined}
+  ogImage={frontmatter.image ? `https://ecofundrive.com${frontmatter.image}` : undefined}
   keywords={frontmatter.tags || []}
 >
   <main>
@@ -110,8 +110,8 @@ const articleSchema = {
 
         <div class="article-share">
           <span>Partager :</span>
-          <a href={`https://www.facebook.com/sharer/sharer.php?u=https://www.ecofundrive.com${Astro.url.pathname}`} target="_blank" rel="noopener" aria-label="Partager sur Facebook">📘 Facebook</a>
-          <a href={`https://twitter.com/intent/tweet?url=https://www.ecofundrive.com${Astro.url.pathname}&text=${frontmatter.title}`} target="_blank" rel="noopener" aria-label="Partager sur Twitter">🐦 Twitter</a>
+          <a href={`https://www.facebook.com/sharer/sharer.php?u=https://ecofundrive.com${Astro.url.pathname}`} target="_blank" rel="noopener" aria-label="Partager sur Facebook">📘 Facebook</a>
+          <a href={`https://twitter.com/intent/tweet?url=https://ecofundrive.com${Astro.url.pathname}&text=${frontmatter.title}`} target="_blank" rel="noopener" aria-label="Partager sur Twitter">🐦 Twitter</a>
         </div>
 
         <a href="/blog" class="back-to-blog">← Retour au blog</a>

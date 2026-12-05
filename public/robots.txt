@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.ecofundrive.com/sitemap-index.xml
+Sitemap: https://ecofundrive.com/sitemap-index.xml
 
 # Public information files
 Allow: /llms.txt

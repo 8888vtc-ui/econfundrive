@@ -25,7 +25,7 @@
                 "@type": "Organization",
                 "name": "Ville de Nice"
             },
-            "url": "https://www.ecofundrive.com/vtc-carnaval-nice"
+            "url": "https://ecofundrive.com/vtc-carnaval-nice"
         },
         {
             "@type": "Event",
@@ -60,7 +60,7 @@
                     "addressCountry": "FR"
                 }
             },
-            "url": "https://www.ecofundrive.com/vtc-mipim-cannes"
+            "url": "https://ecofundrive.com/vtc-mipim-cannes"
         },
         {
             "@type": "Event",
@@ -78,7 +78,7 @@
                     "addressCountry": "MC"
                 }
             },
-            "url": "https://www.ecofundrive.com/guide-grand-prix-monaco-deplacements"
+            "url": "https://ecofundrive.com/guide-grand-prix-monaco-deplacements"
         },
         {
             "@type": "Event",
@@ -96,7 +96,7 @@
                     "addressCountry": "FR"
                 }
             },
-            "url": "https://www.ecofundrive.com/guide-vtc-festival-cannes"
+            "url": "https://ecofundrive.com/guide-vtc-festival-cannes"
         },
         {
             "@type": "Event",
@@ -220,9 +220,9 @@
     ],
     "provider": {
         "@type": "LocalBusiness",
-        "@id": "https://www.ecofundrive.com/#organization",
+        "@id": "https://ecofundrive.com/#organization",
         "name": "ECOFUNDRIVE",
-        "url": "https://www.ecofundrive.com",
+        "url": "https://ecofundrive.com",
         "telephone": "+33616552811"
     }
 }
