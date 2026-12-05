@@ -33,6 +33,8 @@ DEFAULT_PAGES = [
     "/en/tours",
     "/en/rates",
     "/en/french-riviera-limousine-car-service",
+    "/it",
+    "/ru",
 ]
 
 SCREENSHOT_PAGES = ["/", "/notre-flotte", "/excursions-tours", "/partenaires-conciergerie", "/contact", "/en/fleet"]
@@ -336,14 +338,19 @@ def test_interactions(page, base_url: str):
     page.goto(f"{base_url}/", wait_until="domcontentloaded", timeout=20000)
     page.wait_for_timeout(500)
 
-    # Dismiss cookie banner if present so it doesn't intercept clicks
+    # Dismiss cookie banner if present and assert zero duplicate banners remain
     try:
-        accept_btn = page.locator("#cookie-accept, .cookie-accept, button:has-text('Accepter')").first
+        banner_count_before = page.locator(".cookie-banner").count()
+        if banner_count_before > 1:
+            results["notes"].append(f"Duplicate cookie banners detected: {banner_count_before}")
+        accept_btn = page.locator("#accept-cookies, .cookie-btn-accept").first
         if accept_btn.is_visible(timeout=1000):
             accept_btn.click()
             page.wait_for_timeout(200)
-    except Exception:
-        pass
+            if page.locator(".cookie-banner").count() > 0:
+                results["notes"].append("Cookie banner did not dismiss after clicking Accept")
+    except Exception as exc:
+        results["notes"].append(f"Cookie banner check error: {exc}")
 
     # Hero quick form fields + live fare estimator check
     try:

@@ -216,7 +216,7 @@ const hreflangLinks = currentTranslationGroup
             "url": "https://www.ecofundrive.com/",
             "image": "https://www.ecofundrive.com/assets/img/hero/fleet-hero.webp",
             "telephone": "+33616552811",
-            "email": "8888vtc@gmail.com",
+            "email": "contact@ecofundrive.com",
             "priceRange": "€€€",
             "address": {
               "@type": "PostalAddress",
@@ -407,31 +407,87 @@ const hreflangLinks = currentTranslationGroup
       }
     </script>
     
-    <script is:inline>
-      // Bannière RGPD simple
-      const initCookieBanner = () => {
-        if (!localStorage.getItem('cookiesAccepted') && !localStorage.getItem('cookiesRejected')) {
-          const banner = document.createElement('div');
-          banner.className = 'cookie-banner';
-          banner.innerHTML = `
-              <p>Nous utilisons des cookies pour le bon fonctionnement du site et, avec votre accord, pour des mesures d'audience anonymisées. 
-              <a href="/mentions-legales-rgpd/">Politique de confidentialité</a></p>
-              <div class="cookie-buttons">
-                <button id="accept-cookies" class="cookie-btn cookie-btn-accept">Accepter</button>
-                <button id="reject-cookies" class="cookie-btn cookie-btn-reject">Refuser</button>
-              </div>
-          `;
-          document.body.appendChild(banner);
+    <script is:inline define:vars={{ currentLang }}>
+      // Bannière RGPD multilingue sécurisée (sans doublon avec ViewTransitions)
+      const cookieTexts = {
+        fr: {
+          msg: "Nous utilisons des cookies pour le bon fonctionnement du site et, avec votre accord, pour des mesures d'audience anonymisées.",
+          link: "Politique de confidentialité",
+          accept: "Accepter",
+          reject: "Refuser"
+        },
+        en: {
+          msg: "We use cookies to ensure the proper functioning of the site and, with your consent, for anonymized audience measurement.",
+          link: "Privacy Policy",
+          accept: "Accept",
+          reject: "Decline"
+        },
+        it: {
+          msg: "Utilizziamo i cookie per il corretto funzionamento del sito e, con il tuo consenso, per misurazioni anonime dell'audience.",
+          link: "Informativa sulla privacy",
+          accept: "Accetta",
+          reject: "Rifiuta"
+        },
+        ru: {
+          msg: "Мы используем файлы cookie для корректной работы сайта и, с вашего согласия, для анонимной аналитики посещаемости.",
+          link: "Политика конфиденциальности",
+          accept: "Принять",
+          reject: "Отклонить"
+        }
+      };
 
-          document.getElementById('accept-cookies').addEventListener('click', () => {
-            localStorage.setItem('cookiesAccepted', 'true');
-            banner.remove();
+      const hasConsentChoice = () => {
+        try {
+          if (localStorage.getItem('cookiesAccepted') || localStorage.getItem('cookiesRejected')) return true;
+        } catch (e) {}
+        return /(?:^|;\s*)efd_consent=(accepted|rejected)/.test(document.cookie);
+      };
+
+      const saveConsentChoice = (accepted) => {
+        try {
+          localStorage.setItem(accepted ? 'cookiesAccepted' : 'cookiesRejected', 'true');
+        } catch (e) {}
+        try {
+          document.cookie = `efd_consent=${accepted ? 'accepted' : 'rejected'}; path=/; max-age=15552000; SameSite=Lax`;
+        } catch (e) {}
+      };
+
+      const initCookieBanner = () => {
+        if (hasConsentChoice()) {
+          document.querySelectorAll('.cookie-banner').forEach((el) => el.remove());
+          return;
+        }
+        if (document.querySelector('.cookie-banner')) return;
+
+        const ct = cookieTexts[currentLang] || cookieTexts.fr;
+        const banner = document.createElement('div');
+        banner.className = 'cookie-banner';
+        banner.setAttribute('role', 'dialog');
+        banner.setAttribute('aria-label', 'Cookie consent');
+        banner.innerHTML = `
+            <p>${ct.msg} <a href="/mentions-legales-rgpd/">${ct.link}</a></p>
+            <div class="cookie-buttons">
+              <button type="button" id="accept-cookies" class="cookie-btn cookie-btn-accept">${ct.accept}</button>
+              <button type="button" id="reject-cookies" class="cookie-btn cookie-btn-reject">${ct.reject}</button>
+            </div>
+        `;
+        document.body.appendChild(banner);
+
+        const acceptBtn = banner.querySelector('.cookie-btn-accept');
+        const rejectBtn = banner.querySelector('.cookie-btn-reject');
+
+        if (acceptBtn) {
+          acceptBtn.addEventListener('click', () => {
+            saveConsentChoice(true);
+            document.querySelectorAll('.cookie-banner').forEach((el) => el.remove());
             window.dispatchEvent(new CustomEvent('ecofundrive:consent-granted'));
           });
+        }
 
-          document.getElementById('reject-cookies').addEventListener('click', () => {
-            localStorage.setItem('cookiesRejected', 'true');
-            banner.remove();
+        if (rejectBtn) {
+          rejectBtn.addEventListener('click', () => {
+            saveConsentChoice(false);
+            document.querySelectorAll('.cookie-banner').forEach((el) => el.remove());
           });
         }
       };
@@ -448,7 +504,7 @@ const hreflangLinks = currentTranslationGroup
           entries.forEach(entry => {
             if (entry.isIntersecting) {
               entry.target.classList.add('is-visible');
-              observer.unobserve(entry.target); // Only animate once
+              observer.unobserve(entry.target);
             }
           });
         }, observerOptions);
@@ -463,7 +519,6 @@ const hreflangLinks = currentTranslationGroup
         initAnimations();
       }
 
-      // Support Astro ViewTransitions lifecycle + classic DOMContentLoaded
       document.addEventListener('astro:page-load', runInit);
       if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', runInit);

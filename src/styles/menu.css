@@ -276,7 +276,7 @@
     right: 0 !important;
     height: 65px;
     background: #0a0a0a;
-    border-top: 2px solid #00b0f0;
+    border-top: 2px solid #e5c05b;
     z-index: 99999 !important;
     justify-content: space-around;
     align-items: center;
@@ -323,8 +323,8 @@
 
 .bottom-nav-item:hover,
 .bottom-nav-item:focus {
-    color: #00b0f0;
-    background: rgba(0, 176, 240, 0.1);
+    color: #e5c05b;
+    background: rgba(229, 192, 91, 0.1);
 }
 
 .bottom-nav-item:active {
@@ -332,8 +332,8 @@
 }
 
 .bottom-nav-item.active {
-    color: #00b0f0;
-    background: rgba(0, 176, 240, 0.15);
+    color: #e5c05b;
+    background: rgba(229, 192, 91, 0.15);
 }
 
 .bottom-nav-item.active svg {
@@ -386,7 +386,7 @@
     gap: 0.4rem;
     padding: 0.5rem 0.75rem;
     background: transparent;
-    border: 1px solid rgba(0, 176, 240, 0.3);
+    border: 1px solid rgba(229, 192, 91, 0.3);
     border-radius: 8px;
     color: #e0e0e0;
     cursor: pointer;
@@ -396,8 +396,8 @@
 }
 
 .lang-current:hover {
-    border-color: #00b0f0;
-    background: rgba(0, 176, 240, 0.1);
+    border-color: #e5c05b;
+    background: rgba(229, 192, 91, 0.1);
 }
 
 .lang-flag {
@@ -407,7 +407,7 @@
 
 .lang-code {
     font-weight: 600;
-    color: #00b0f0;
+    color: #e5c05b;
 }
 
 .lang-arrow {
@@ -426,7 +426,7 @@
     right: 0;
     min-width: 150px;
     background: #1a1a1a;
-    border: 1px solid rgba(0, 176, 240, 0.3);
+    border: 1px solid rgba(229, 192, 91, 0.3);
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
     opacity: 0;
@@ -456,13 +456,13 @@
 }
 
 .lang-option:hover {
-    background: rgba(0, 176, 240, 0.15);
-    color: #00b0f0;
+    background: rgba(229, 192, 91, 0.15);
+    color: #e5c05b;
 }
 
 .lang-option.active {
-    background: rgba(0, 176, 240, 0.2);
-    color: #00b0f0;
+    background: rgba(229, 192, 91, 0.2);
+    color: #e5c05b;
 }
 
 .lang-option .lang-flag {

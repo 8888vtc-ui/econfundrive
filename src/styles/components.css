@@ -152,15 +152,15 @@
   --navy-dark: #111424;
   --navy-card: #151a2d;
   --navy-border: rgba(229, 192, 91, 0.25);
-  --electric-blue: #00a3ff;
-  --electric-blue-hover: #008be5;
+  --electric-blue: #e5c05b;
+  --electric-blue-hover: #c5a059;
   --luxury-dark-gradient: linear-gradient(135deg, #0b0d17 0%, #141829 100%);
   --gold-text: #e5c05b;
   --buzz-yellow: #e5c05b;
-  --buzz-blue: #00a3ff;
+  --buzz-blue: #e5c05b;
   --buzz-dark: #0b0d17;
   --buzz-light: #f5f7fa;
-  --buzz-gradient-fun: linear-gradient(135deg, #e5c05b 0%, #c5a059 50%, #00a3ff 100%);
+  --buzz-gradient-fun: linear-gradient(135deg, #e5c05b 0%, #c5a059 50%, #e5c05b 100%);
   --buzz-gradient-warm: linear-gradient(135deg, #e5c05b 0%, #c5a059 100%);
 }
 
@@ -175,7 +175,7 @@
   text-decoration: none;
   font-weight: 700;
   transition: all 0.4s ease;
-  box-shadow: 0 4px 15px rgba(0, 176, 240, 0.4);
+  box-shadow: 0 4px 15px rgba(229, 192, 91, 0.4);
   letter-spacing: 0.5px;
   text-transform: uppercase;
   font-size: 0.9rem;
@@ -184,7 +184,7 @@
 .hero-cta-button:hover {
   background-position: right center;
   transform: translateY(-3px) scale(1.02);
-  box-shadow: 0 12px 30px rgba(0, 176, 240, 0.6);
+  box-shadow: 0 12px 30px rgba(229, 192, 91, 0.6);
 }
 
 /* --- SECTIONS --- */
@@ -218,7 +218,7 @@
 }
 
 .section-image-text h2 {
-  color: #00b0f0;
+  color: #855b0c;
   margin-bottom: 1.5rem;
   font-size: 2.25rem;
   line-height: 1.2;
@@ -269,7 +269,7 @@
   height: 100%;
   display: flex;
   flex-direction: column;
-  border: 1px solid rgba(0, 176, 240, 0.08);
+  border: 1px solid rgba(229, 192, 91, 0.08);
   box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.1);
   transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
   position: relative;
@@ -277,8 +277,8 @@
 
 .category-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 25px 60px -10px rgba(0, 176, 240, 0.25);
-  border-color: rgba(0, 176, 240, 0.4);
+  box-shadow: 0 25px 60px -10px rgba(229, 192, 91, 0.25);
+  border-color: rgba(229, 192, 91, 0.4);
 }
 
 .category-card::before {
@@ -339,7 +339,7 @@
 }
 
 .card-link {
-  color: #00b0f0;
+  color: #855b0c;
   text-decoration: none;
   font-weight: 700;
   display: inline-flex;
@@ -348,7 +348,7 @@
 }
 
 .card-link:hover {
-  color: #006b8c;
+  color: #c5a059;
 }
 
 /* --- FOOTER --- */
@@ -386,7 +386,7 @@
 
 .footer-nav a:hover,
 .footer-nav a:focus {
-  color: #00b0f0;
+  color: #e5c05b;
   padding-left: 5px;
 }
 
@@ -408,8 +408,8 @@
 .footer-badge {
   display: inline-block;
   padding: 0.25rem 0.5rem;
-  background: rgba(0, 176, 240, 0.15);
-  color: #00b0f0;
+  background: rgba(229, 192, 91, 0.15);
+  color: #e5c05b;
   border-radius: 6px;
   font-size: 0.85rem;
   margin-right: 0.5rem;
@@ -486,7 +486,7 @@
 .cta-button:hover {
   background-position: right center;
   transform: translateY(-2px);
-  box-shadow: 0 10px 20px rgba(0, 176, 240, 0.3);
+  box-shadow: 0 10px 20px rgba(229, 192, 91, 0.3);
 }
 
 .btn-gap {
