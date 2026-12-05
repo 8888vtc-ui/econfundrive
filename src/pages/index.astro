@@ -4,7 +4,7 @@ import OnboardExperienceConfigurator from '../components/OnboardExperienceConfig
 import { reviewStats, featuredReviews } from '../data/reviews';
 
 const title = "VTC Côte d'Azur | Chauffeur privé premium – ECOFUNDRIVE";
-const description = "Compagnie de transport VTC haut de gamme sur la Côte d'Azur. Flotte complète de berlines exécutives et vans spacieux (7-8 places). Transferts aéroports, congrès et tours touristiques privés 24/7.";
+const description = "Compagnie VTC haut de gamme Côte d'Azur : flotte de Berlines Mercedes Classe E et Vans Classe V (8 places). Transferts et tours privés 24/7.";
 const keywords = [
   'compagnie VTC Côte d\'Azur',
   'flotte VTC Nice',
@@ -85,7 +85,7 @@ const schema = {
         />
         <img
           src="/assets/img/hero/fleet-hero.webp"
-          alt=""
+          alt="Flotte VTC ECOFUNDRIVE Berline Mercedes Classe E et Van Classe V devant un palace sur la Côte d'Azur"
           width="1376"
           height="768"
           loading="eager"
@@ -127,12 +127,13 @@ const schema = {
           <div class="widget-field">
             <label for="hero-depart">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5"><circle cx="12" cy="12" r="10"/></svg>
-              Lieu de prise en charge
+              Départ
             </label>
             <input 
               type="text" 
               id="hero-depart" 
               name="depart" 
+              list="hero-places-list"
               placeholder="Ex: Aéroport Nice Côte d'Azur" 
               required 
               class="widget-input"
@@ -143,23 +144,24 @@ const schema = {
           <div class="widget-field">
             <label for="hero-dest">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              Destination / Lieu
+              Destination
             </label>
             <input 
               type="text" 
               id="hero-dest" 
               name="destination" 
-              placeholder="Ex: Cannes, Monaco, St-Tropez..." 
+              list="hero-places-list"
+              placeholder="Ex: Monaco, Cannes, St-Tropez..." 
               required 
               class="widget-input"
             />
           </div>
 
-          <!-- Date & Heure -->
+          <!-- Date -->
           <div class="widget-field">
-            <label for="hero-datetime">
+            <label for="hero-date">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e5c05b" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-              Date du trajet
+              Date
             </label>
             <input 
               type="date" 
@@ -170,23 +172,41 @@ const schema = {
             />
           </div>
 
-          <!-- Choix du véhicule & Passagers -->
+          <!-- Passagers -->
+          <div class="widget-field">
+            <label for="hero-passagers">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e5c05b" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              Passagers
+            </label>
+            <select id="hero-passagers" name="passagers" class="widget-input widget-select">
+              <option value="1">1 pax</option>
+              <option value="2" selected>2 pax</option>
+              <option value="3">3 pax</option>
+              <option value="4">4 pax</option>
+              <option value="5">5 pax</option>
+              <option value="6">6 pax</option>
+              <option value="7">7 pax</option>
+              <option value="8">8 pax</option>
+            </select>
+          </div>
+
+          <!-- Choix du véhicule -->
           <div class="widget-field">
             <label for="hero-vehicule">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00a3ff" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-              Véhicule souhaité
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e5c05b" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Véhicule
             </label>
             <select id="hero-vehicule" name="vehicule" class="widget-input widget-select">
-              <option value="Berline">Berline (1 à 3 pers. • 3 bagages)</option>
-              <option value="Van">Van Prestige (4 à 8 pers. • 8 bagages)</option>
-              <option value="Flotte">Plusieurs véhicules (Flotte congrès / groupe)</option>
-              <option value="Tour">Tour Touristique Privé</option>
+              <option value="Berline">Berline • Classe E</option>
+              <option value="Van">Van • Classe V (4-8p)</option>
+              <option value="Flotte">Flotte Multi-Véhicules</option>
+              <option value="Tour">Tour Privé Sur Mesure</option>
             </select>
           </div>
 
           <!-- Bouton de validation -->
           <div class="widget-field">
-            <label style="opacity: 0;">Valider</label>
+            <label style="opacity: 0;" aria-hidden="true">Estimer</label>
             <button type="submit" class="widget-btn-submit">
               <span>Estimer & Réserver</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
@@ -194,13 +214,66 @@ const schema = {
           </div>
         </form>
 
+        <datalist id="hero-places-list">
+          <option value="Aéroport Nice Côte d'Azur (NCE)" />
+          <option value="Nice Centre / Promenade des Anglais" />
+          <option value="Monaco Monte-Carlo" />
+          <option value="Cannes - La Croisette / Palais des Festivals" />
+          <option value="Antibes / Juan-les-Pins" />
+          <option value="Saint-Tropez" />
+          <option value="Èze Village" />
+          <option value="Saint-Jean-Cap-Ferrat" />
+          <option value="Villefranche-sur-Mer" />
+          <option value="Sophia Antipolis" />
+          <option value="Menton" />
+          <option value="Mougins / Grasse" />
+          <option value="Fréjus / Saint-Raphaël" />
+          <option value="Sanremo (Italie)" />
+          <option value="Milan / Aéroport Malpensa" />
+          <option value="Aix-en-Provence / Marseille" />
+          <option value="Lyon" />
+          <option value="Genève (Suisse)" />
+          <option value="Turin (Italie)" />
+          <option value="Isola 2000 (Ski)" />
+          <option value="Auron (Ski)" />
+          <option value="Courchevel (Alpes)" />
+        </datalist>
+
+        <!-- Résultat d'estimation tarifaire instantanée -->
+        <div id="hero-estimate-box" class="hero-estimate-box" aria-live="polite">
+          <div class="hero-estimate-summary">
+            <div class="hero-estimate-route" id="hero-est-route">Trajet sélectionné</div>
+            <div class="hero-estimate-price-row">
+              <span class="hero-estimate-price" id="hero-est-price">-- €</span>
+              <span class="hero-estimate-meta" id="hero-est-meta">Tarif fixe TTC • Wi-Fi, eau & attente inclus</span>
+            </div>
+          </div>
+          <div class="hero-estimate-actions">
+            <input
+              type="text"
+              id="hero-vol"
+              name="vol"
+              placeholder="N° de vol (optionnel)"
+              aria-label="Numéro de vol ou de train (optionnel)"
+              class="hero-vol-inline"
+            />
+            <a href="/contact#formulaire" id="hero-est-wa" target="_blank" rel="noopener noreferrer" class="hero-estimate-btn-wa">
+              Confirmer sur WhatsApp
+            </a>
+            <a href="/contact#formulaire" id="hero-est-online" class="hero-estimate-btn-online">
+              Finaliser en ligne →
+            </a>
+          </div>
+        </div>
+
         <!-- Raccourcis rapides -->
         <div class="widget-quick-dest">
           <span>Destinations fréquentes :</span>
-          <button type="button" class="widget-dest-pill" onclick="quickFillDest('Aéroport Nice Côte d\'Azur (NCE)')">✈️ Aéroport Nice</button>
           <button type="button" class="widget-dest-pill" onclick="quickFillDest('Monaco Monte-Carlo')">🎰 Monaco</button>
           <button type="button" class="widget-dest-pill" onclick="quickFillDest('Cannes - La Croisette / Palais des Festivals')">🎬 Cannes</button>
+          <button type="button" class="widget-dest-pill" onclick="quickFillDest('Antibes / Juan-les-Pins')">⚓ Antibes</button>
           <button type="button" class="widget-dest-pill" onclick="quickFillDest('Saint-Tropez')">⛵ Saint-Tropez</button>
+          <button type="button" class="widget-dest-pill" onclick="quickFillDest('Aéroport Nice Côte d\'Azur (NCE)')">✈️ Aéroport Nice</button>
         </div>
       </div>
     </div>
@@ -627,9 +700,18 @@ const schema = {
             <div style="color: #e5c05b; font-size: 1.2rem; margin-bottom: 0.75rem;">★★★★★</div>
             <p style="font-style: italic; color: #334155; line-height: 1.7; flex: 1;">"{review.reviewBody}"</p>
             <div style="margin-top: 1.5rem; font-weight: 700; color: #0b0d17;">{review.author}</div>
-            <div style="font-size: 0.8rem; color: #94a3b8;">Avis publié sur Trustindex</div>
+            <div style="font-size: 0.8rem; color: #64748b;">Avis publié sur Trustindex</div>
           </div>
         ))}
+      </div>
+
+      <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-top:2rem;">
+        <a href="https://www.trustindex.io/reviews/ecofundrive.com" target="_blank" rel="noopener noreferrer" class="btn-gold">
+          ⭐ Consulter les avis Trustindex ({reviewStats.totalReviews})
+        </a>
+        <a href="https://www.tripadvisor.fr/Attraction_Review-g187247-d27501626-Reviews-Sasu_Ecofundrive-Villeneuve_Loubet_French_Riviera_Cote_d_Azur_Provence_Alpes_Cot.html" target="_blank" rel="noopener noreferrer" class="btn-gold-outline">
+          🦉 Voir ECOFUNDRIVE sur TripAdvisor
+        </a>
       </div>
     </section>
 
@@ -720,49 +802,222 @@ const schema = {
 </BaseLayout>
 
 <script is:inline>
+  // Matrice tarifaire officielle Côte d'Azur (Berline Classe E / Van Classe V)
+  const HERO_ZONE_PATTERNS = [
+    { key: 'nce', match: /a[eé]roport|nce|nice cote d'azur|terminal/i },
+    { key: 'monaco', match: /monaco|monte[- ]?carlo|fontvieille|larvotto/i },
+    { key: 'cannes', match: /cannes|croisette|mandelieu|palais des festivals/i },
+    { key: 'antibes', match: /antibes|juan[- ]les[- ]pins|cap d'antibes|golfe[- ]juan/i },
+    { key: 'sttropez', match: /saint[- ]?tropez|st[- ]?tropez|ramatuelle|gassin/i },
+    { key: 'eze', match: /[eè]ze|beaulieu|cap[- ]ferrat|villefranche/i },
+    { key: 'sophia', match: /sophia|valbonne|biot|villeneuve[- ]loubet/i },
+    { key: 'menton', match: /menton|roquebrune/i },
+    { key: 'grasse', match: /mougins|grasse/i },
+    { key: 'frejus', match: /fr[eé]jus|saint[- ]rapha[eë]l|st[- ]rapha/i },
+    { key: 'sanremo', match: /san[- ]?remo|ventimiglia|vintimille/i },
+    { key: 'milan', match: /milan|malpensa/i },
+    { key: 'marseille', match: /marseille|aix[- ]?en[- ]?provence|marignane/i },
+    { key: 'lyon', match: /lyon/i },
+    { key: 'geneve', match: /gen[eè]ve|geneva/i },
+    { key: 'turin', match: /turin|torino/i },
+    { key: 'isola', match: /isola\s?2000/i },
+    { key: 'auron', match: /auron/i },
+    { key: 'courchevel', match: /courchevel|m[eé]ribel|meg[eè]ve/i },
+    { key: 'nice', match: /\bnice\b|promenade des anglais|mass[eé]na/i }
+  ];
+
+  const HERO_ROUTES = {
+    'nce|nice': { berline: 50, van: 80, time: '20 min' },
+    'nce|monaco': { berline: 85, van: 120, time: '35 min' },
+    'nice|monaco': { berline: 85, van: 120, time: '30 min' },
+    'nce|cannes': { berline: 75, van: 110, time: '35 min' },
+    'nice|cannes': { berline: 80, van: 115, time: '35 min' },
+    'nce|antibes': { berline: 65, van: 95, time: '25 min' },
+    'nice|antibes': { berline: 70, van: 100, time: '25 min' },
+    'nce|sttropez': { berline: 280, van: 340, time: '1h45' },
+    'nice|sttropez': { berline: 290, van: 350, time: '1h45' },
+    'nce|eze': { berline: 70, van: 100, time: '30 min' },
+    'nice|eze': { berline: 65, van: 95, time: '25 min' },
+    'nce|sophia': { berline: 65, van: 95, time: '25 min' },
+    'nce|menton': { berline: 100, van: 135, time: '45 min' },
+    'nice|menton': { berline: 95, van: 130, time: '40 min' },
+    'nce|grasse': { berline: 75, van: 110, time: '35 min' },
+    'nce|frejus': { berline: 150, van: 195, time: '55 min' },
+    'nce|sanremo': { berline: 150, van: 195, time: '55 min' },
+    'nce|milan': { berline: 750, van: 900, time: '3h30' },
+    'nice|milan': { berline: 750, van: 900, time: '3h30' },
+    'nce|marseille': { berline: 380, van: 480, time: '2h00' },
+    'nice|marseille': { berline: 380, van: 480, time: '2h00' },
+    'nce|lyon': { berline: 950, van: 1200, time: '4h30' },
+    'nice|lyon': { berline: 950, van: 1200, time: '4h30' },
+    'nce|geneve': { berline: 1050, van: 1350, time: '5h30' },
+    'nice|geneve': { berline: 1050, van: 1350, time: '5h30' },
+    'nce|turin': { berline: 650, van: 820, time: '3h15' },
+    'nice|turin': { berline: 650, van: 820, time: '3h15' },
+    'nce|isola': { berline: 240, van: 320, time: '1h45' },
+    'nice|isola': { berline: 240, van: 320, time: '1h45' },
+    'nce|auron': { berline: 250, van: 330, time: '1h50' },
+    'nice|auron': { berline: 250, van: 330, time: '1h50' },
+    'nce|courchevel': { berline: 1350, van: 1650, time: '4h15' },
+    'nice|courchevel': { berline: 1350, van: 1650, time: '4h15' },
+    'cannes|monaco': { berline: 145, van: 195, time: '55 min' },
+    'cannes|sttropez': { berline: 220, van: 270, time: '1h15' },
+    'monaco|sttropez': { berline: 320, van: 390, time: '2h00' },
+    'monaco|menton': { berline: 60, van: 85, time: '20 min' },
+    'monaco|sanremo': { berline: 120, van: 160, time: '40 min' },
+    'antibes|cannes': { berline: 55, van: 80, time: '20 min' },
+    'antibes|monaco': { berline: 110, van: 150, time: '45 min' }
+  };
+
+  function detectHeroZone(text) {
+    for (let i = 0; i < HERO_ZONE_PATTERNS.length; i++) {
+      if (HERO_ZONE_PATTERNS[i].match.test(text || '')) {
+        return HERO_ZONE_PATTERNS[i].key;
+      }
+    }
+    return null;
+  }
+
+  function computeHeroEstimate(dep, dest, veh, pax) {
+    const z1 = detectHeroZone(dep);
+    const z2 = detectHeroZone(dest);
+    let route = null;
+    if (z1 && z2 && z1 !== z2) {
+      route = HERO_ROUTES[`${z1}|${z2}`] || HERO_ROUTES[`${z2}|${z1}`] || null;
+    }
+    const isVan = veh === 'Van' || pax >= 4;
+    if (veh === 'Flotte') {
+      return { priceText: 'Devis Flotte 15 min', meta: 'Multi-véhicules congrès & événements', estimatedPrice: null };
+    }
+    if (veh === 'Tour') {
+      const baseTour = isVan ? 360 : 280;
+      return { priceText: `Dès ${baseTour} €`, meta: 'Forfait 4h avec chauffeur • Personnalisable', estimatedPrice: baseTour };
+    }
+    if (route) {
+      const price = isVan ? route.van : route.berline;
+      const vehName = isVan ? 'Mercedes Classe V' : 'Mercedes Classe E';
+      return {
+        priceText: `${price} € TTC`,
+        meta: `Tarif fixe garanti • ~${route.time} • ${vehName}`,
+        estimatedPrice: price
+      };
+    }
+    const fallback = isVan ? 110 : 75;
+    return {
+      priceText: `Dès ${fallback} € TTC`,
+      meta: `Estimation sur itinéraire • Confirmation fixe immédiate`,
+      estimatedPrice: null
+    };
+  }
+
+  function updateHeroEstimateUI(scrollIntoView) {
+    const depEl = document.getElementById('hero-depart');
+    const destEl = document.getElementById('hero-dest');
+    const dateEl = document.getElementById('hero-date');
+    const paxEl = document.getElementById('hero-passagers');
+    const vehEl = document.getElementById('hero-vehicule');
+    const volEl = document.getElementById('hero-vol');
+    const box = document.getElementById('hero-estimate-box');
+    if (!depEl || !destEl || !box) return null;
+
+    const dep = depEl.value.trim();
+    const dest = destEl.value.trim();
+    const pax = parseInt(paxEl?.value || '2', 10) || 2;
+    if (pax >= 4 && vehEl && vehEl.value === 'Berline') {
+      vehEl.value = 'Van';
+    }
+    const veh = vehEl?.value || 'Berline';
+    const date = dateEl?.value || '';
+    const vol = volEl?.value.trim() || '';
+
+    if (!dep || !dest) {
+      box.classList.remove('is-visible');
+      return null;
+    }
+
+    const est = computeHeroEstimate(dep, dest, veh, pax);
+    const routeEl = document.getElementById('hero-est-route');
+    const priceEl = document.getElementById('hero-est-price');
+    const metaEl = document.getElementById('hero-est-meta');
+    const waLink = document.getElementById('hero-est-wa');
+    const onlineLink = document.getElementById('hero-est-online');
+
+    if (routeEl) routeEl.textContent = `${dep} → ${dest} (${pax} pass.)`;
+    if (priceEl) priceEl.textContent = est.priceText;
+    if (metaEl) metaEl.textContent = est.meta;
+
+    const dateStr = date ? new Date(date).toLocaleDateString('fr-FR') : 'Dès que possible';
+    let msg = `Bonjour ECOFUNDRIVE,\n\nJe souhaite confirmer cette estimation VTC :\n`;
+    msg += `📍 Départ : ${dep}\n`;
+    msg += `🏁 Destination : ${dest}\n`;
+    msg += `📅 Date : ${dateStr}\n`;
+    msg += `👥 Passagers : ${pax}\n`;
+    msg += `🚘 Véhicule : ${veh}\n`;
+    if (vol) msg += `✈️ Vol / Train : ${vol}\n`;
+    msg += `💶 Estimation affichée : ${est.priceText}\n`;
+    msg += `\nMerci de me confirmer la disponibilité.`;
+
+    if (waLink) waLink.href = 'https://wa.me/33616552811?text=' + encodeURIComponent(msg);
+
+    const params = new URLSearchParams({
+      depart: dep,
+      arrivee: dest,
+      vehicule: veh === 'Van' ? 'van' : veh === 'Flotte' ? 'flotte' : veh === 'Tour' ? 'tour' : 'berline',
+      passagers: String(pax)
+    });
+    if (date) params.set('date', date);
+    if (vol) params.set('vol', vol);
+    if (onlineLink) onlineLink.href = `/contact?${params.toString()}#formulaire`;
+
+    box.classList.add('is-visible');
+    if (scrollIntoView) {
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+    return { dep, dest, est, waUrl: waLink?.href };
+  }
+
   // Remplissage rapide destination
   function quickFillDest(dest) {
-    const input = document.getElementById('hero-dest');
-    if (input) {
-      input.value = dest;
-      input.focus();
+    const depInput = document.getElementById('hero-depart');
+    const destInput = document.getElementById('hero-dest');
+    if (depInput && !depInput.value.trim()) {
+      depInput.value = dest.includes('Aéroport Nice') ? 'Monaco Monte-Carlo' : "Aéroport Nice Côte d'Azur (NCE)";
+    }
+    if (destInput) {
+      destInput.value = dest;
+      updateHeroEstimateUI(false);
     }
   }
 
   // Soumission du formulaire rapide du Héro
   function submitHeroBooking() {
-    const dep = document.getElementById('hero-depart')?.value || '';
-    const dest = document.getElementById('hero-dest')?.value || '';
-    const date = document.getElementById('hero-date')?.value || '';
-    const veh = document.getElementById('hero-vehicule')?.value || 'Berline';
-
-    if (!dep || !dest) {
+    const depInput = document.getElementById('hero-depart');
+    const destInput = document.getElementById('hero-dest');
+    if (!depInput?.value.trim() || !destInput?.value.trim()) {
       alert('Veuillez renseigner le départ et la destination.');
       return;
     }
-
-    // Date formattée
-    const dateStr = date ? new Date(date).toLocaleDateString('fr-FR') : 'Dès que possible';
-
-    let msg = `Bonjour ECOFUNDRIVE,\n\nJe souhaite estimer/réserver un trajet VTC :\n`;
-    msg += `🚘 Véhicule souhaité : ${veh}\n`;
-    msg += `📍 Départ : ${dep}\n`;
-    msg += `🏁 Destination : ${dest}\n`;
-    msg += `📅 Date : ${dateStr}\n\n`;
-    msg += `Merci de m'indiquer votre tarif et disponibilité.`;
-
-    const waUrl = 'https://wa.me/33616552811?text=' + encodeURIComponent(msg);
-    window.dispatchEvent(new CustomEvent('ecofundrive:lead', { detail: { method: 'whatsapp' } }));
-    window.open(waUrl, '_blank');
+    updateHeroEstimateUI(true);
+    window.dispatchEvent(new CustomEvent('ecofundrive:lead', { detail: { method: 'estimate' } }));
   }
 
-  // Initialisation date minimale à aujourd'hui
-  document.addEventListener('DOMContentLoaded', () => {
+  function initHeroBookingWidget() {
     const dateInput = document.getElementById('hero-date');
-    if (dateInput) {
+    if (dateInput && !dateInput.value) {
       const today = new Date().toISOString().split('T')[0];
       dateInput.min = today;
       dateInput.value = today;
     }
-  });
+    ['hero-depart', 'hero-dest', 'hero-date', 'hero-passagers', 'hero-vehicule', 'hero-vol'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el && !el.dataset.boundHero) {
+        el.dataset.boundHero = '1';
+        el.addEventListener('input', () => updateHeroEstimateUI(false));
+        el.addEventListener('change', () => updateHeroEstimateUI(false));
+      }
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', initHeroBookingWidget);
+  document.addEventListener('astro:page-load', initHeroBookingWidget);
 </script>

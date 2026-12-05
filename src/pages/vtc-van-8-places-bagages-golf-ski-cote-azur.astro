@@ -1,0 +1,132 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "VTC Van 8 Places Bagages, Golf & Ski Nice | ECOFUNDRIVE";
+const description = "Van Mercedes Classe V 8 places avec grand coffre sur la Côte d'Azur : transferts aéroport Nice avec sacs de golf, poussettes et trajets ski Isola/Auron.";
+const keywords = [
+  "VTC van 8 places aéroport Nice",
+  "chauffeur privé van grand coffre Côte d'Azur",
+  "transfert VTC sacs de golf Mougins Terre Blanche",
+  "VTC Nice aéroport Isola 2000 Auron ski",
+  "van Mercedes Classe V famille nombreuses bagages"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Service VTC Van Mercedes Classe V 8 Places & Bagages Volumineux",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": "Nice Airport, French Riviera, Alpes-Maritimes Ski Resorts, Provence Golf Courses"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien de valises et de passagers accepte le Van Mercedes Classe V ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nos Vans Mercedes Classe V version extra-longue accueillent confortablement jusqu'à 7 ou 8 passagers avec 7 à 8 grandes valises, plus vos bagages cabine, sacs de golf ou housses à skis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fournissez-vous des sièges bébé et rehausseurs pour les familles ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, les sièges auto groupe 0+/1 et rehausseurs sont installés gratuitement sur simple mention de l'âge des enfants lors de la réservation."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="flotte"
+  canonical="/vtc-van-8-places-bagages-golf-ski-cote-azur"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Notre Flotte", url: "/notre-flotte" },
+    { name: "Van 8 Places Bagages, Golf & Ski", url: "/vtc-van-8-places-bagages-golf-ski-cote-azur" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="VTC Van 8 Places : Familles, Golf & Ski"
+    subtitle="Voyagez ensemble dans un Van Mercedes Classe V extra-long avec grand coffre pour vos valises, sacs de golf, poussettes et équipements de ski."
+    backgroundImage="/assets/img/fleet/van-mercedes-classe-v.webp"
+    badge="VAN CLASSE V • JUSQU'À 8 PASSAGERS • GRAND COFFRE"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Zéro Compromis sur le Volume</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Un Seul Van au Lieu de Deux Taxis</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          À l'aéroport de Nice, commander un véhicule classique avec 5 personnes, 6 valises ou des housses de golf mène presque toujours à devoir payer deux voitures séparées. Avec un <strong>Van Mercedes Classe V</strong> réservé à l'avance, tout votre groupe voyage ensemble dans un salon cuir spacieux, à tarif fixe garanti.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/mercedes-v-class-8-seater-van-nice-airport" style="color:#ffffff; text-decoration:underline;">8-Seater Mercedes Van Chauffeur Nice Airport</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Idéal Golfeurs, Familles & Stations de Ski"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Van Mercedes Classe V VTC 8 places grand coffre Côte d'Azur"
+      imageSide="right"
+      ctaText="Réserver le Van 8 Places"
+      ctaLink="/contact?vehicule=van#formulaire"
+    >
+      <ul>
+        <li><strong>Parcours de Golf :</strong> Transferts avec vos sacs de golf vers Royal Mougins, Golf Country Club Cannes-Mougins, Terre Blanche (Tourrettes) et Opio Valbonne.</li>
+        <li><strong>Stations de Ski des Alpes du Sud :</strong> Liaisons sécurisées (véhicules équipés pneus hiver) depuis Nice Aéroport vers <strong>Isola 2000, Auron et Valberg</strong>.</li>
+        <li><strong>Familles Nombreuses :</strong> Sièges bébé et rehausseurs gratuits, ports USB à chaque rangée, Wi-Fi et climatisation arrière tri-zone.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Capacités & Configuration à Bord</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Configuration de Voyage</th>
+              <th style="padding:1rem; text-align:left;">Passagers</th>
+              <th style="padding:1rem; text-align:left;">Capacité Bagages & Matériel</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Famille / Groupe Standard</strong></td>
+              <td style="padding:1rem;">6 à 8 passagers</td>
+              <td style="padding:1rem;">7 à 8 grandes valises + bagages cabine</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Équipe de Golfeurs</strong></td>
+              <td style="padding:1rem;">4 à 6 joueurs</td>
+              <td style="padding:1rem;">4 à 6 sacs de golf + valises soute</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Séjour Ski (Isola 2000 / Auron)</strong></td>
+              <td style="padding:1rem;">4 à 7 passagers</td>
+              <td style="padding:1rem;">Valises d'hiver + housses de skis/snowboards</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

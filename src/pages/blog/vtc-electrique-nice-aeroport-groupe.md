@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Transfert de Groupe depuis l’Aéroport de Nice : Préparer sa Réservation"
+title: "Transfert Groupe Aéroport Nice en Van VIP"
 excerpt: "Vol, passagers, bagages et point de rendez-vous : les informations à transmettre pour organiser un transfert de groupe depuis Nice Côte d’Azur."
 date: "2026-05-17"
 dateModified: "2026-12-05"

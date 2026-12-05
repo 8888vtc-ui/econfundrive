@@ -105,12 +105,22 @@ const t = {
 
 const tr = t[lang as keyof typeof t] || t.fr;
 
-// URLs selon la langue
+// URLs et labels selon la langue
 const basePath = lang === 'fr' ? '' : `/${lang}`;
+const fleetPath = lang === 'en' ? '/en/fleet' : lang === 'it' ? '/it/servizi' : lang === 'ru' ? '/ru/uslugi' : '/notre-flotte';
 const servicesPath = lang === 'it' ? '/it/servizi' : lang === 'ru' ? '/ru/uslugi' : lang === 'en' ? '/en/services' : '/services';
+const toursPath = lang === 'en' ? '/en/tours' : lang === 'it' ? '/it/servizi' : lang === 'ru' ? '/ru/uslugi' : '/excursions-tours';
+const ratesPath = lang === 'en' ? '/en/rates' : lang === 'it' ? '/it/contatto' : lang === 'ru' ? '/ru/kontakt' : '/tarifs';
 const contactPath = lang === 'it' ? '/it/contatto' : lang === 'ru' ? '/ru/kontakt' : lang === 'en' ? '/en/contact' : '/contact';
 const aboutPath = '/a-propos';
 const reviewsPath = '/avis-clients';
+
+const navLabels = {
+  fr: { fleet: 'Notre Flotte', toursLabel: 'Excursions & Tours', rates: 'Tarifs & Devis', concierge: 'Espace Conciergeries & Pro' },
+  en: { fleet: 'Our Fleet', toursLabel: 'Private Tours', rates: 'Rates & Quotes', concierge: 'Hotel & Yacht Partners' },
+  it: { fleet: 'La Nostra Flotta', toursLabel: 'Tour Privati', rates: 'Tariffe & Preventivo', concierge: 'Partner & Concierge' },
+  ru: { fleet: 'Автопарк', toursLabel: 'Экскурсии', rates: 'Тарифы и расчёт', concierge: 'Для отелей и яхт' }
+}[lang as 'fr' | 'en' | 'it' | 'ru'] || { fleet: 'Notre Flotte', toursLabel: 'Excursions & Tours', rates: 'Tarifs & Devis', concierge: 'Espace Conciergeries & Pro' };
 ---
 
 <footer class="site-footer" role="contentinfo" aria-label={lang === 'en' ? 'Footer' : lang === 'it' ? 'Piè di pagina' : lang === 'ru' ? 'Подвал' : 'Pied de page'}>
@@ -118,9 +128,10 @@ const reviewsPath = '/avis-clients';
     <div class="footer-grid">
       <div>
         <strong>ECOFUNDRIVE – VTC</strong><br>
-        Société par actions simplifiée · NAF 4932Z<br>
+        DAVID CHEMLA – nom commercial ECOFUN DRIVE<br>
+        Société par actions simplifiée au capital de 1 500 € · NAF 4932Z<br>
         SIREN 912 244 696 · TVA FR59912244696<br>
-        1001 AVENUE DE LA BATTERIE, MARINA BAIE DES ANGES – LE DUCAL – APP<br>
+        MARINA BAIE DES ANGES – LE DUCAL – APP 1001, AVENUE DE LA BATTERIE<br>
         06270 VILLENEUVE-LOUBET<br>
         Tél. : <a href="tel:+33616552811">06 16 55 28 11</a><br>
         {tr.areasServed}
@@ -135,11 +146,11 @@ const reviewsPath = '/avis-clients';
       <nav class="footer-nav" aria-label={lang === 'en' ? 'Footer navigation' : 'Navigation du pied de page'}>
         <strong>{tr.navigation}</strong>
         <a href={basePath || '/'}>{tr.home}</a>
-        <a href="/notre-flotte">Notre Flotte</a>
+        <a href={fleetPath}>{navLabels.fleet}</a>
         <a href={servicesPath}>{tr.services}</a>
-        <a href="/excursions-tours">Excursions & Tours</a>
-        <a href="/tarifs">Tarifs & Devis</a>
-        <a href="/partenaires-conciergerie" style="color: #e5c05b; font-weight: 600;">Espace Conciergeries & Pro</a>
+        <a href={toursPath}>{navLabels.toursLabel}</a>
+        <a href={ratesPath}>{navLabels.rates}</a>
+        <a href="/partenaires-conciergerie" style="color: #e5c05b; font-weight: 600;">{navLabels.concierge}</a>
         {lang === 'fr' && (
           <>
             <a href="/vtc-nice">VTC Nice</a>
@@ -166,8 +177,14 @@ const reviewsPath = '/avis-clients';
           <a href="https://www.trustindex.io/reviews/ecofundrive.com" target="_blank" rel="noopener noreferrer" aria-label={lang === 'en' ? 'See our reviews on Trustindex' : 'Voir nos avis sur Trustindex'}>
             ⭐ {tr.trustindex}
           </a>
+          <a href="https://www.tripadvisor.fr/Attraction_Review-g187247-d27501626-Reviews-Sasu_Ecofundrive-Villeneuve_Loubet_French_Riviera_Cote_d_Azur_Provence_Alpes_Cot.html" target="_blank" rel="noopener noreferrer" aria-label={lang === 'en' ? 'See ECOFUNDRIVE on TripAdvisor' : lang === 'it' ? 'Vedi ECOFUNDRIVE su TripAdvisor' : lang === 'ru' ? 'ECOFUNDRIVE на TripAdvisor' : 'Voir ECOFUNDRIVE sur TripAdvisor'}>
+            🦉 TripAdvisor
+          </a>
           <a href="https://www.facebook.com/ecofundrive/" target="_blank" rel="noopener noreferrer" aria-label={lang === 'en' ? 'Follow us on Facebook' : 'Suivez-nous sur Facebook'}>
             📘 Facebook
+          </a>
+          <a href="https://fr.linkedin.com/in/eco-fun-drive-eco-fun-drive-6238552a9" target="_blank" rel="noopener noreferrer" aria-label={lang === 'en' ? 'ECOFUNDRIVE on LinkedIn' : 'ECOFUNDRIVE sur LinkedIn'}>
+            💼 LinkedIn
           </a>
         </div>
       </div>

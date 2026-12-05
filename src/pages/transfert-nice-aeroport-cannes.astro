@@ -1,48 +1,100 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
 
-const title = "transfert aéroport Nice centre-ville | ECOFUNDRIVE";
-const description = "Service de transfert aéroport Nice centre-ville sur la Côte d'Azur. transfert aéroport Nice centre-ville Service ECOFUNDRIVE professionnel 24h/24. Véhicules ...";
+const title = "Transfert VTC Aéroport Nice ↔ Cannes | ECOFUNDRIVE";
+const description = "Transfert VTC direct Aéroport Nice (NCE) vers Cannes, La Croisette et le Palais des Festivals. Forfait fixe dès 75€ en Berline ou Van Mercedes 24h/24.";
 const keywords = [
-  'transfert aéroport Nice centre-ville',
-  "VTC Côte d'Azur",
-  'chauffeur privé',
-  'transport premium'
+  "transfert aéroport Nice Cannes VTC",
+  "chauffeur privé Nice Cannes Croisette",
+  "prix VTC aéroport Nice Palais des Festivals",
+  "navette privée Cannes Lions MIPIM Festival",
+  "van 8 places Nice Cannes"
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transfert VTC Aéroport Nice Côte d'Azur ↔ Cannes Croisette",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Aéroport Nice (NCE)", "Cannes", "La Croisette", "Le Cannet", "Mougins", "Mandelieu"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel est le tarif d'un transfert VTC entre l'aéroport de Nice et Cannes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le tarif fixe garanti commence à 75€ en Berline Mercedes Classe E (1 à 3 passagers) et à 110€ en Van Mercedes Classe V (4 à 8 passagers), accueil pancarte à l'aéroport inclus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps dure le trajet Nice Aéroport → Cannes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le trajet dure environ 30 à 40 minutes via l'autoroute A8, ou 45 minutes par le bord de mer."
+          }
+        }
+      ]
+    }
+  ]
+};
 ---
 
-
-<!-- Mots-clés SEO: transfert aéroport Nice centre-ville -->
-
-<BaseLayout title={title}
+<BaseLayout
+  title={title}
   description={description}
   currentPage="transfert-nice-aeroport-cannes"
-
   canonical="/transfert-nice-aeroport-cannes"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Transfert Nice ↔ Cannes", url: "/transfert-nice-aeroport-cannes" }
+  ]}
+  schema={schema}
 >
-  <main>
-    <h1>{title}</h1>
-    <p>{description}</p>
-    
-    <!-- Mots-clés Ã  intégrer dans le contenu: -->
-    <!-- transfert aéroport Nice centre-ville -->
-  
-    <section class="mb-xl">
-      <h2>Pourquoi choisir ECOFUNDRIVE ?</h2>
-      <p>ECOFUNDRIVE est votre partenaire de confiance pour tous vos déplacements sur la Côte d'Azur. Avec des années d'expérience, nous offrons un service premium, ponctuel et professionnel. Nos chauffeurs experts connaissent parfaitement la région et vous garantissent un voyage confortable et sans stress.</p>
-      <p>Que vous ayez besoin d'un transfert aéroport, d'un service business ou d'une mise à disposition pour vos visites touristiques, ECOFUNDRIVE répond à tous vos besoins de transport avec excellence.</p>
-      <a href="/services" class="btn-primary">Découvrir nos services</a>
+  <PageHero
+    title="Transfert VTC Aéroport Nice ↔ Cannes"
+    subtitle="Rejoignez la Croisette, le Palais des Festivals et les palaces cannois (Carlton, Martinez, Majestic) en toute sérénité 24h/24."
+    backgroundImage="/assets/img/destinations/cannes-palais-festivals.webp"
+    badge="NICE NCE ↔ CANNES • 30–40 MIN • TARIF FIXE GARANTI"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Liaison Directe Croisette & Congrès</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Transfert Privé sans Attente dès l'Atterrissage</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Que vous arriviez pour le <strong>MIPIM</strong>, les <strong>Cannes Lions</strong>, le <strong>Festival de Cannes</strong> ou un séjour balnéaire, votre chauffeur privé ECOFUNDRIVE vous accueille avec pancarte aux arrivées de Nice (NCE) ou de Cannes-Mandelieu (CEQ) et assure votre transfert en tarif fixe connu à l'avance.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/nice-airport-to-cannes-transfer" style="color:#ffffff; text-decoration:underline;">Nice Airport to Cannes Private Transfer</a>
+        </p>
+      </div>
     </section>
-  
-    <section class="mb-xl">
-      <h2>Pages connexes</h2>
-      <p>Découvrez nos autres services : <a href="/services#transferts">services transferts</a> | <a href="/vtc-nice">vtc-nice</a> | <a href="/contact">reservation</a></p>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Nos services sur la Côte d'Azur</h2>
-      <p>ECOFUNDRIVE propose une gamme complète de services VTC pour répondre à tous vos besoins de transport. Découvrez nos solutions adaptées à chaque situation.</p>
-      <a href="/services" class="btn-primary">Voir tous nos services</a>
-    </section>
+
+    <SectionImageText
+      title="Confort Business & Dépose Palaces / Palais des Festivals"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Van Mercedes Classe V VTC transfert Aéroport Nice Cannes"
+      imageSide="right"
+      ctaText="Réserver Nice ↔ Cannes"
+      ctaLink="/contact?vehicule=berline#formulaire"
+    >
+      <ul>
+        <li><strong>Berline Mercedes Classe E (1–3 pers.) :</strong> Dès <strong>75€ TTC</strong> — Wi-Fi, chargeurs et espace de travail silencieux.</li>
+        <li><strong>Van Mercedes Classe V (4–8 pers.) :</strong> Dès <strong>110€ TTC</strong> — idéal équipes agences, exposants et familles.</li>
+        <li><strong>Flotte multi-véhicules :</strong> Besoin de plusieurs véhicules simultanés ? Découvrez notre page <a href="/vtc-cannes-lions-mipem-evenements-flotte">Flotte Congrès Cannes</a>.</li>
+      </ul>
+    </SectionImageText>
   </main>
 </BaseLayout>

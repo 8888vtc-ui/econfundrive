@@ -1,52 +1,74 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const title = "Mentions Legales Rgpd | ECOFUNDRIVE";
-const description = "Service VTC sur la Côte d'Azur. Chauffeur privé professionnel pour vos déplacements. Service ECOFUNDRIVE professionnel 24h/24. Véhicules premium, chauffeurs ...";
+const title = "Mentions Légales & Politique RGPD | ECOFUNDRIVE";
+const description = "Mentions légales, politique de confidentialité et conformité RGPD d'ECOFUN DRIVE (DAVID CHEMLA), compagnie de transport VTC sur la Côte d'Azur.";
 const keywords = [
-  'VTC',
-  'chauffeur privé',
-  "Côte d\'Azur",
-  "VTC Côte d'Azur",
-  'transport premium'
+  "mentions légales ECOFUNDRIVE",
+  "politique confidentialité RGPD VTC Nice",
+  "ECOFUN DRIVE SIREN 912244696"
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Mentions Légales et Politique de Confidentialité RGPD - ECOFUN DRIVE",
+  "description": description
+};
 ---
 
-<BaseLayout title={title} description={description} currentPage="mentions-legales-rgpd"
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="mentions-legales-rgpd"
   canonical="/mentions-legales-rgpd"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Mentions Légales & RGPD", url: "/mentions-legales-rgpd" }
+  ]}
+  schema={schema}
 >
-  <main class="page-content">
-    <div class="container">
-      <h1>{title}</h1>
-      <p>{description}</p>
-      <section>
-        <h2>Réservation</h2>
-        <p>Pour réserver votre chauffeur privé VTC :</p>
-        <div class="contact-buttons">
-          <a href="tel:+33616552811" class="btn btn-primary">06 16 55 28 11</a>
-          <a href="https://wa.me/33616552811" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </section>
-    </div>
-  
-    <section class="mb-xl">
-      <h2>Pourquoi choisir ECOFUNDRIVE ?</h2>
-      <p>ECOFUNDRIVE est votre partenaire de confiance pour tous vos déplacements sur la Côte d'Azur. Avec des années d'expérience, nous offrons un service premium, ponctuel et professionnel. Nos chauffeurs experts connaissent parfaitement la région et vous garantissent un voyage confortable et sans stress.</p>
-      <p>Que vous ayez besoin d'un transfert aéroport, d'un service business ou d'une mise à disposition pour vos visites touristiques, ECOFUNDRIVE répond à tous vos besoins de transport avec excellence.</p>
-      <a href="/services" class="btn-primary">Découvrir nos services</a>
+  <main id="main-content" class="container py-xl" style="max-width: 900px; margin: 2rem auto 4rem; padding: 0 1.5rem;">
+    <h1 style="margin-bottom: 1.5rem;">Mentions Légales & Politique de Confidentialité (RGPD)</h1>
+
+    <section style="margin-bottom: 2rem; background:#f8fafc; padding:1.75rem; border-radius:14px; border:1px solid #e2e8f0;">
+      <h2 style="font-size:1.35rem; margin-bottom:0.75rem;">1. Éditeur du Site & Exploitant VTC</h2>
+      <p><strong>Dénomination sociale :</strong> DAVID CHEMLA</p>
+      <p><strong>Nom commercial :</strong> ECOFUN DRIVE (ECOFUNDRIVE)</p>
+      <p><strong>Forme juridique :</strong> Société par actions simplifiée (SAS / SASU) · <strong>Capital social :</strong> 1 500 €</p>
+      <p><strong>Création :</strong> 30 mars 2022 · <strong>Immatriculation au RCS :</strong> 7 avril 2022</p>
+      <p><strong>Activité :</strong> Transports de voyageurs par voitures de transport avec chauffeur (Code NAF 4932Z)</p>
+      <p><strong>SIREN :</strong> 912 244 696 · <strong>N° TVA intracommunautaire :</strong> FR59912244696</p>
+      <p><strong>Siège social :</strong> Marina Baie des Anges – Le Ducal – App 1001, Avenue de la Batterie, 06270 Villeneuve-Loubet, France</p>
+      <p><strong>Téléphone :</strong> <a href="tel:+33616552811">+33 6 16 55 28 11</a> · <strong>Email :</strong> <a href="mailto:8888vtc@gmail.com">8888vtc@gmail.com</a></p>
     </section>
-  
-    <section class="mb-xl">
-      <h2>Pages connexes</h2>
-      <p>Découvrez nos autres services : <a href="/services">services</a> | <a href="/vtc-nice">vtc-nice</a> | <a href="/contact">contact</a></p>
+
+    <section style="margin-bottom: 2rem;">
+      <h2 style="font-size:1.35rem; margin-bottom:0.75rem;">2. Hébergement</h2>
+      <p>
+        Le site est hébergé sur l'infrastructure cloud sécurisée <strong>Netlify, Inc.</strong> (512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis), avec chiffrement TLS/HTTPS intégral.
+      </p>
     </section>
-  
-    <section class="mb-xl">
-      <h2>Nos services sur la Côte d'Azur</h2>
-      <p>ECOFUNDRIVE propose une gamme complète de services VTC pour répondre à tous vos besoins de transport. Découvrez nos solutions adaptées à chaque situation.</p>
-      <a href="/services" class="btn-primary">Voir tous nos services</a>
+
+    <section style="margin-bottom: 2rem;">
+      <h2 style="font-size:1.35rem; margin-bottom:0.75rem;">3. Protection des Données Personnelles (RGPD)</h2>
+      <p>
+        Les informations recueillies via les formulaires de devis, de réservation ou de partenariat (nom, coordonnées téléphoniques, e-mail, détails d'itinéraire ou de vol) sont strictement destinées à la gestion de vos demandes de transport et à l'exécution des prestations commandées auprès d'ECOFUN DRIVE.
+      </p>
+      <p>
+        Elles ne sont jamais cédées ni revendues à des tiers à des fins commerciales et sont conservées uniquement pendant la durée nécessaire à la relation commerciale et aux obligations comptables légales.
+      </p>
+      <p>
+        Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés, vous disposez d'un droit d'accès, de rectification, d'effacement et de portabilité de vos données en écrivant à <a href="mailto:8888vtc@gmail.com">8888vtc@gmail.com</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2 style="font-size:1.35rem; margin-bottom:0.75rem;">4. Cookies & Mesure d'Audience</h2>
+      <p>
+        Aucun traceur publicitaire n'est déposé sans votre consentement préalable. Vous pouvez accepter ou refuser les cookies de mesure d'audience anonymisée dès votre arrivée sur le site via le bandeau de consentement dédié.
+      </p>
     </section>
   </main>
 </BaseLayout>
-
-

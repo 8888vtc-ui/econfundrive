@@ -1,48 +1,103 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
 
-const title = "chauffeur VTC aéroport Nice prix | ECOFUNDRIVE";
-const description = "Service de chauffeur VTC aéroport Nice prix sur la Côte d'Azur. chauffeur VTC aéroport Nice prix Service ECOFUNDRIVE professionnel 24h/24. Véhicules premium,...";
+const title = "Transfert VTC Aéroport Nice ↔ Monaco | ECOFUNDRIVE";
+const description = "Transfert VTC direct Aéroport Nice (NCE) vers Monaco et Monte-Carlo. Tarif fixe garanti dès 85€ en Berline Mercedes Classe E ou Van Classe V 24h/24.";
 const keywords = [
-  'chauffeur VTC aéroport Nice prix',
-  "VTC Côte d'Azur",
-  'chauffeur privé',
-  'transport premium'
+  "transfert aéroport Nice Monaco VTC",
+  "chauffeur privé Nice Côte d'Azur Monte-Carlo",
+  "prix VTC Nice Monaco forfait fixe",
+  "navette privée aéroport Nice Port Hercule",
+  "van Mercedes 8 places Nice Monaco"
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transfert VTC Aéroport Nice Côte d'Azur ↔ Monaco Monte-Carlo",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Aéroport Nice (NCE)", "Monaco", "Monte-Carlo", "Fontvieille", "Beausoleil"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte un transfert VTC de l'aéroport de Nice à Monaco ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le forfait fixe garanti est à partir de 85€ en Berline Mercedes Classe E (1 à 3 passagers) et à partir de 120€ en Van Mercedes Classe V (jusqu'à 8 passagers), accueil pancarte et suivi de vol inclus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps dure le trajet entre l'aéroport de Nice et Monaco ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comptez en moyenne 30 à 40 minutes par l'autoroute A8 ou les Corniches selon les conditions de circulation."
+          }
+        }
+      ]
+    }
+  ]
+};
 ---
 
-
-<!-- Mots-clés SEO: chauffeur VTC aéroport Nice prix -->
-
-<BaseLayout title={title}
+<BaseLayout
+  title={title}
   description={description}
   currentPage="transfert-nice-aeroport-monaco"
-
   canonical="/transfert-nice-aeroport-monaco"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Transfert Nice ↔ Monaco", url: "/transfert-nice-aeroport-monaco" }
+  ]}
+  schema={schema}
 >
-  <main>
-    <h1>{title}</h1>
-    <p>{description}</p>
-    
-    <!-- Mots-clés Ã  intégrer dans le contenu: -->
-    <!-- chauffeur VTC aéroport Nice prix -->
-  
-    <section class="mb-xl">
-      <h2>Pourquoi choisir ECOFUNDRIVE ?</h2>
-      <p>ECOFUNDRIVE est votre partenaire de confiance pour tous vos déplacements sur la Côte d'Azur. Avec des années d'expérience, nous offrons un service premium, ponctuel et professionnel. Nos chauffeurs experts connaissent parfaitement la région et vous garantissent un voyage confortable et sans stress.</p>
-      <p>Que vous ayez besoin d'un transfert aéroport, d'un service business ou d'une mise à disposition pour vos visites touristiques, ECOFUNDRIVE répond à tous vos besoins de transport avec excellence.</p>
-      <a href="/services" class="btn-primary">Découvrir nos services</a>
+  <PageHero
+    title="Transfert VTC Aéroport Nice ↔ Monaco"
+    subtitle="Liaison privée directe entre les Terminaux 1 & 2 (ou Aviation Générale) et Monte-Carlo, Port Hercule ou les palaces de la Principauté."
+    backgroundImage="/assets/img/tours/tour-patrimoine-monaco.webp"
+    badge="NICE NCE ↔ MONACO • 30–40 MIN • TARIF FIXE GARANTI"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Liaison Express Principauté 24/7</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Votre Chauffeur Privé dès la Sortie des Bagages</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Évitez l'attente à la station taxi et les tarifs variables : votre chauffeur ECOFUNDRIVE vous accueille avec une <strong>pancarte nominative</strong> à votre Terminal d'arrivée (T1, T2 ou FBO) et vous dépose directement devant l'Hôtel de Paris, l'Hermitage, le Fairmont, le Monte-Carlo Bay ou à bord de votre yacht à Port Hercule.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/nice-airport-to-monaco-transfer" style="color:#ffffff; text-decoration:underline;">Nice Airport to Monaco Private Transfer</a>
+        </p>
+      </div>
     </section>
-  
-    <section class="mb-xl">
-      <h2>Pages connexes</h2>
-      <p>Découvrez nos autres services : <a href="/services#transferts">services transferts</a> | <a href="/vtc-nice">vtc-nice</a> | <a href="/contact">reservation</a></p>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Nos services sur la Côte d'Azur</h2>
-      <p>ECOFUNDRIVE propose une gamme complète de services VTC pour répondre à tous vos besoins de transport. Découvrez nos solutions adaptées à chaque situation.</p>
-      <a href="/services" class="btn-primary">Voir tous nos services</a>
-    </section>
+
+    <SectionImageText
+      title="Berline d'Affaires ou Van Prestige jusqu'à 8 Places"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Berline Mercedes Classe E VTC transfert Aéroport Nice Monaco"
+      imageSide="right"
+      ctaText="Réserver Nice ↔ Monaco"
+      ctaLink="/contact?vehicule=berline#formulaire"
+    >
+      <ul>
+        <li><strong>Berline Mercedes Classe E (1–3 pers. • 3 valises) :</strong> Forfait dès <strong>85€ TTC</strong> — silence, cuir, Wi-Fi et eau fraîche.</li>
+        <li><strong>Van Mercedes Classe V (4–8 pers. • 8 valises) :</strong> Forfait dès <strong>120€ TTC</strong> — idéal familles, groupes et équipages yacht.</li>
+        <li><strong>Suivi de vol en direct :</strong> Aucune majoration en cas de retard d'avion ; accueil garanti même en vol de nuit.</li>
+      </ul>
+      <p style="margin-top:1rem;">
+        Découvrez aussi notre page <a href="/vtc-monaco">VTC Monaco & Grand Prix</a> et nos <a href="/tarifs">tarifs complets</a>.
+      </p>
+    </SectionImageText>
   </main>
 </BaseLayout>

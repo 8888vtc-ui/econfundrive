@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "VTC Monaco Yacht Show & Héliport Fontvieille | ECOFUNDRIVE";
+const description = "Chauffeur privé pour le Monaco Yacht Show, Cannes Yachting Festival et transferts Héliport de Monaco ou Port Hercule en Mercedes Classe E & Classe V.";
+const keywords = [
+  'VTC Monaco Yacht Show',
+  'chauffeur privé Héliport de Monaco Fontvieille',
+  'transfert VTC Cannes Yachting Festival',
+  'chauffeur Port Hercule superyacht',
+  'navette VIP quai des Milliardaires Antibes'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Chauffeur Privé Monaco Yacht Show, Cannes Yachting Festival & Héliport",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Monaco", "Port Hercule", "Héliport de Fontvieille", "Port Canto Cannes", "Port Vauban Antibes"],
+      "description": description
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Assurez-vous la prise en charge directe à l'Héliport de Monaco (Fontvieille) ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, votre chauffeur vous accueille directement à la sortie de l'Héliport de Monaco Fontvieille (vols Monacair / Blade) pour rejoindre votre hôtel, yacht au Port Hercule ou villa à Saint-Jean-Cap-Ferrat."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="vtc-monaco-yacht-show"
+  canonical="/vtc-monaco-yacht-show-heliport"
+  keywords={keywords}
+  heroImage="/assets/img/destinations/destination-monaco.webp"
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Monaco Yacht Show & Héliport", url: "/vtc-monaco-yacht-show-heliport" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Monaco Yacht Show, Yachting &amp; Héliport"
+    subtitle="Coordination de flottes VIP pour le Monaco Yacht Show, le Cannes Yachting Festival et accueils directs à l'Héliport de Monaco Fontvieille et aux FBO."
+    backgroundImage="/assets/img/destinations/destination-monaco.webp"
+    badge="PORT HERCULE • HÉLIPORT MONACO • CANNES YACHTING"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Logistique Maritime, Aviation &amp; Salons Nautiques"
+      image="/assets/img/hero/fleet-hero.webp"
+      alt="Flotte Mercedes VTC Monaco Yacht Show et Héliport Fontvieille"
+      imageSide="right"
+      ctaText="Réserver un Chauffeur Yachting"
+      ctaLink="/contact?vehicule=flotte#formulaire"
+    >
+      <p>
+        Lors du <strong>Monaco Yacht Show</strong> (Port Hercule) et du <strong>Cannes Yachting Festival</strong> (Vieux Port &amp; Port Canto), les axes côtiers sont saturés. Nos chauffeurs maîtrisent les accès quais, zones d'accréditation et liaisons avec les terminaux d'aviation privée.
+      </p>
+      <ul>
+        <li><strong>Héliport de Monaco (Fontvieille) :</strong> accueil immédiat dès l'atterrissage de votre hélicoptère vers Hôtel de Paris, Hermitage, Monte-Carlo Beach ou Port Hercule.</li>
+        <li><strong>Yachting &amp; Équipages :</strong> rotation continue en Mercedes Classe V 8 places pour armateurs, invités VIP, courtiers maritimes et équipages.</li>
+        <li><strong>FBO Nice, Cannes-Mandelieu &amp; Aviation Privée :</strong> suivi par immatriculation de jet en liaison avec SkyValet, Signature et Aviapartner.</li>
+      </ul>
+      <p style="margin-top:1rem;">
+        <a href="/vtc-jet-prive-aviation-affaires-nice-cannes" style="color:#855b0c; font-weight:700;">→ Guide Aviation d'Affaires &amp; FBO</a> • <a href="/partenaires-conciergerie" style="color:#855b0c; font-weight:700;">→ Espace Capitaines &amp; Conciergeries</a>
+      </p>
+    </SectionImageText>
+  </main>
+</BaseLayout>

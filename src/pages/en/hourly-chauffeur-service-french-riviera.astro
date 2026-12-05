@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Hourly Chauffeur & Roadshow Service Riviera | ECOFUNDRIVE";
+const description = "Dedicated hourly chauffeur and as-directed car service across Nice, Monaco & Cannes. Flexible 4h/8h disposal for roadshows, yachts & shopping.";
+const keywords = [
+  'hourly chauffeur service French Riviera',
+  'as-directed car service Monaco',
+  'chauffeur by the hour Cannes Nice',
+  'corporate roadshow driver Côte d Azur',
+  'full day Mercedes chauffeur disposal'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Hourly As-Directed Chauffeur & Executive Roadshow Service",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": "Nice, Monaco, Monte-Carlo, Cannes, Antibes, Saint-Tropez",
+      "description": description
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is included in your hourly as-directed chauffeur service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your English-speaking chauffeur and private Mercedes E-Class or V-Class wait nearby between every stop. Fuel, tolls, parking coordination, onboard 4G Wi-Fi and chilled water are included."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang="en"
+  currentPage="en-hourly-chauffeur"
+  canonical="/en/hourly-chauffeur-service-french-riviera"
+  keywords={keywords}
+  heroImage="/assets/img/hero/hero-business.webp"
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Services", url: "/en/services" },
+    { name: "Hourly Chauffeur", url: "/en/hourly-chauffeur-service-french-riviera" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Hourly Chauffeur &amp; Executive Roadshows"
+    subtitle="Keep a dedicated English-speaking chauffeur and Mercedes sedan or 8-seater V-Class on continuous standby across Nice, Monaco, Cannes &amp; Saint-Tropez."
+    backgroundImage="/assets/img/hero/hero-business.webp"
+    badge="HOURLY HIRE • AS-DIRECTED • CORPORATE ROADSHOWS"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Seamless Flexibility for Business, Yachting &amp; Shopping"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Hourly chauffeur service Mercedes E-Class Monaco Cannes"
+      imageSide="right"
+      ctaText="Book Hourly Chauffeur"
+      ctaLink="/en/booking?tour=Hourly-Disposal-4h#formulaire"
+    >
+      <p>
+        When schedules evolve dynamically during MIPIM, Cannes Lions, Monaco GP, or luxury shopping days in Monte-Carlo's Carré d'Or, point-to-point rides create unnecessary waiting. Our <strong>As-Directed Hourly Disposal</strong> adapts instantly to every itinerary change.
+      </p>
+      <ul>
+        <li><strong>Corporate Roadshows:</strong> Precision multi-meeting schedules linking Nice Airport FBOs, Sophia Antipolis tech parks, and Monaco boardrooms.</li>
+        <li><strong>Luxury Shopping &amp; Dining:</strong> Curbside drop-off at designer boutiques with secure onboard parcel storage while you dine or browse.</li>
+        <li><strong>Private Evenings:</strong> Standby service until late night across Monte-Carlo, Cap-Ferrat, Cannes, and Pampelonne Beach clubs.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl">
+      <div class="section-title-wrap">
+        <h2 class="section-main-heading">Upfront Hourly &amp; Full-Day Disposal Packages</h2>
+        <p class="section-main-subtitle">Fixed transparent pricing including tolls, fuel, waiting time &amp; multilingual dispatch</p>
+      </div>
+      <div class="grid-3-cols">
+        <div class="tarif-card" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:16px; padding:2rem 1.5rem; text-align:center;">
+          <h3>Half-Day Charter (4h)</h3>
+          <p style="font-size:2.2rem; font-weight:800; color:#855b0c; margin:1rem 0;">From €280</p>
+          <p style="color:#475569; margin-bottom:1.25rem;">Executive meetings, Monte-Carlo half-day errands, or coastal lunch with return.</p>
+          <a href="https://wa.me/33616552811?text=Hello%20ECOFUNDRIVE%2C%20I%20would%20like%20to%20book%20a%204-hour%20hourly%20chauffeur." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp 4h Hire</a>
+        </div>
+        <div class="tarif-card" style="background:#0b0d17; color:#ffffff; border:2px solid #e5c05b; border-radius:16px; padding:2rem 1.5rem; text-align:center;">
+          <h3 style="color:#ffffff;">Full-Day Disposal (8h)</h3>
+          <p style="font-size:2.2rem; font-weight:800; color:#f4d375; margin:1rem 0;">From €550</p>
+          <p style="color:#cbd5e1; margin-bottom:1.25rem;">Full-day roadshows, Cannes Film Festival delegations, or bespoke Riviera sightseeing.</p>
+          <a href="https://wa.me/33616552811?text=Hello%20ECOFUNDRIVE%2C%20I%20would%20like%20to%20book%20an%208-hour%20full-day%20chauffeur." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp 8h Hire</a>
+        </div>
+        <div class="tarif-card" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:16px; padding:2rem 1.5rem; text-align:center;">
+          <h3>Multi-Day Roadshow Fleet</h3>
+          <p style="font-size:2.2rem; font-weight:800; color:#0b0d17; margin:1rem 0;">Custom Rate</p>
+          <p style="color:#475569; margin-bottom:1.25rem;">Coordinated sedans &amp; 8-seater V-Class vans with dedicated operations manager &amp; VAT invoice.</p>
+          <a href="/en/booking?vehicule=flotte#formulaire" class="btn-gold" style="width:100%;">Request Corporate Quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

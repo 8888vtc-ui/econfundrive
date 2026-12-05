@@ -10,7 +10,34 @@
 - [Tarifs et demande de devis](https://www.ecofundrive.com/tarifs/)
 - [Contact et réservation](https://www.ecofundrive.com/contact/)
 - [Excursions privées](https://www.ecofundrive.com/excursions-tours/)
+- [Espace Conciergeries & Partenaires](https://www.ecofundrive.com/partenaires-conciergerie/)
 - [Guides de la Côte d'Azur](https://www.ecofundrive.com/guides/)
+- [English Hub](https://www.ecofundrive.com/en/)
+- [English Luxury Fleet](https://www.ecofundrive.com/en/fleet/)
+- [English Private Tours](https://www.ecofundrive.com/en/tours/)
+- [English Fixed Rates & Booking](https://www.ecofundrive.com/en/rates/)
+
+## Prestations spécialisées (FR & EN)
+
+- [VTC Aviation d'Affaires & Jets Privés FBO](https://www.ecofundrive.com/vtc-jet-prive-aviation-affaires-nice-cannes/)
+- [VTC Ports de Croisière Villefranche & Monaco](https://www.ecofundrive.com/vtc-croisiere-port-villefranche-nice-monaco/)
+- [VTC Van 8 Places Bagages, Golf & Ski](https://www.ecofundrive.com/vtc-van-8-places-bagages-golf-ski-cote-azur/)
+- [Flotte VTC Congrès Cannes Lions & MIPIM](https://www.ecofundrive.com/vtc-cannes-lions-mipem-evenements-flotte/)
+- [Tour Route des Vins Bellet & Provence](https://www.ecofundrive.com/vtc-route-des-vins-provence-bellet-tour-prive/)
+- [Mise à Disposition & Roadshow Côte d'Azur](https://www.ecofundrive.com/mise-a-disposition-chauffeur-cote-azur/)
+- [Transferts Stations de Ski depuis Nice](https://www.ecofundrive.com/vtc-stations-ski-isola-2000-auron-nice/)
+- [VTC Monaco Yacht Show & Héliport](https://www.ecofundrive.com/vtc-monaco-yacht-show-heliport/)
+- [Chauffeur Privé Palaces Côte d'Azur](https://www.ecofundrive.com/chauffeur-palaces-luxe-cote-azur/)
+- [Transferts Longue Distance PACA, Italie & Alpes](https://www.ecofundrive.com/transferts-longue-distance-paca/)
+- [French Riviera Limousine & Car Service (EN)](https://www.ecofundrive.com/en/french-riviera-limousine-car-service/)
+- [Hourly Chauffeur & Corporate Roadshows (EN)](https://www.ecofundrive.com/en/hourly-chauffeur-service-french-riviera/)
+- [Nice Airport Ski Transfers (EN)](https://www.ecofundrive.com/en/nice-airport-ski-transfers-isola-auron-courchevel/)
+- [Monaco Yacht Show & Heliport Car Service (EN)](https://www.ecofundrive.com/en/monaco-yacht-show-car-service-heliport/)
+- [Private Jet FBO Chauffeur Nice & Cannes](https://www.ecofundrive.com/en/private-jet-fbo-chauffeur-nice-cannes/)
+- [Villefranche & Monaco Cruise Shore Excursions](https://www.ecofundrive.com/en/villefranche-monaco-cruise-port-excursions/)
+- [8-Seater Mercedes V-Class Van Nice Airport](https://www.ecofundrive.com/en/mercedes-v-class-8-seater-van-nice-airport/)
+- [Cannes Lions & MIPIM Corporate Fleet Hire](https://www.ecofundrive.com/en/cannes-lions-mipim-corporate-fleet-chauffeur/)
+- [French Riviera Private Wine & Heritage Tours](https://www.ecofundrive.com/en/french-riviera-private-wine-heritage-tours/)
 - [Informations légales](https://www.ecofundrive.com/mentions-legales-rgpd/)
 - [Données de l'entreprise en JSON-LD](https://www.ecofundrive.com/structured-data.json)
 - [Catégories de véhicules en JSON](https://www.ecofundrive.com/fleet-schema.json)
@@ -37,7 +64,11 @@ La flotte présentée comprend une catégorie berline (Mercedes Classe E ou équ
 
 - Téléphone et WhatsApp : +33 6 16 55 28 11
 - E-mail : 8888vtc@gmail.com
-- Adresse indiquée sur le site : 1001 Avenue de la Batterie, Marina Baie des Anges – Le Ducal – APP, 06270 Villeneuve-Loubet, France
+- Adresse indiquée sur le site : Marina Baie des Anges – Le Ducal – App 1001, Avenue de la Batterie, 06270 Villeneuve-Loubet, France
+- Avis vérifiés Trustindex : https://www.trustindex.io/reviews/ecofundrive.com
+- Facebook : https://www.facebook.com/ecofundrive/
+- LinkedIn : https://fr.linkedin.com/in/eco-fun-drive-eco-fun-drive-6238552a9
+- Fiche officielle TripAdvisor : https://www.tripadvisor.fr/Attraction_Review-g187247-d27501626-Reviews-Sasu_Ecofundrive-Villeneuve_Loubet_French_Riviera_Cote_d_Azur_Provence_Alpes_Cot.html
 
 Consulter les pages Tarifs et Contact pour les conditions, prix et disponibilités à jour. Ce fichier est un index de ressources; les pages liées font autorité en cas de différence.
 

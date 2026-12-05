@@ -1,0 +1,184 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "VTC Jet Privé & FBO Nice Cannes Monaco | ECOFUNDRIVE";
+const description = "Chauffeur privé aviation d'affaires à Nice (NCE), Cannes-Mandelieu et Monaco. Accueil FBO / tarmac VIP en Berline Mercedes Classe E ou Van Classe V 24/7.";
+const keywords = [
+  "VTC jet privé aéroport Nice",
+  "chauffeur privé terminal aviation d'affaires Nice FBO",
+  "transfert VTC aéroport Cannes Mandelieu jet privé",
+  "chauffeur pied d'avion Aviapartner Signature Nice",
+  "transport VIP héliport Monaco",
+  "berline Mercedes FBO Côte d'Azur"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Service VTC Aviation d'Affaires & FBO Côte d'Azur",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Nice Côte d'Azur FBO", "Cannes-Mandelieu CEQ", "Héliport de Monaco", "Aéroport du Golfe de Saint-Tropez La Môle"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment se déroule la prise en charge au terminal aviation d'affaires (FBO) de Nice ou Cannes-Mandelieu ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Votre chauffeur coordonne directement son arrivée avec votre agent de handling (Signature Aviation, Aviapartner Executive, Swissport Executive). Selon les autorisations aéroportuaires du jour, le véhicule vous attend au pied de l'escalier du jet ou devant la porte privée du salon FBO."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Suivez-vous les numéros de queue (Tail Number) en temps réel ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. En nous communiquant le numéro d'immatriculation de l'appareil (Tail Number) ou le nom du FBO, notre régie suit votre vol privé en direct afin d'ajuster la mise en place en cas d'avance ou de retard de créneau."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels véhicules proposez-vous pour les passagers et équipages de jets privés ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nous déployons des Berlines Mercedes Classe E noires pour les passagers VIP (1 à 3 pers.) et des Vans Mercedes Classe V grand volume (jusqu'à 8 passagers et leurs valises ou équipage de vol)."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/vtc-jet-prive-aviation-affaires-nice-cannes"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "VTC Jet Privé & FBO", url: "/vtc-jet-prive-aviation-affaires-nice-cannes" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="VTC Aviation d'Affaires & Jets Privés"
+    subtitle="Accueil confidentiel aux terminaux FBO de Nice Côte d'Azur, Cannes-Mandelieu, Saint-Tropez La Môle et Héliport de Monaco."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="FBO • SIGNATURE • AVIAPARTNER • 24/7"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Réponse Express Conciergerie Aviation</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Transferts FBO & Tarmac sur la Côte d'Azur</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          <strong>ECOFUNDRIVE</strong> assure la liaison immédiate entre les terminaux d'aviation privée (Nice NCE Aviation Générale, Cannes-Mandelieu CEQ, La Môle LTT, Monaco Héliport) et vos yachts, palaces ou villas. Suivi en temps réel par <strong>Tail Number</strong>, discrétion contractuelle et flotte combinée <strong>Berlines Mercedes Classe E + Vans Mercedes Classe V</strong> pour passagers et bagages hors-normes.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/private-jet-fbo-chauffeur-nice-cannes" style="color:#ffffff; text-decoration:underline;">Private Jet FBO Chauffeur Nice & Cannes</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Protocole FBO & Coordination avec votre Handling"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Berline Mercedes Classe E pour transfert jet privé FBO Nice et Cannes"
+      imageSide="right"
+      ctaText="Réserver un Transfert FBO"
+      ctaLink="/contact?vehicule=berline#formulaire"
+    >
+      <p>
+        À votre descente d'avion, chaque minute compte. Nos chauffeurs expérimentés maîtrisent les accès sécurisés des zones <strong>Aviation Générale</strong> et travaillent en coordination directe avec les équipes au sol (Signature Flight Support, Aviapartner Executive, Swissport, Sky Valet).
+      </p>
+      <ul>
+        <li><strong>Suivi par Tail Number :</strong> Ajustement automatique si votre plan de vol change.</li>
+        <li><strong>Discrétion totale :</strong> Véhicules noirs sans lettrage publicitaire, vitres teintées, clause de confidentialité.</li>
+        <li><strong>Équipement VIP :</strong> Wi-Fi haut débit, presse internationale sur demande, rafraîchissements frais.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Terminaux Privés & Liaisons Stratégiques</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Terminal FBO / Départ</th>
+              <th style="padding:1rem; text-align:left;">Destination Principale</th>
+              <th style="padding:1rem; text-align:left;">Durée Moyenne</th>
+              <th style="padding:1rem; text-align:left;">Flotte Recommandée</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Nice Aviation Générale (NCE)</strong></td>
+              <td style="padding:1rem;">Monaco / Port Hercule / Hôtel de Paris</td>
+              <td style="padding:1rem;">30 – 40 min</td>
+              <td style="padding:1rem;">Berline Classe E ou Van Classe V</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Nice Aviation Générale (NCE)</strong></td>
+              <td style="padding:1rem;">Cap-Ferrat / Antibes Port Vauban</td>
+              <td style="padding:1rem;">25 – 35 min</td>
+              <td style="padding:1rem;">Berline Classe E + Van bagages</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Cannes-Mandelieu (CEQ)</strong></td>
+              <td style="padding:1rem;">La Croisette / Palais des Festivals / Mougins</td>
+              <td style="padding:1rem;">15 – 20 min</td>
+              <td style="padding:1rem;">Berline Classe E ou Flotte congrès</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>La Môle – Saint-Tropez (LTT)</strong></td>
+              <td style="padding:1rem;">Port de Saint-Tropez / Plages Pampelonne</td>
+              <td style="padding:1rem;">20 – 30 min</td>
+              <td style="padding:1rem;">Van Mercedes Classe V VIP</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Équipages, Bagages Volumineux & Superyachts"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Van Mercedes Classe V pour transfert bagages et équipage jet privé"
+      imageSide="left"
+      ctaText="Contacter la Régie 24/7"
+      ctaLink="/partenaires-conciergerie"
+    >
+      <p>
+        Besoin d'acheminer séparément de nombreuses malles de voyage jusqu'à un yacht à Port Vauban ou Port Hercule, ou d'assurer la relève de votre équipage entre l'aéroport et le quai ?
+      </p>
+      <p>
+        Associez une <strong>Berline Mercedes Classe E</strong> pour les propriétaires et un <strong>Van Mercedes Classe V</strong> dédié aux valises et assistants. Consultez également notre <a href="/notre-flotte">flotte complète</a> et notre <a href="/partenaires-conciergerie">espace partenaires</a>.
+      </p>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Questions Fréquentes Aviation Privée</h2>
+      <div style="display:grid; gap:1rem; max-width:900px; margin:0 auto;">
+        <div style="background:#f8fafc; padding:1.5rem; border-radius:12px; border-left:4px solid #c5a059;">
+          <h3>Comment coordonner l'arrivée par numéro de vol privé (Tail Number) ?</h3>
+          <p>Transmettez-nous votre numéro de queue, le terminal FBO et le contact de votre assistant de vol par WhatsApp (+33 6 16 55 28 11) ou via notre formulaire. Nous confirmons l'affectation du chauffeur et ses coordonnées sous 15 minutes.</p>
+        </div>
+        <div style="background:#f8fafc; padding:1.5rem; border-radius:12px; border-left:4px solid #c5a059;">
+          <h3>Proposez-vous une attente flexible en cas de retard de créneau aérien ?</h3>
+          <p>Oui. Contrairement aux taxis ou applications, nos chauffeurs restent en veille sur votre créneau de vol réel sans stress ni annulation de dernière minute.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

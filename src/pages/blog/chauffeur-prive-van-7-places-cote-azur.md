@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Chauffeur Privé en Van sur la Côte d’Azur : Préparer son Trajet"
+title: "Chauffeur Privé en Van Côte d'Azur : Guide"
 excerpt: "Comment choisir un véhicule et organiser un trajet de groupe avec chauffeur : capacité, bagages, sièges enfants et demande de devis."
 date: "2026-05-18"
 dateModified: "2026-12-05"

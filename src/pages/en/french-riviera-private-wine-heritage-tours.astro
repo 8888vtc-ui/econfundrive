@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "French Riviera Private Wine & Heritage Tours | ECOFUNDRIVE";
+const description = "Bespoke French Riviera wine tasting & heritage tours by Mercedes sedan or 8-seat van. Bellet vineyards, Provence estates, Eze & Monaco with private driver.";
+const keywords = [
+  "French Riviera private wine tour chauffeur",
+  "Bellet vineyard tasting tour from Nice",
+  "Provence wine estates private driver Cannes",
+  "custom sightseeing tour Monaco Eze Mercedes van",
+  "private chauffeur gastronomy tour Côte d'Azur"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Bespoke French Riviera Wine Tasting & Heritage Chauffeur Tours",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Bellet Appellation Nice", "Provence Vineyards", "Eze Village", "Monaco", "Saint-Paul-de-Vence"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which vineyards can we visit on a private wine tour from Nice or Cannes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Just 20 minutes from Nice, the hilltop AOP Bellet estates (Château de Bellet, Château de Crémat) offer panoramic sea views. On full-day 8-hour tours, we also drive into Provence to Château Sainte-Roseline, Château de Berne, or Château d'Esclans."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="tours"
+  canonical="/en/french-riviera-private-wine-heritage-tours"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Guides & Tours", url: "/en/guides" },
+    { name: "Private Wine & Heritage Tours", url: "/en/french-riviera-private-wine-heritage-tours" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="French Riviera Private Wine & Heritage Tours"
+    subtitle="Enjoy Bellet hilltop vineyards, famous Provence rosé estates, and medieval villages in complete safety with a private Mercedes chauffeur."
+    backgroundImage="/assets/img/tours/tour-vignoble-gastronomie.webp"
+    badge="WINE TOURS • BELLET • PROVENCE • BESPOKE ITINERARIES"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Taste Freely, Travel Privately</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Curated Vineyard & Gastronomy Escapes</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Let your dedicated chauffeur handle every mountain road and reservation while you indulge in cellar tastings and Michelin-recommended vineyard lunches. Choose a quiet <strong>Mercedes E-Class sedan</strong> for couples or an <strong>8-seat Mercedes V-Class van</strong> for friends and family—with ample cooled trunk space for your wine cases.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version française : <a href="/vtc-route-des-vins-provence-bellet-tour-prive" style="color:#ffffff; text-decoration:underline;">Tour Route des Vins Provence & Bellet VTC</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Signature Half-Day & Full-Day Wine Routes"
+      image="/assets/img/tours/tour-vignoble-gastronomie.webp"
+      alt="Private Mercedes wine tasting tour in Bellet and Provence"
+      imageSide="left"
+      ctaText="Plan Your Custom Wine Tour"
+      ctaLink="/en/contact"
+    >
+      <ul>
+        <li><strong>Nice Hills & Bellet Escape (4 hours):</strong> Two boutique AOP Bellet wineries overlooking the Mediterranean + Saint-Paul-de-Vence art village.</li>
+        <li><strong>Provence Rosé & Gastronomy Day (8 hours):</strong> Two to three iconic Provence estates (Château de Berne, Sainte-Roseline, Esclans) + gourmet vineyard lunch.</li>
+        <li><strong>Heritage & Coastal Combo:</strong> Combine Eze Village, Monaco, and an afternoon cellar tasting tailored to your exact tastes.</li>
+      </ul>
+    </SectionImageText>
+  </main>
+</BaseLayout>

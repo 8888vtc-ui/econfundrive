@@ -1,52 +1,55 @@
 ﻿---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import ContactForm from '../../components/ContactForm.astro';
 
-const title = "Booking | ECOFUNDRIVE – Chauffeur Privé VTC Côte d'Azur";
-const description = "Service VTC sur la Côte d'Azur. Chauffeur privé professionnel pour vos déplacements. Service ECOFUNDRIVE professionnel 24h/24. Véhicules premium, chauffeurs ...";
+const title = "Book Private Chauffeur Nice & Riviera | ECOFUNDRIVE";
+const description = "Book your private chauffeur on the French Riviera 24/7. Instant fixed-rate quotes for Mercedes E-Class sedans and V-Class vans via WhatsApp or online.";
 const keywords = [
-  'VTC',
-  'chauffeur privé',
-  "Côte d\'Azur",
-  "VTC Côte d'Azur",
-  'transport premium'
+  "book private driver Nice airport",
+  "reserve chauffeur Monaco Cannes",
+  "online booking Mercedes V-Class French Riviera",
+  "instant VTC quote Nice Cote d Azur"
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Online Private Chauffeur Booking French Riviera",
+  "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+  "areaServed": "French Riviera, Nice, Cannes, Monaco, Saint-Tropez"
+};
 ---
 
-<BaseLayout title={title} description={description} currentPage="booking"
+<BaseLayout
+  title={title}
+  description={description}
+  lang="en"
+  currentPage="booking"
   canonical="/en/booking"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Booking", url: "/en/booking" }
+  ]}
+  schema={schema}
 >
-  <main class="page-content">
-    <div class="container">
-      <h1>{title}</h1>
-      <p>{description}</p>
-      <section>
-        <h2>Booking</h2>
-        <p>To book your private VTC driver:</p>
-        <div class="contact-buttons">
-          <a href="tel:+33616552811" class="btn btn-primary">+33 6 16 55 28 11</a>
-          <a href="https://wa.me/33616552811" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </section>
-    </div>
-  
-    <section class="mb-xl">
-      <h2>Why choose ECOFUNDRIVE?</h2>
-      <p>ECOFUNDRIVE is your trusted partner for all your travel needs on the French Riviera. With years of experience, we offer a premium, punctual, and professional service. Our expert drivers know the region perfectly and welcome you for a comfortable and stress-free journey.</p>
-      <p>Whether you need an airport transfer, a business service, or a chauffeur at disposal for your sightseeing tours, ECOFUNDRIVE meets all your transport needs with excellence.</p>
-      <a href="/en/services" class="btn-primary">Discover our services</a>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Related Pages</h2>
-      <p>Discover our other services: <a href="/en/services">services</a> | <a href="/en/nice-private-driver">nice-private-driver</a> | <a href="/en/contact">contact</a></p>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Our services on the French Riviera</h2>
-      <p>ECOFUNDRIVE offers a complete range of VTC services to meet all your transport needs. Discover our solutions adapted to every situation.</p>
-      <a href="/en/services" class="btn-primary">See all our services</a>
+  <PageHero
+    title="Book Your Private Chauffeur 24/7"
+    subtitle="Fixed guaranteed rates in Mercedes E-Class sedans and 8-seat Mercedes V-Class vans across Nice Airport, Monaco, Cannes & Saint-Tropez."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="INSTANT QUOTE • FIXED RATES • 24/7 DISPATCH"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-xl" id="formulaire">
+      <div style="text-align:center; max-width:720px; margin:0 auto 2rem;">
+        <h2>Direct Online & WhatsApp Booking</h2>
+        <p style="color:#475569;">
+          Complete the quick booking form below or message our English-speaking dispatch directly on WhatsApp at <a href="https://wa.me/33616552811" style="color:#c5a059; font-weight:700;">+33 6 16 55 28 11</a> for confirmation within 15 minutes.
+        </p>
+      </div>
+      <ContactForm lang="en" />
     </section>
   </main>
 </BaseLayout>
-
-

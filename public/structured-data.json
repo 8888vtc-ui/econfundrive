@@ -2,38 +2,70 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LocalBusiness",
+      "@type": ["LocalBusiness", "TaxiService"],
       "@id": "https://www.ecofundrive.com/#localbusiness",
       "name": "ECOFUNDRIVE",
-      "description": "Service VTC et chauffeur privé pour les transferts, déplacements privés et excursions sur la Côte d'Azur.",
+      "legalName": "DAVID CHEMLA",
+      "alternateName": "ECOFUN DRIVE",
+      "foundingDate": "2022-03-30",
+      "description": "Compagnie de transport VTC et chauffeur privé haut de gamme sur la Côte d'Azur : flotte de Berlines Mercedes Classe E et Vans Classe V (8 places). Transferts Aéroport Nice, Monaco, Cannes, Saint-Tropez et longue distance 24/7.",
       "url": "https://www.ecofundrive.com/",
       "image": "https://www.ecofundrive.com/assets/img/hero/fleet-hero.webp",
       "telephone": "+33616552811",
       "email": "8888vtc@gmail.com",
+      "priceRange": "€€€",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "1001 Avenue de la Batterie, Marina Baie des Anges – Le Ducal – APP",
+        "streetAddress": "Marina Baie des Anges – Le Ducal – App 1001, Avenue de la Batterie",
         "addressLocality": "Villeneuve-Loubet",
         "postalCode": "06270",
         "addressRegion": "Provence-Alpes-Côte d'Azur",
         "addressCountry": "FR"
       },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 43.6353,
+        "longitude": 7.1369
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+33616552811",
+        "contactType": "reservations",
+        "areaServed": ["FR", "MC", "IT", "CH"],
+        "availableLanguage": ["French", "English", "Italian", "Russian"]
+      },
       "vatID": "FR59912244696",
       "taxID": "912244696",
       "areaServed": [
         { "@type": "City", "name": "Nice" },
+        { "@type": "Airport", "name": "Nice Côte d'Azur Airport (NCE)" },
         { "@type": "City", "name": "Cannes" },
         { "@type": "City", "name": "Antibes" },
         { "@type": "City", "name": "Monaco" },
         { "@type": "City", "name": "Saint-Tropez" },
+        { "@type": "City", "name": "Saint-Jean-Cap-Ferrat" },
+        { "@type": "City", "name": "Villefranche-sur-Mer" },
         { "@type": "City", "name": "Villeneuve-Loubet" },
+        { "@type": "City", "name": "Sophia Antipolis" },
         { "@type": "City", "name": "Menton" },
         { "@type": "City", "name": "Grasse" },
-        { "@type": "City", "name": "Èze" }
+        { "@type": "City", "name": "Èze" },
+        { "@type": "City", "name": "Isola 2000" },
+        { "@type": "City", "name": "Auron" }
       ],
       "sameAs": [
+        "https://www.tripadvisor.fr/Attraction_Review-g187247-d27501626-Reviews-Sasu_Ecofundrive-Villeneuve_Loubet_French_Riviera_Cote_d_Azur_Provence_Alpes_Cot.html",
+        "https://www.trustindex.io/reviews/ecofundrive.com",
         "https://www.facebook.com/ecofundrive/",
-        "https://www.trustindex.io/reviews/ecofundrive.com"
+        "https://fr.linkedin.com/in/eco-fun-drive-eco-fun-drive-6238552a9"
       ]
     },
     {

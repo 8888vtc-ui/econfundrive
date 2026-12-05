@@ -6,9 +6,11 @@
 /* === DESKTOP === */
 .chatbot-container {
     position: fixed;
-    top: 20px;
+    bottom: 24px;
     right: 20px;
+    top: auto;
     z-index: 9999;
+    transition: bottom 0.25s ease;
 }
 
 .chatbot-toggle {
@@ -53,7 +55,8 @@
 
 .chatbot-window {
     position: fixed;
-    top: 80px;
+    bottom: 84px;
+    top: auto;
     right: 20px;
     width: 380px;
     max-width: calc(100vw - 40px);

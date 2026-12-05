@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "VTC ou Taxi sur la Côte d’Azur : quelles différences ?"
+title: "VTC ou Taxi sur la Côte d'Azur : comparatif"
 excerpt: "Réservation préalable, tarifs et prise en charge : les points à comparer avant de choisir un VTC ou un taxi."
 date: "2024-12-28"
 dateModified: "2026-12-05"

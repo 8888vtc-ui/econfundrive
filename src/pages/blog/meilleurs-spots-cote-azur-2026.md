@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Que visiter sur la Côte d’Azur ? Des idées de lieux à découvrir"
+title: "Que visiter sur la Côte d'Azur ? Lieux clés"
 excerpt: "Quelques repères pour découvrir Nice, Monaco, Cannes et Saint-Tropez, avec des liens vers les offices de tourisme officiels."
 date: "2026-01-02"
 dateModified: "2026-12-05"

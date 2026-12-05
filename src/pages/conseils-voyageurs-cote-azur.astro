@@ -1,55 +1,77 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
 
-const title = "Conseils Voyageurs Cote Azur | ECOFUNDRIVE";
-const description = "Service VTC sur la Côte d'Azur. Chauffeur privé professionnel pour vos déplacements. Service ECOFUNDRIVE professionnel 24h/24. Véhicules premium, chauffeurs ...";
+const title = "Conseils Voyageurs Côte d'Azur VTC | ECOFUNDRIVE";
+const description = "Conseils pratiques pour vos déplacements sur la Côte d'Azur : transferts aéroport Nice, choix Berline ou Van, circulation et réservations 24/7.";
 const keywords = [
-  'VTC',
-  'chauffeur privé',
-  "Côte d\'Azur",
-  "VTC Côte d'Azur",
-  'transport premium'
+  "conseils transport Côte d'Azur",
+  "se déplacer Nice Monaco Cannes sans voiture",
+  "éviter embouteillages Côte d'Azur été",
+  "choisir Berline ou Van aéroport Nice"
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quel est le meilleur moment pour réserver son chauffeur VTC sur la Côte d'Azur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En période estivale (juin à septembre) et lors des grands événements (Festival de Cannes, Grand Prix F1 de Monaco, MIPIM, Cannes Lions), il est conseillé de réserver 1 à 4 semaines à l'avance. Pour les transferts aéroport hors événements, 24h à 48h suffisent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vaut-il mieux louer une voiture ou prendre un VTC sur la Côte d'Azur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "À Nice, Cannes, Èze et Monaco, le stationnement est rare, coûteux (jusqu'à 40–60€/jour) et les axes côtiers sont denses. Un chauffeur privé VTC vous dépose devant chaque site et vous évite stress, cautions de location et recherche de parking."
+      }
+    }
+  ]
+};
 ---
 
-<BaseLayout title={title}
+<BaseLayout
+  title={title}
   description={description}
   currentPage="conseils-voyageurs-cote-azur"
-
   canonical="/conseils-voyageurs-cote-azur"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Guides", url: "/guides" },
+    { name: "Conseils Voyageurs", url: "/conseils-voyageurs-cote-azur" }
+  ]}
+  schema={schema}
 >
-  <main class="page-content">
-    <div class="container">
-      <h1>{title}</h1>
-      <p>{description}</p>
-      
-      <section>
-        <h2>Réservation</h2>
-        <p>Pour réserver votre chauffeur privé VTC :</p>
-        <div class="contact-buttons">
-          <a href="tel:+33616552811" class="btn btn-primary">06 16 55 28 11</a>
-          <a href="https://wa.me/33616552811" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </section>
-    </div>
-  
-    <section class="mb-xl">
-      <h2>Pourquoi choisir ECOFUNDRIVE ?</h2>
-      <p>ECOFUNDRIVE est votre partenaire de confiance pour tous vos déplacements sur la Côte d'Azur. Avec des années d'expérience, nous offrons un service premium, ponctuel et professionnel. Nos chauffeurs experts connaissent parfaitement la région et vous garantissent un voyage confortable et sans stress.</p>
-      <p>Que vous ayez besoin d'un transfert aéroport, d'un service business ou d'une mise à disposition pour vos visites touristiques, ECOFUNDRIVE répond à tous vos besoins de transport avec excellence.</p>
-      <a href="/services" class="btn-primary">Découvrir nos services</a>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Pages connexes</h2>
-      <p>Découvrez nos autres services : <a href="/services">services</a> | <a href="/vtc-nice">vtc-nice</a> | <a href="/contact">contact</a></p>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Nos services sur la Côte d'Azur</h2>
-      <p>ECOFUNDRIVE propose une gamme complète de services VTC pour répondre à tous vos besoins de transport. Découvrez nos solutions adaptées à chaque situation.</p>
-      <a href="/services" class="btn-primary">Voir tous nos services</a>
-    </section>
+  <PageHero
+    title="Conseils Voyageurs : Réussir ses Déplacements sur la Riviera"
+    subtitle="Les recommandations de nos chauffeurs locaux pour optimiser vos trajets entre Nice, Cannes, Monaco et Saint-Tropez toute l'année."
+    backgroundImage="/assets/img/tours/tour-panoramique-corniche.webp"
+    badge="CONSEILS D'EXPERTS • AÉROPORT NCE • TRAFFIC • HAUTE SAISON"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="5 Réflexes Essentiels pour Voyager Sereinement"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Chauffeur privé ECOFUNDRIVE conseils voyage Côte d'Azur"
+      imageSide="right"
+      ctaText="Planifier mon Trajet"
+      ctaLink="/contact#formulaire"
+    >
+      <ul>
+        <li><strong>1. Anticipez votre transfert aéroport NCE :</strong> Communiquez votre numéro de vol afin que votre chauffeur suive l'heure d'atterrissage réelle en temps réel.</li>
+        <li><strong>2. Choisissez la bonne catégorie :</strong> Berline Mercedes Classe E pour 1 à 3 voyageurs (3 valises max) ou Van Classe V dès 4 passagers ou bagages volumineux.</li>
+        <li><strong>3. Privilégiez les Corniches hors heures de pointe :</strong> Pour les circuits panoramiques vers Èze et Monaco, partez entre 9h et 10h30.</li>
+        <li><strong>4. Évitez la conduite après dégustation :</strong> Optez pour un chauffeur à disposition lors de vos soirées ou <a href="/vtc-route-des-vins-provence-bellet-tour-prive">tours vignobles</a>.</li>
+        <li><strong>5. Centralisez vos étapes :</strong> Consultez nos <a href="/guides">guides détaillés par ville</a> et notre <a href="/tarifs">grille de tarifs fixes</a>.</li>
+      </ul>
+    </SectionImageText>
   </main>
 </BaseLayout>
-

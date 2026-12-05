@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ContactForm from '../components/ContactForm.astro';
 
 const title = "Tarifs VTC Côte d'Azur | Devis chauffeur – ECOFUNDRIVE";
-const description = "Consultez nos tarifs VTC transparents sur la Côte d'Azur. Forfaits transferts aéroport Nice, Cannes, Monaco, mise à disposition et excursions privées en Berline ou Van.";
+const description = "Tarifs VTC transparents Côte d'Azur : forfaits fixes aéroport Nice, Cannes, Monaco, mise à disposition et tours en Berline ou Van.";
 const keywords = [
   'tarifs VTC Nice',
   'prix chauffeur privé Berline Van',
@@ -59,19 +59,30 @@ const transfers = [
         <table class="tarifs-table" style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.06);">
           <thead style="background:#0b0d17; color:#ffffff;">
             <tr>
-              <th style="padding:1rem 1.5rem; text-align:left;">Liaison Principale</th>
-              <th style="padding:1rem 1.5rem; text-align:center;">Berline (1-3 pers)</th>
-              <th style="padding:1rem 1.5rem; text-align:center;">Van (Jusqu'à 8 pers)</th>
-              <th style="padding:1rem 1.5rem; text-align:right;">Durée Moyenne</th>
+              <th style="padding:1rem 1.25rem; text-align:left;">Liaison Principale</th>
+              <th style="padding:1rem 1rem; text-align:center;">Berline (1-3 pers)</th>
+              <th style="padding:1rem 1rem; text-align:center;">Van (Jusqu'à 8 pers)</th>
+              <th style="padding:1rem 1rem; text-align:center;">Durée</th>
+              <th style="padding:1rem 1.25rem; text-align:right;">Réserver</th>
             </tr>
           </thead>
           <tbody>
             {transfers.map((t, idx) => (
               <tr style={`border-bottom:1px solid #e2e8f0; ${idx % 2 === 1 ? 'background:#f8fafc;' : ''}`}>
-                <td style="padding:1rem 1.5rem; font-weight:600; color:#0b0d17;">{t.route}</td>
-                <td class="price" style="padding:1rem 1.5rem; text-align:center; font-weight:700; color:#c5a059;">{t.berline}</td>
-                <td class="price" style="padding:1rem 1.5rem; text-align:center; font-weight:700; color:#00a3ff;">{t.van}</td>
-                <td class="time" style="padding:1rem 1.5rem; text-align:right; color:#64748b;">{t.time}</td>
+                <td style="padding:1rem 1.25rem; font-weight:600; color:#0b0d17;">{t.route}</td>
+                <td class="price" style="padding:1rem 1rem; text-align:center; font-weight:700; color:#855b0c;">{t.berline}</td>
+                <td class="price" style="padding:1rem 1rem; text-align:center; font-weight:700; color:#0b0d17;">{t.van}</td>
+                <td class="time" style="padding:1rem 1rem; text-align:center; color:#475569;">{t.time}</td>
+                <td style="padding:1rem 1.25rem; text-align:right; white-space:nowrap;">
+                  <a
+                    href={`https://wa.me/33616552811?text=${encodeURIComponent(`Bonjour ECOFUNDRIVE, je souhaite réserver le transfert ${t.route} (${t.berline} Berline / ${t.van} Van).`)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style="display:inline-block; background:#0b0d17; color:#e5c05b; padding:0.45rem 0.9rem; border-radius:8px; font-size:0.82rem; font-weight:700; text-decoration:none; border:1px solid rgba(229,192,91,0.45);"
+                  >
+                    WhatsApp →
+                  </a>
+                </td>
               </tr>
             ))}
           </tbody>
@@ -101,9 +112,12 @@ const transfers = [
       <div class="grid-3-cols">
         <div class="tarif-card" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:16px; padding:2.5rem 1.5rem; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.05);">
           <h3>Demi-Journée (4h)</h3>
-          <p class="price-big" style="font-size:2.5rem; font-weight:800; color:#c5a059; margin:1rem 0;">Dès 280€</p>
-          <p style="color:#64748b; margin-bottom:1.5rem;">Idéal pour un rendez-vous d'affaires ou un tour Monaco / Èze.</p>
-          <a href="/contact#formulaire" class="btn-gold" style="width:100%;">Réserver 4h</a>
+          <p class="price-big" style="font-size:2.5rem; font-weight:800; color:#855b0c; margin:1rem 0;">Dès 280€</p>
+          <p style="color:#475569; margin-bottom:1.5rem;">Idéal pour un rendez-vous d'affaires ou un tour Monaco / Èze.</p>
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            <a href="https://wa.me/33616552811?text=Bonjour%20ECOFUNDRIVE%2C%20je%20souhaite%20r%C3%A9server%20une%20mise%20%C3%A0%20disposition%20Demi-Journ%C3%A9e%204h." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp Demi-Journée 4h</a>
+            <a href="/contact?tour=Mise-a-Disposition-4h#formulaire" style="font-size:0.85rem; color:#475569; font-weight:600; text-decoration:underline;">Ou réserver en ligne</a>
+          </div>
         </div>
 
         <div class="tarif-card featured" style="background:#0b0d17; color:#ffffff; border:2px solid #e5c05b; border-radius:16px; padding:2.5rem 1.5rem; text-align:center; box-shadow:0 15px 40px rgba(0,0,0,0.2); position:relative;">
@@ -111,14 +125,20 @@ const transfers = [
           <h3 style="color:#ffffff;">Journée Complète (8h)</h3>
           <p class="price-big" style="font-size:2.5rem; font-weight:800; color:#f4d375; margin:1rem 0;">Dès 550€</p>
           <p style="color:#cbd5e1; margin-bottom:1.5rem;">Circuit touristique, vignobles ou journée congrès en toute tranquillité.</p>
-          <a href="/contact#formulaire" class="btn-gold" style="width:100%;">Réserver 8h</a>
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            <a href="https://wa.me/33616552811?text=Bonjour%20ECOFUNDRIVE%2C%20je%20souhaite%20r%C3%A9server%20une%20mise%20%C3%A0%20disposition%20Journ%C3%A9e%208h." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp Journée 8h</a>
+            <a href="/contact?tour=Mise-a-Disposition-8h#formulaire" style="font-size:0.85rem; color:#e5c05b; font-weight:600; text-decoration:underline;">Ou réserver en ligne</a>
+          </div>
         </div>
 
         <div class="tarif-card" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:16px; padding:2.5rem 1.5rem; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.05);">
           <h3>Sur Mesure / Multi-Véhicules</h3>
-          <p class="price-big" style="font-size:2.5rem; font-weight:800; color:#00a3ff; margin:1rem 0;">Sur Devis</p>
-          <p style="color:#64748b; margin-bottom:1.5rem;">Plusieurs berlines et vans pour séminaires, mariages et tournages.</p>
-          <a href="/contact?vehicule=flotte#formulaire" class="btn-gold" style="width:100%;">Demander un devis</a>
+          <p class="price-big" style="font-size:2.5rem; font-weight:800; color:#0b0d17; margin:1rem 0;">Sur Devis</p>
+          <p style="color:#475569; margin-bottom:1.5rem;">Plusieurs berlines et vans pour séminaires, mariages et tournages.</p>
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            <a href="https://wa.me/33616552811?text=Bonjour%20ECOFUNDRIVE%2C%20je%20souhaite%20un%20devis%20multi-v%C3%A9hicules%20pour%20un%20%C3%A9v%C3%A9nement." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp Devis Flotte</a>
+            <a href="/contact?vehicule=flotte#formulaire" style="font-size:0.85rem; color:#475569; font-weight:600; text-decoration:underline;">Ou réserver en ligne</a>
+          </div>
         </div>
       </div>
     </section>

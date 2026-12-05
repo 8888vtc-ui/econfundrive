@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Cannes Lions & MIPIM Chauffeur Fleet Hire | ECOFUNDRIVE";
+const description = "Multi-vehicle Mercedes E-Class & V-Class chauffeur fleet for Cannes Lions, MIPIM and Palais des Festivals corporate events. Dedicated coordinator 24/7.";
+const keywords = [
+  "Cannes Lions private chauffeur fleet",
+  "MIPIM corporate van sedan hire Cannes",
+  "multi-vehicle delegation transport Palais des Festivals",
+  "hourly chauffeur disposal Cannes Film Festival",
+  "TFWA ILTM corporate chauffeur Cannes"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Corporate Multi-Vehicle Chauffeur Fleet for Cannes Congresses",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": "Cannes, Palais des Festivals, La Croisette, Cap d'Antibes, Nice Airport"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can we hire multiple sedans and vans simultaneously for Cannes Lions or MIPIM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We provide coordinated multi-vehicle fleets combining Mercedes E-Class sedans for C-suite executives and Mercedes V-Class vans for agency teams, managed by one dispatch coordinator with consolidated corporate invoicing."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/en/cannes-lions-mipim-corporate-fleet-chauffeur"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Services", url: "/en/services" },
+    { name: "Cannes Congress Fleet", url: "/en/cannes-lions-mipim-corporate-fleet-chauffeur" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Cannes Lions, MIPIM & Congress Chauffeur Fleet"
+    subtitle="Coordinated Mercedes E-Class sedans and V-Class vans for executive delegations, agencies, and red-carpet galas in Cannes."
+    backgroundImage="/assets/img/destinations/cannes-palais-festivals.webp"
+    badge="CANNES LIONS • MIPIM • TFWA • ILTM • CORPORATE FLEET"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Event Mobility Guarantee</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Dedicated Multi-Vehicle Dispatch During Peak Congresses</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          During <strong>Cannes Lions</strong>, <strong>MIPIM</strong>, <strong>TFWA</strong>, <strong>ILTM</strong>, and the <strong>Cannes Film Festival</strong>, street hailing is impossible. Guarantee your agency or corporate team seamless airport shuttles from Nice (NCE) and full-day hourly disposal around La Croisette, Palais des Festivals, and Cap d'Antibes.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version française : <a href="/vtc-cannes-lions-mipem-evenements-flotte" style="color:#ffffff; text-decoration:underline;">Flotte VTC Cannes Lions, MIPIM & Congrès</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Tailored Corporate Logistics & Consolidated Billing"
+      image="/assets/img/hero/fleet-hero.webp"
+      alt="Corporate fleet of Mercedes E-Class and V-Class for Cannes congresses"
+      imageSide="right"
+      ctaText="Request Fleet Quote"
+      ctaLink="/en/contact"
+    >
+      <ul>
+        <li><strong>Mixed Fleet Allocation:</strong> Mercedes E-Class sedans for speakers & VIPs, Mercedes V-Class vans for 6–8 person teams.</li>
+        <li><strong>Bilingual Chauffeurs:</strong> Suited English/French drivers experienced in Cannes Croisette & Hotel Martinez / Carlton drop-off protocols.</li>
+        <li><strong>Corporate Account:</strong> Single itemized monthly VAT invoice and dedicated 24/7 WhatsApp dispatch line.</li>
+      </ul>
+    </SectionImageText>
+  </main>
+</BaseLayout>

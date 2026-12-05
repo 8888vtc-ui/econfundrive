@@ -1,17 +1,15 @@
 // Service Worker pour PWA et cache offline
-const CACHE_NAME = 'ecofundrive-v3';
-const RUNTIME_CACHE = 'ecofundrive-runtime-v3';
+const CACHE_NAME = 'ecofundrive-v4';
+const RUNTIME_CACHE = 'ecofundrive-runtime-v4';
 
 // Assets critiques à mettre en cache immédiatement
 const CRITICAL_ASSETS = [
   '/',
-  '/assets/css/base.css',
-  '/assets/css/components.css',
-  '/assets/css/utilities.css',
-  '/assets/css/performance.css',
-  '/assets/fonts/poppins-v20-latin-regular.woff2',
-  '/assets/fonts/poppins-v20-latin-600.woff2',
-  '/assets/fonts/poppins-v20-latin-700.woff2'
+  '/notre-flotte',
+  '/excursions-tours',
+  '/services',
+  '/contact',
+  '/assets/img/hero/fleet-hero.webp'
 ];
 
 // Installation

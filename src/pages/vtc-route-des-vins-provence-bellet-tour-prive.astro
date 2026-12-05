@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "Tour Route des Vins Provence & Bellet VTC | ECOFUNDRIVE";
+const description = "Excursion œnologique privée en Berline ou Van avec chauffeur sur la Côte d'Azur : vignobles de Bellet, Saint-Jeannet et domaines de Provence en toute sérénité.";
+const keywords = [
+  "excursion route des vins Provence chauffeur privé",
+  "tour vignobles Bellet Nice VTC",
+  "wine tour Côte d'Azur chauffeur privé",
+  "dégustation domaines viticoles Var avec chauffeur",
+  "circuit gastronomie Provence Van Mercedes"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Excursion Œnologique Route des Vins Bellet & Provence en VTC",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Vignobles de Bellet Nice", "Saint-Jeannet", "Côtes de Provence", "Château Sainte-Roseline", "Château de Berne"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quels vignobles peut-on visiter en une journée depuis Nice ou Cannes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "À 20 minutes de Nice, les collines de l'AOP Bellet (Château de Bellet, Château de Crémat, Domaine de Toasc) offrent une vue mer exceptionnelle. En journée complète (8h), nous rejoignons également les grands crus des Côtes de Provence (Château Sainte-Roseline, Château de Berne, Château d'Esclans)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi choisir un chauffeur privé pour une dégustation de vins ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un chauffeur privé dédié vous permet de déguster les cuvées en toute sérénité et sécurité, sans avoir à conduire sur les routes sinueuses ni chercher de stationnement. Vos caisses de vin voyagent au frais dans le coffre spacieux de nos Berlines ou Vans."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="tours"
+  canonical="/vtc-route-des-vins-provence-bellet-tour-prive"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Excursions & Tours", url: "/excursions-tours" },
+    { name: "Route des Vins & Vignobles", url: "/vtc-route-des-vins-provence-bellet-tour-prive" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Tour Privé Route des Vins : Bellet & Provence"
+    subtitle="Savourez les grands crus de l'AOP Bellet et des Côtes de Provence en toute quiétude avec votre chauffeur privé dédié en Berline ou Van VIP."
+    backgroundImage="/assets/img/tours/tour-vignoble-gastronomie.webp"
+    badge="ŒNOTOURISME • BELLET • PROVENCE • GASTRONOMIE"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Dégustation Sans Contrainte</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Le Plaisir des Grands Domaines avec Chauffeur</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Des coteaux confidentiels de <strong>Bellet</strong> au-dessus de Nice jusqu'aux châteaux renommés du Var (<strong>Château de Berne, Château Sainte-Roseline, Château d'Esclans</strong>), profitez pleinement de chaque dégustation et table gastronomique pendant que votre chauffeur veille sur vos bouteilles et vos déplacements.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/french-riviera-private-wine-heritage-tours" style="color:#ffffff; text-decoration:underline;">French Riviera Private Wine & Heritage Tours</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Itinéraires Vignobles & Terroir Sur-Mesure"
+      image="/assets/img/tours/tour-vignoble-gastronomie.webp"
+      alt="Excursion privée VTC vignobles Bellet et Provence Côte d'Azur"
+      imageSide="left"
+      ctaText="Planifier mon Wine Tour"
+      ctaLink="/excursions-tours#planificateur-tour"
+    >
+      <ul>
+        <li><strong>Échappée Bellet (Demi-journée 4h) :</strong> Visite de 2 domaines niçois (cépages Folle Noire et Rolle), dégustation panoramique et arrêt village de Saint-Paul-de-Vence.</li>
+        <li><strong>Grand Tour Provence & Var (Journée 8h) :</strong> 2 à 3 grands châteaux viticoles, déjeuner bistronomique au cœur des vignes et découverte d'un moulin à huile ou confiserie provençale.</li>
+        <li><strong>Confort Groupe :</strong> Idéal entre amis ou en famille jusqu'à 8 personnes à bord d'un Van Mercedes Classe V avec grand coffre.</li>
+      </ul>
+    </SectionImageText>
+  </main>
+</BaseLayout>

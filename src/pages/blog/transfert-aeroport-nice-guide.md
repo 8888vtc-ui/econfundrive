@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Arriver à l’aéroport de Nice : organiser son transfert"
+title: "Arriver à l'aéroport de Nice : transfert VTC"
 excerpt: "Terminal 1 ou 2, tram, bus, taxi officiel ou chauffeur réservé : les repères vérifiés pour rejoindre Nice et la Côte d’Azur sans erreur de rendez-vous."
 date: "2025-01-01"
 dateModified: "2026-12-05"

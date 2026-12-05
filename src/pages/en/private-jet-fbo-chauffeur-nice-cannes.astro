@@ -1,0 +1,142 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Private Jet FBO Chauffeur Nice & Cannes | ECOFUNDRIVE";
+const description = "VIP FBO private jet chauffeur at Nice Airport, Cannes-Mandelieu & Monaco. Tarmac-side pickup in Mercedes E-Class sedans or V-Class luxury vans 24/7.";
+const keywords = [
+  "private jet chauffeur Nice airport FBO",
+  "Signature Aviation Cannes Mandelieu private driver",
+  "Aviapartner executive terminal chauffeur Nice",
+  "tarmac pickup private jet French Riviera",
+  "Monaco heliport VIP car service"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Private Jet FBO Chauffeur Service French Riviera",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Nice Côte d'Azur General Aviation (NCE)", "Cannes-Mandelieu Airport (CEQ)", "La Môle Saint-Tropez (LTT)", "Monaco Heliport"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can your chauffeur pick us up directly at the FBO private terminal in Nice or Cannes-Mandelieu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We coordinate directly with your FBO ground handler (Signature Flight Support, Aviapartner Executive, Swissport Executive, Sky Valet). Subject to daily ramp clearance, our Mercedes sedan or van meets you tarmac-side or directly outside the private lounge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you track private jet tail numbers for schedule changes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Send us your aircraft tail number and FBO handler via WhatsApp (+33 6 16 55 28 11) or our contact form. Our dispatch monitors live flight movements 24/7 so your driver is always ready upon touchdown."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/en/private-jet-fbo-chauffeur-nice-cannes"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Services", url: "/en/services" },
+    { name: "Private Jet FBO Chauffeur", url: "/en/private-jet-fbo-chauffeur-nice-cannes" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Private Jet & FBO Chauffeur Service"
+    subtitle="Discreet VIP ground transport from Nice General Aviation (NCE), Cannes-Mandelieu (CEQ), La Môle Saint-Tropez & Monaco Heliport."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="FBO • SIGNATURE • AVIAPARTNER • TARMAC COORDINATION"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Executive Aviation Dispatch 24/7</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Seamless Ramp-to-Villa & Yacht Transfers</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          <strong>ECOFUNDRIVE</strong> delivers confidential ground logistics for private jet owners, flight crews, and corporate aviation teams across the French Riviera. Real-time <strong>tail-number tracking</strong>, unmarked black <strong>Mercedes E-Class sedans</strong> and <strong>Mercedes V-Class vans</strong>, and direct coordination with every FBO handler.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version française : <a href="/vtc-jet-prive-aviation-affaires-nice-cannes" style="color:#ffffff; text-decoration:underline;">VTC Jet Privé & Aviation d'Affaires Nice Cannes</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="FBO Coordination, Crew Transfers & Luggage Vans"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes E-Class executive sedan for Nice Airport FBO private jet pickup"
+      imageSide="right"
+      ctaText="Book FBO Chauffeur"
+      ctaLink="/en/contact"
+    >
+      <ul>
+        <li><strong>Tail Number Monitoring:</strong> Automatic adjustment for early arrivals or slot delays.</li>
+        <li><strong>Unbranded Discretion:</strong> Immaculate black Mercedes vehicles with tinted privacy glass and bilingual suited chauffeurs.</li>
+        <li><strong>Dual-Vehicle Option:</strong> Pair a Mercedes E-Class sedan for principals with an 8-seat Mercedes V-Class van for trunks, golf bags, or flight crew.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">FBO Terminals & Average Transfer Times</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Private Terminal / FBO</th>
+              <th style="padding:1rem; text-align:left;">Destination</th>
+              <th style="padding:1rem; text-align:left;">Drive Time</th>
+              <th style="padding:1rem; text-align:left;">Recommended Vehicle</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Nice General Aviation (NCE)</strong></td>
+              <td style="padding:1rem;">Monaco / Port Hercule / Monte-Carlo</td>
+              <td style="padding:1rem;">30 – 40 min</td>
+              <td style="padding:1rem;">Mercedes E-Class or V-Class</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Nice General Aviation (NCE)</strong></td>
+              <td style="padding:1rem;">Cap-Ferrat / Antibes Port Vauban</td>
+              <td style="padding:1rem;">25 – 35 min</td>
+              <td style="padding:1rem;">E-Class + V-Class Luggage Van</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Cannes-Mandelieu (CEQ)</strong></td>
+              <td style="padding:1rem;">La Croisette / Palais des Festivals / Mougins</td>
+              <td style="padding:1rem;">15 – 20 min</td>
+              <td style="padding:1rem;">Mercedes E-Class Sedan</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>La Môle – Saint-Tropez (LTT)</strong></td>
+              <td style="padding:1rem;">Saint-Tropez Port / Pampelonne Villas</td>
+              <td style="padding:1rem;">20 – 30 min</td>
+              <td style="padding:1rem;">Mercedes V-Class Luxury Van</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

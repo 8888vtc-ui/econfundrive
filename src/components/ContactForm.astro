@@ -1,24 +1,150 @@
 ---
 /**
- * Formulaire de réservation VTC - Version simplifiée
- * Moins de champs = Plus de conversions
+ * Formulaire de réservation VTC - Luxe Noir & Or Multilingue (FR / EN / IT / RU)
  */
+interface Props {
+  lang?: string;
+}
+
+const { lang = 'fr' } = Astro.props;
+
+const dict: Record<string, any> = {
+  fr: {
+    badge: '⚡ Réponse en 15 min',
+    heading: 'Réservez en 30 secondes',
+    depPlaceholder: 'Adresse de départ (Aéroport, hôtel, villa...)',
+    arrPlaceholder: "Adresse d'arrivée",
+    airportLabel: '✈️ Aéroport',
+    airportVal: "Aéroport Nice Côte d'Azur",
+    vehBerline: 'Berline Mercedes Classe E (1-3 passagers)',
+    vehVan: 'Van Mercedes Classe V (4-8 passagers)',
+    vehFlotte: 'Flotte Multi-Véhicules (Congrès, Mariage)',
+    vehTour: 'Excursion & Tour Touristique Privé',
+    passSuffix: 'pass.',
+    volPlaceholder: 'N° de vol / train (optionnel, ex: AF7702)',
+    telPlaceholder: 'Votre numéro de téléphone (+33...)',
+    detailsLabel: '+ Ajouter des détails (siège enfant, bagages, halte...)',
+    msgPlaceholder: 'Précisions, siège bébé/rehausseur, code accès, horaire flexible...',
+    waBtn: '💬 Confirmer via WhatsApp (Réponse immédiate)',
+    orText: 'ou',
+    submitBtn: 'Envoyer la demande par email',
+    callBtn: 'Appeler directement',
+    sending: 'Envoi...',
+    fillRequired: 'Merci de renseigner le départ, la destination, la date, l’heure et votre téléphone.',
+    successMsg: '✅ Demande envoyée ! Confirmation sous 15 minutes.',
+    errorMsg: '❌ Erreur réseau — appelez-nous ou utilisez WhatsApp ci-dessus.',
+    popularTitle: 'Destinations populaires',
+    vtcHeader: 'Destinations VTC',
+    addrHeader: 'Adresses',
+    locale: 'fr-FR'
+  },
+  en: {
+    badge: '⚡ 15-Min Dispatch',
+    heading: 'Book in 30 Seconds',
+    depPlaceholder: 'Pickup address (Nice Airport, hotel, villa...)',
+    arrPlaceholder: 'Drop-off destination',
+    airportLabel: '✈️ Nice Airport',
+    airportVal: 'Nice Côte d’Azur Airport (NCE)',
+    vehBerline: 'Mercedes E-Class Sedan (1-3 passengers)',
+    vehVan: 'Mercedes V-Class Van (4-8 passengers)',
+    vehFlotte: 'Multi-Vehicle Fleet (Events, Congress, Wedding)',
+    vehTour: 'Private Bespoke Riviera Tour',
+    passSuffix: 'pax',
+    volPlaceholder: 'Flight / Train # (optional, e.g. BA348)',
+    telPlaceholder: 'Your phone / WhatsApp number (+44, +1...)',
+    detailsLabel: '+ Add special requests (child seat, extra luggage...)',
+    msgPlaceholder: 'Child seat, luggage details, meet & greet sign name...',
+    waBtn: '💬 Instant Quote & Confirm via WhatsApp',
+    orText: 'or',
+    submitBtn: 'Send booking by email',
+    callBtn: 'Call dispatch directly',
+    sending: 'Sending...',
+    fillRequired: 'Please fill in pickup, destination, date, time and phone number.',
+    successMsg: '✅ Request received! We confirm within 15 minutes.',
+    errorMsg: '❌ Network error — please call or use WhatsApp above.',
+    popularTitle: 'Popular Destinations',
+    vtcHeader: 'Riviera Destinations',
+    addrHeader: 'Addresses',
+    locale: 'en-GB'
+  },
+  it: {
+    badge: '⚡ Risposta in 15 min',
+    heading: 'Prenota in 30 Secondi',
+    depPlaceholder: 'Indirizzo di partenza (Aeroporto Nizza, hotel...)',
+    arrPlaceholder: 'Destinazione di arrivo',
+    airportLabel: '✈️ Aeroporto Nizza',
+    airportVal: 'Aeroporto Nizza Costa Azzurra (NCE)',
+    vehBerline: 'Berlina Mercedes Classe E (1-3 passeggeri)',
+    vehVan: 'Van Mercedes Classe V (4-8 passeggeri)',
+    vehFlotte: 'Flotta Multi-Veicolo (Eventi, Matrimoni)',
+    vehTour: 'Tour Privato su Misura Costa Azzurra',
+    passSuffix: 'pass.',
+    volPlaceholder: 'N° Volo / Treno (opzionale)',
+    telPlaceholder: 'Il tuo numero di telefono (+39...)',
+    detailsLabel: '+ Aggiungi dettagli (seggiolino, bagagli...)',
+    msgPlaceholder: 'Seggiolino auto, bagagli extra, nome sul cartello...',
+    waBtn: '💬 Conferma subito su WhatsApp',
+    orText: 'o',
+    submitBtn: 'Invia richiesta via email',
+    callBtn: 'Chiama direttamente',
+    sending: 'Invio...',
+    fillRequired: 'Compila partenza, destinazione, data, ora e telefono.',
+    successMsg: '✅ Richiesta inviata! Conferma entro 15 minuti.',
+    errorMsg: '❌ Errore — chiamaci o usa WhatsApp qui sopra.',
+    popularTitle: 'Destinazioni popolari',
+    vtcHeader: 'Destinazioni Costa Azzurra',
+    addrHeader: 'Indirizzi',
+    locale: 'it-IT'
+  },
+  ru: {
+    badge: '⚡ Ответ за 15 мин',
+    heading: 'Бронирование за 30 секунд',
+    depPlaceholder: 'Адрес подачи (Аэропорт Ниццы, отель, вилла...)',
+    arrPlaceholder: 'Пункт назначения',
+    airportLabel: '✈️ Аэропорт Ниццы',
+    airportVal: 'Nice Côte d’Azur Airport (NCE)',
+    vehBerline: 'Седан Mercedes E-Class (1-3 пассажира)',
+    vehVan: 'Минивэн Mercedes V-Class (4-8 пассажиров)',
+    vehFlotte: 'Кортеж / Несколько авто (События, Свадьба)',
+    vehTour: 'Индивидуальная экскурсия по Ривьере',
+    passSuffix: 'пасс.',
+    volPlaceholder: 'Номер рейса / поезда (необязательно)',
+    telPlaceholder: 'Ваш телефон / WhatsApp (+7, +33...)',
+    detailsLabel: '+ Добавить пожелания (детское кресло, багаж...)',
+    msgPlaceholder: 'Детское кресло, багаж, имя для таблички в аэропорту...',
+    waBtn: '💬 Подтвердить в WhatsApp (Мгновенно)',
+    orText: 'или',
+    submitBtn: 'Отправить заявку на email',
+    callBtn: 'Позвонить диспетчеру',
+    sending: 'Отправка...',
+    fillRequired: 'Укажите адрес подачи, назначение, дату, время и телефон.',
+    successMsg: '✅ Заявка отправлена! Подтверждение в течение 15 минут.',
+    errorMsg: '❌ Ошибка сети — позвоните нам или напишите в WhatsApp.',
+    popularTitle: 'Популярные направления',
+    vtcHeader: 'Направления Ривьеры',
+    addrHeader: 'Адреса',
+    locale: 'ru-RU'
+  }
+};
+
+const tr = dict[lang] || dict.fr;
 ---
-<div class="form-wrapper fade-in-section" id="formulaire">
+<div class="form-wrapper fade-in-section" id="formulaire" data-lang={lang}>
   <div class="form-header">
-    <span class="form-badge">⚡ Réponse en 15 min</span>
-    <h2>Réservez en 30 secondes</h2>
+    <span class="form-badge">{tr.badge}</span>
+    <h2>{tr.heading}</h2>
   </div>
   
   <form name="reservation" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="booking-form" id="reservation-form">
     <input type="hidden" name="form-name" value="reservation" />
+    <input type="hidden" name="lang" value={lang} />
     <p class="hidden"><label>Bot: <input name="bot-field" /></label></p>
 
     <!-- TRAJET -->
     <div class="field-group">
       <div class="input-row autocomplete-group">
         <span class="input-icon">🟢</span>
-        <input type="text" id="depart" name="depart" required placeholder="Adresse de départ" autocomplete="off" />
+        <input type="text" id="depart" name="depart" required placeholder={tr.depPlaceholder} autocomplete="off" />
         <div class="autocomplete-dropdown" id="depart-dropdown"></div>
       </div>
     </div>
@@ -26,13 +152,14 @@
     <div class="field-group">
       <div class="input-row autocomplete-group">
         <span class="input-icon">🔴</span>
-        <input type="text" id="arrivee" name="arrivee" required placeholder="Adresse d'arrivée" autocomplete="off" />
+        <input type="text" id="arrivee" name="arrivee" required placeholder={tr.arrPlaceholder} autocomplete="off" />
         <div class="autocomplete-dropdown" id="arrivee-dropdown"></div>
       </div>
       <div class="quick-btns">
-        <button type="button" class="qb" data-dest="Aéroport Nice Côte d'Azur">✈️ Aéroport</button>
-        <button type="button" class="qb" data-dest="Monaco">🎰 Monaco</button>
-        <button type="button" class="qb" data-dest="Cannes">🎬 Cannes</button>
+        <button type="button" class="qb" data-dest={tr.airportVal}>{tr.airportLabel}</button>
+        <button type="button" class="qb" data-dest="Monaco Monte-Carlo">🎰 Monaco</button>
+        <button type="button" class="qb" data-dest="Cannes - La Croisette">🎬 Cannes</button>
+        <button type="button" class="qb" data-dest="Saint-Tropez">⛵ Saint-Tropez</button>
       </div>
     </div>
 
@@ -41,61 +168,73 @@
       <div class="input-row">
         <span class="input-icon">🚘</span>
         <select id="vehicule" name="vehicule" class="vehicle-select" required>
-          <option value="Berline Executive (1-3 passagers)">Catégorie Berline (Confort & Affaires • 1-3 passagers)</option>
-          <option value="Van Prestige (Jusqu'à 7-8 passagers)">Catégorie Van (Groupe & Famille • Jusqu'à 7-8 passagers)</option>
-          <option value="Flotte Multi-Véhicules (Berlines & Vans)">Flotte Multi-Véhicules (Congrès, Séminaire, Mariage)</option>
-          <option value="Excursion & Tour Privé">Excursion & Tour Touristique Privé</option>
+          <option value="Berline Executive (1-3 passagers)">{tr.vehBerline}</option>
+          <option value="Van Prestige (Jusqu'à 7-8 passagers)">{tr.vehVan}</option>
+          <option value="Flotte Multi-Véhicules (Berlines & Vans)">{tr.vehFlotte}</option>
+          <option value="Excursion & Tour Privé">{tr.vehTour}</option>
         </select>
       </div>
     </div>
 
-    <!-- DATE / HEURE / PASSAGERS sur une ligne -->
+    <!-- DATE / HEURE / PASSAGERS / VOL -->
     <div class="inline-fields">
       <div class="inline-field">
-        <label>📅</label>
+        <label for="date">📅</label>
         <input type="date" id="date" name="date" required />
       </div>
       <div class="inline-field">
-        <label>🕐</label>
+        <label for="heure">🕐</label>
         <input type="time" id="heure" name="heure" required />
       </div>
       <div class="inline-field">
-        <label>👥</label>
+        <label for="passagers">👥</label>
         <select id="passagers" name="passagers">
-          <option>1</option>
-          <option>2</option>
-          <option selected>3</option>
-          <option>4+</option>
+          <option value="1">1 {tr.passSuffix}</option>
+          <option value="2">2 {tr.passSuffix}</option>
+          <option value="3" selected>3 {tr.passSuffix}</option>
+          <option value="4">4 {tr.passSuffix}</option>
+          <option value="5">5 {tr.passSuffix}</option>
+          <option value="6">6 {tr.passSuffix}</option>
+          <option value="7">7 {tr.passSuffix}</option>
+          <option value="8">8 {tr.passSuffix}</option>
         </select>
       </div>
     </div>
 
-    <!-- CONTACT -->
-    <div class="field-group">
-      <div class="input-row">
-        <span class="input-icon">📞</span>
-        <input type="tel" id="telephone" name="telephone" required placeholder="Votre numéro de téléphone" />
+    <!-- NUMÉRO DE VOL & TÉLÉPHONE -->
+    <div class="contact-split-row">
+      <div class="field-group">
+        <div class="input-row">
+          <span class="input-icon">✈️</span>
+          <input type="text" id="vol" name="vol" placeholder={tr.volPlaceholder} />
+        </div>
+      </div>
+      <div class="field-group">
+        <div class="input-row">
+          <span class="input-icon">📞</span>
+          <input type="tel" id="telephone" name="telephone" required placeholder={tr.telPlaceholder} />
+        </div>
       </div>
     </div>
 
     <!-- MESSAGE OPTIONNEL -->
     <div class="field-group optional-group">
       <details>
-        <summary>+ Ajouter des détails (optionnel)</summary>
-        <textarea id="message" name="message" rows="2" placeholder="N° de vol, siège enfant, demande spéciale..."></textarea>
+        <summary>{tr.detailsLabel}</summary>
+        <textarea id="message" name="message" rows="2" placeholder={tr.msgPlaceholder}></textarea>
       </details>
     </div>
 
     <!-- BOUTON PRINCIPAL -->
     <button type="button" class="main-btn whatsapp" id="whatsapp-btn">
-      💬 Demander un devis WhatsApp
+      {tr.waBtn}
     </button>
 
     <div class="alt-options">
-      <span>ou</span>
-      <button type="submit" class="link-btn" id="submit-btn">Envoyer par email</button>
+      <span>{tr.orText}</span>
+      <button type="submit" class="link-btn" id="submit-btn">{tr.submitBtn}</button>
       <span>•</span>
-      <a href="tel:+33616552811" class="link-btn">Appeler directement</a>
+      <a href="tel:+33616552811" class="link-btn">{tr.callBtn}</a>
     </div>
     
     <div id="form-message" class="form-status"></div>
@@ -104,10 +243,11 @@
 
 <style>
   .form-wrapper {
-    background: white;
+    background: #ffffff;
     padding: 2rem;
     border-radius: 20px;
-    box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+    border: 1px solid rgba(197, 160, 89, 0.35);
+    box-shadow: 0 20px 55px rgba(11, 13, 23, 0.12);
   }
 
   .form-header {
@@ -117,18 +257,20 @@
 
   .form-badge {
     display: inline-block;
-    background: #00b0f0;
-    color: #1a1a1a;
-    padding: 5px 14px;
+    background: #0b0d17;
+    color: #e5c05b;
+    border: 1px solid rgba(229, 192, 91, 0.45);
+    padding: 6px 16px;
     border-radius: 50px;
     font-size: 0.8rem;
     font-weight: 700;
+    letter-spacing: 0.04em;
     margin-bottom: 0.75rem;
   }
 
   .form-header h2 {
-    font-size: 1.5rem;
-    color: #1a1a1a;
+    font-size: 1.55rem;
+    color: #0b0d17;
     margin: 0;
   }
 
@@ -182,9 +324,21 @@
   }
 
   .input-row input:focus {
-    border-color: #00b0f0;
+    border-color: #c5a059;
     outline: none;
-    box-shadow: 0 0 0 4px rgba(212,175,55,0.1);
+    box-shadow: 0 0 0 4px rgba(197, 160, 89, 0.15);
+  }
+
+  .contact-split-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  @media (max-width: 600px) {
+    .contact-split-row {
+      grid-template-columns: 1fr;
+    }
   }
 
   /* Quick buttons */
@@ -304,7 +458,8 @@
     padding: 0.75rem 1rem;
     cursor: pointer;
     font-size: 0.85rem;
-    color: #666;
+    color: #475569;
+    font-weight: 600;
     list-style: none;
   }
 
@@ -324,30 +479,22 @@
 
   /* Main button */
   .main-btn {
-    background: #25D366;
-    color: white;
+    background: #15803d;
+    color: #ffffff;
     border: none;
     padding: 1.1rem;
     border-radius: 12px;
-    font-size: 1.1rem;
+    font-size: 1.05rem;
     font-weight: 700;
     cursor: pointer;
     transition: all 0.2s;
     margin-top: 0.5rem;
-    animation: pulse 2s infinite;
   }
 
   .main-btn:hover {
-    background: #1fbd5a;
+    background: #166534;
     transform: translateY(-2px);
-    box-shadow: 0 10px 25px rgba(37,211,102,0.3);
-    animation: none;
-  }
-
-  @keyframes pulse {
-    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
-    70% { transform: scale(1.02); box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
-    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    box-shadow: 0 10px 25px rgba(21, 128, 61, 0.28);
   }
 
   /* Alt options */
@@ -358,14 +505,14 @@
     gap: 0.75rem;
     margin-top: 0.75rem;
     font-size: 0.85rem;
-    color: #888;
+    color: #475569;
   }
 
   .link-btn {
     background: none;
     border: none;
-    color: #00b0f0;
-    font-weight: 600;
+    color: #7c580a;
+    font-weight: 700;
     cursor: pointer;
     text-decoration: none;
     font-size: 0.85rem;
@@ -395,8 +542,12 @@
   }
 </style>
 
-<script is:inline>
-document.addEventListener('DOMContentLoaded', function() {
+<script is:inline define:vars={{ tr }}>
+function initBookingContactForm() {
+  const wrapper = document.getElementById('formulaire');
+  if (!wrapper || wrapper.dataset.boundForm === '1') return;
+  wrapper.dataset.boundForm = '1';
+
   // Date = demain, Heure = 10:00
   const d = document.getElementById('date');
   const h = document.getElementById('heure');
@@ -482,17 +633,16 @@ document.addEventListener('DOMContentLoaded', function() {
 
       let html = '';
       if (localMatches.length > 0) {
-        html = '<div class="dropdown-header">Destinations VTC</div>' + renderItems(localMatches, false);
+        html = '<div class="dropdown-header">' + tr.vtcHeader + '</div>' + renderItems(localMatches, false);
       }
       
-      dropdown.innerHTML = html || '<div class="autocomplete-loading">🔍 Recherche...</div>';
+      dropdown.innerHTML = html || '<div class="autocomplete-loading">🔍 ...</div>';
       dropdown.classList.add('show');
       attachClicks();
 
       // 2. PHOTON API (ultra rapide) - dès 3 caractères
       if (q.length >= 3) {
         timer = setTimeout(() => {
-          // Photon API - optimisé pour autocomplétion, très rapide
           const apiUrl = 'https://photon.komoot.io/api/?q=' + 
             encodeURIComponent(q) + '&lat=43.7&lon=7.25&limit=5&lang=fr';
           
@@ -502,7 +652,6 @@ document.addEventListener('DOMContentLoaded', function() {
               if (data && data.features && data.features.length > 0) {
                 const apiItems = data.features.map(f => {
                   const p = f.properties;
-                  // Formater: nom, ville, région
                   let name = p.name || '';
                   if (p.city && p.city !== p.name) name += ', ' + p.city;
                   else if (p.county) name += ', ' + p.county;
@@ -510,16 +659,15 @@ document.addEventListener('DOMContentLoaded', function() {
                   return '📍 ' + name;
                 });
                 
-                // Ajouter section API
-                const apiSection = '<div class="dropdown-header">Adresses</div>' + renderItems(apiItems, true);
+                const apiSection = '<div class="dropdown-header">' + tr.addrHeader + '</div>' + renderItems(apiItems, true);
                 dropdown.innerHTML = (localMatches.length > 0 ? 
-                  '<div class="dropdown-header">Destinations VTC</div>' + renderItems(localMatches, false) : '') 
+                  '<div class="dropdown-header">' + tr.vtcHeader + '</div>' + renderItems(localMatches, false) : '') 
                   + apiSection;
                 attachClicks();
               }
             })
             .catch(err => console.log('Photon error:', err));
-        }, 100); // 100ms debounce - très rapide
+        }, 100);
       }
     });
 
@@ -527,7 +675,7 @@ document.addEventListener('DOMContentLoaded', function() {
     input.addEventListener('focus', function() {
       if (this.value.length < 2) {
         const popular = localPlaces.slice(0, 6);
-        dropdown.innerHTML = '<div class="dropdown-header">Destinations populaires</div>' + renderItems(popular, false);
+        dropdown.innerHTML = '<div class="dropdown-header">' + tr.popularTitle + '</div>' + renderItems(popular, false);
         dropdown.classList.add('show');
         attachClicks();
       }
@@ -542,29 +690,54 @@ document.addEventListener('DOMContentLoaded', function() {
   setup('depart', 'depart-dropdown');
   setup('arrivee', 'arrivee-dropdown');
 
-  // Pré-remplissage depuis les paramètres d'URL (ex: ?vehicule=van ou ?dest=Monaco)
+  // Pré-remplissage depuis les paramètres d'URL (ex: ?depart=Nice&arrivee=Monaco&vehicule=van&passagers=5&vol=AF7702)
   const urlParams = new URLSearchParams(window.location.search);
+  const paramDepart = urlParams.get('depart');
+  const paramArrivee = urlParams.get('arrivee');
   const paramVehicule = urlParams.get('vehicule');
   const paramDest = urlParams.get('dest');
   const paramTour = urlParams.get('tour');
+  const paramDate = urlParams.get('date');
+  const paramPass = urlParams.get('passagers');
+  const paramVol = urlParams.get('vol');
 
-  if (paramVehicule) {
-    const vehSelect = document.getElementById('vehicule');
+  const vehSelect = document.getElementById('vehicule');
+  const paxSelect = document.getElementById('passagers');
+
+  if (paramDepart) document.getElementById('depart').value = paramDepart;
+  if (paramArrivee) document.getElementById('arrivee').value = paramArrivee;
+  if (paramDate && d) d.value = paramDate;
+  if (paramVol && document.getElementById('vol')) document.getElementById('vol').value = paramVol;
+  if (paramPass && paxSelect) {
+    paxSelect.value = paramPass;
+  }
+
+  if (paramVehicule && vehSelect) {
     if (paramVehicule.toLowerCase().includes('van')) {
       vehSelect.value = "Van Prestige (Jusqu'à 7-8 passagers)";
     } else if (paramVehicule.toLowerCase().includes('berline')) {
       vehSelect.value = "Berline Executive (1-3 passagers)";
     } else if (paramVehicule.toLowerCase().includes('flotte')) {
       vehSelect.value = "Flotte Multi-Véhicules (Berlines & Vans)";
+    } else if (paramVehicule.toLowerCase().includes('tour')) {
+      vehSelect.value = "Excursion & Tour Privé";
     }
   }
-  if (paramTour) {
-    const vehSelect = document.getElementById('vehicule');
+  if (paramTour && vehSelect) {
     vehSelect.value = "Excursion & Tour Privé";
-    document.getElementById('arrivee').value = "Circuit : " + paramTour;
+    document.getElementById('arrivee').value = "Tour: " + paramTour;
   }
   if (paramDest) {
     document.getElementById('arrivee').value = paramDest;
+  }
+
+  if (paxSelect && vehSelect) {
+    paxSelect.addEventListener('change', () => {
+      const count = parseInt(paxSelect.value || '1', 10);
+      if (count >= 4 && vehSelect.value === "Berline Executive (1-3 passagers)") {
+        vehSelect.value = "Van Prestige (Jusqu'à 7-8 passagers)";
+      }
+    });
   }
 
   // Quick buttons
@@ -576,26 +749,28 @@ document.addEventListener('DOMContentLoaded', function() {
   document.getElementById('whatsapp-btn').onclick = function() {
     const dep = document.getElementById('depart').value;
     const arr = document.getElementById('arrivee').value;
-    const veh = document.getElementById('vehicule')?.value || 'Berline ou Van';
+    const veh = document.getElementById('vehicule')?.value || 'Berline / Van';
     const date = document.getElementById('date').value;
     const heure = document.getElementById('heure').value;
     const pass = document.getElementById('passagers').value;
+    const vol = document.getElementById('vol')?.value || '';
     const tel = document.getElementById('telephone').value;
     const msg = document.getElementById('message')?.value || '';
 
     if (!dep || !arr || !date || !heure || !tel) {
-      alert('Merci de remplir tous les champs.');
+      alert(tr.fillRequired);
       return;
     }
 
-    const df = new Date(date).toLocaleDateString('fr-FR');
-    let t = '🚗 RÉSERVATION VTC - ECOFUNDRIVE\n\n';
-    t += '🚘 Flotte : ' + veh + '\n';
-    t += '📍 Trajet : ' + dep + ' → ' + arr + '\n';
-    t += '📅 Date : ' + df + ' à ' + heure + '\n';
-    t += '👥 Passagers : ' + pass + '\n';
-    t += '📞 Téléphone : ' + tel + '\n';
-    if (msg) t += '💬 Précisions : ' + msg;
+    const df = new Date(date).toLocaleDateString(tr.locale);
+    let t = '🚗 ECOFUNDRIVE BOOKING\n\n';
+    t += '🚘 Vehicle: ' + veh + '\n';
+    t += '📍 Route: ' + dep + ' → ' + arr + '\n';
+    t += '📅 Date: ' + df + ' ' + heure + '\n';
+    t += '👥 Passengers: ' + pass + '\n';
+    if (vol) t += '✈️ Flight/Train: ' + vol + '\n';
+    t += '📞 Phone: ' + tel + '\n';
+    if (msg) t += '💬 Notes: ' + msg;
 
     window.dispatchEvent(new CustomEvent('ecofundrive:lead', { detail: { method: 'whatsapp' } }));
     window.open('https://wa.me/33616552811?text=' + encodeURIComponent(t), '_blank');
@@ -609,7 +784,7 @@ document.addEventListener('DOMContentLoaded', function() {
   form?.addEventListener('submit', async e => {
     e.preventDefault();
     btn.disabled = true;
-    btn.textContent = '...';
+    btn.textContent = tr.sending;
 
     try {
       const r = await fetch('/', {
@@ -620,15 +795,18 @@ document.addEventListener('DOMContentLoaded', function() {
       if (r.ok) {
         window.dispatchEvent(new CustomEvent('ecofundrive:lead', { detail: { method: 'form' } }));
         status.className = 'form-status success';
-        status.textContent = '✅ Envoyé ! Réponse sous 15 minutes.';
+        status.textContent = tr.successMsg;
         form.reset();
       } else throw new Error();
     } catch {
       status.className = 'form-status error';
-      status.textContent = '❌ Erreur - Appelez-nous ou utilisez WhatsApp.';
+      status.textContent = tr.errorMsg;
     }
     btn.disabled = false;
-    btn.textContent = 'Envoyer par email';
+    btn.textContent = tr.submitBtn;
   });
-});
+}
+
+document.addEventListener('DOMContentLoaded', initBookingContactForm);
+document.addEventListener('astro:page-load', initBookingContactForm);
 </script>

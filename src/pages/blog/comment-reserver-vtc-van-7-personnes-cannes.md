@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Réserver un VTC Van pour un Groupe à Cannes : les Étapes"
+title: "Réserver un VTC Van Groupe à Cannes : Étapes"
 excerpt: "Passagers, bagages, horaires et devis : les informations à préparer pour réserver un van avec chauffeur à Cannes."
 date: "2026-05-15"
 dateModified: "2026-12-05"

@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "French Riviera Limo & Car Service | Nice Monaco – ECOFUNDRIVE";
+const description = "First-class French Riviera limousine and car service between Nice Airport, Monaco, Cannes & luxury palaces. Bilingual chauffeurs & fixed rates 24/7.";
+const keywords = [
+  'French Riviera limousine service',
+  'Nice airport car service',
+  'Nice airport limo service',
+  'Cannes limousine rental with driver',
+  'Monaco executive car service'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "French Riviera Luxury Limousine & Car Service",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": "Nice, Cap-Ferrat, Cap d'Antibes, Cannes, Monaco, Monte-Carlo, Saint-Tropez",
+      "description": description
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What makes ECOFUNDRIVE's Riviera car service different from taxis or rideshares?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Guaranteed flat pricing booked upfront, recent unmarked Mercedes E-Class sedans and 8-seater V-Class vans, fluent English-speaking chauffeurs in dark suits, terminal name-board meet & greet, and 60 minutes free airport waiting."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang="en"
+  currentPage="en-limo-car-service"
+  canonical="/en/french-riviera-limousine-car-service"
+  keywords={keywords}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Services", url: "/en/services" },
+    { name: "Limousine & Car Service", url: "/en/french-riviera-limousine-car-service" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="French Riviera Limousine &amp; Car Service"
+    subtitle="Discreet palace-standard chauffeur car service across Nice Airport (NCE), Grand-Hôtel du Cap-Ferrat, Hôtel du Cap-Eden-Roc, Hôtel de Paris Monte-Carlo &amp; Cannes."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="CAR SERVICE • LIMOUSINE • PALACES • 24/7 DISPATCH"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="International Black-Car Excellence on the Côte d'Azur"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes E-Class limousine car service French Riviera palaces"
+      imageSide="right"
+      ctaText="Reserve Car Service"
+      ctaLink="/en/booking#formulaire"
+    >
+      <p>
+        Designed for international business executives, diplomatic guests, and American/UK travelers accustomed to top-tier <strong>limousine and black-car service</strong>, ECOFUNDRIVE delivers effortless door-to-door mobility along the Mediterranean coast.
+      </p>
+      <ul>
+        <li><strong>Nice Airport &amp; FBO Arrivals:</strong> Personal Meet &amp; Greet inside Terminals 1 &amp; 2 or private aviation aprons (fixed rate €45 Nice, €75 Cannes, €85 Monaco).</li>
+        <li><strong>Palace &amp; Resort Specialist:</strong> Direct knowledge of concierge check-in lanes at Cap-Ferrat, Cap-Eden-Roc, Carlton, Martinez, Hôtel de Paris, and Byblos.</li>
+        <li><strong>Executive Fleet Choice:</strong> Unmarked Mercedes E-Class Executive sedans (1–3 pax) and long-wheelbase Mercedes V-Class vans (up to 8 pax).</li>
+      </ul>
+      <p style="margin-top:1rem;">
+        <a href="/en/rates" style="color:#855b0c; font-weight:700;">→ View Transparent Flat Rates</a> • <a href="/en/fleet" style="color:#855b0c; font-weight:700;">→ Inspect Mercedes Fleet</a>
+      </p>
+    </SectionImageText>
+  </main>
+</BaseLayout>

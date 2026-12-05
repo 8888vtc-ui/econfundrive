@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Transfert Aéroport Nice en Famille : Préparer votre Trajet"
+title: "Transfert Aéroport Nice en Famille : Guide"
 excerpt: "Passagers, bagages et sièges enfants : les informations à préparer pour demander un transfert familial depuis l’aéroport de Nice."
 date: "2026-05-16"
 dateModified: "2026-12-05"
 category: "Famille"
-image: "/assets/img/fun-buzz/espace.jpg"
+image: "/assets/img/fleet/van-mercedes-classe-v.webp"
 readingTime: 4
 tags: ["transfert aéroport Nice famille", "VTC famille Nice", "van famille aéroport Nice", "siège enfant VTC Nice"]
 ---

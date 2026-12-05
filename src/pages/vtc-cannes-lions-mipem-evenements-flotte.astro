@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "Flotte VTC Cannes Lions, MIPIM & Congrès | ECOFUNDRIVE";
+const description = "Location de flotte Berlines et Vans avec chauffeur pour Cannes Lions, MIPIM et congrès au Palais des Festivals. Coordination multi-véhicules 24/7.";
+const keywords = [
+  "flotte VTC Cannes Lions chauffeur",
+  "location plusieurs VTC MIPIM Cannes",
+  "chauffeur à la journée Palais des Festivals",
+  "transport délégation entreprise congrès Cannes",
+  "VTC ILTM Tax Free TFWA Cannes"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Flotte VTC Multi-Véhicules pour Congrès & Événements à Cannes",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": "Cannes, Palais des Festivals, La Croisette, Juan-les-Pins, Nice Airport"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Peut-on réserver simultanément plusieurs Berlines et Vans pour les Cannes Lions ou le MIPIM ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. ECOFUNDRIVE coordonne des flottes multi-véhicules associant Berlines Mercedes Classe E pour vos dirigeants et Vans Mercedes Classe V pour vos équipes, avec un interlocuteur unique et une facturation entreprise centralisée."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vos chauffeurs accèdent-ils aux zones proches du Palais des Festivals ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nos chauffeurs connaissent parfaitement les points de dépose autorisés, les boucles de déviation et les horaires de fermeture des axes de la Croisette durant le MIPIM, les Cannes Lions, le TFWA et le Festival de Cannes."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/vtc-cannes-lions-mipem-evenements-flotte"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Flotte Congrès Cannes", url: "/vtc-cannes-lions-mipem-evenements-flotte" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Flotte VTC Congrès : Cannes Lions, MIPIM & Événements"
+    subtitle="Déploiement simultané de Berlines Mercedes Classe E et Vans Classe V avec chauffeurs bilingues dédiés pour vos équipes et VIPs à Cannes."
+    backgroundImage="/assets/img/destinations/cannes-palais-festivals.webp"
+    badge="CANNES LIONS • MIPIM • TFWA • ILTM • FESTIVAL"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Logistique Corporate Multi-Véhicules</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Un Seul Partenaire pour Toute Votre Délégation</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Pendant le <strong>MIPIM</strong>, les <strong>Cannes Lions</strong>, le <strong>TFWA</strong>, l'<strong>ILTM</strong> ou le <strong>Festival de Cannes</strong>, les taxis sont saturés dès 8h du matin. Réservez votre parc dédié à la journée ou à la semaine (transferts Nice NCE ↔ Cannes + mises à disposition continues Croisette, villas et plages privées).
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/cannes-lions-mipim-corporate-fleet-chauffeur" style="color:#ffffff; text-decoration:underline;">Cannes Lions & MIPIM Chauffeur Fleet Hire</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Coordination Sur-Mesure & Facturation Entreprise"
+      image="/assets/img/hero/fleet-hero.webp"
+      alt="Flotte VTC Berline et Van pour congrès Cannes Lions et MIPIM"
+      imageSide="right"
+      ctaText="Demander un Devis Flotte"
+      ctaLink="/contact?vehicule=flotte#formulaire"
+    >
+      <ul>
+        <li><strong>Flotte mixte adaptée :</strong> Berlines Classe E pour les C-Level / intervenants, Vans Classe V pour vos équipes agences et invités.</li>
+        <li><strong>Rotation Aéroport Nice ↔ Cannes :</strong> Prise en charge échelonnée des arrivées avec suivi des vols et accueil pancarte au nom de votre entreprise.</li>
+        <li><strong>Facturation consolidée :</strong> Une facture mensuelle unique avec TVA détaillée et récapitulatif complet par passager.</li>
+      </ul>
+      <p style="margin-top:1rem;">
+        Découvrez également notre <a href="/partenaires-conciergerie">Espace Agences & Partenaires</a> et notre page dédiée <a href="/vtc-mipim-cannes">VTC MIPIM Cannes</a>.
+      </p>
+    </SectionImageText>
+  </main>
+</BaseLayout>

@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Monaco Yacht Show Car Service & Heliport | ECOFUNDRIVE";
+const description = "Executive chauffeur & car service for Monaco Yacht Show, Cannes Yachting Festival, Port Hercule superyachts and Monaco Heliport VIP transfers 24/7.";
+const keywords = [
+  'Monaco Yacht Show car service',
+  'Monaco Heliport Fontvieille chauffeur',
+  'Cannes Yachting Festival transfer',
+  'Port Hercule superyacht VIP driver',
+  'Monaco Yacht Club limousine service'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Monaco Yacht Show & Heliport VIP Chauffeur Service",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Monaco", "Port Hercule", "Monaco Heliport", "Cannes Port Canto", "Antibes Port Vauban"],
+      "description": description
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you provide direct pickups from Monaco Heliport in Fontvieille?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Your chauffeur awaits directly outside the Monaco Heliport arrivals exit to escort Principals, brokers, and yacht guests to Port Hercule berths, Monte-Carlo palaces, or Cap-Ferrat villas."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang="en"
+  currentPage="en-monaco-yacht-show"
+  canonical="/en/monaco-yacht-show-car-service-heliport"
+  keywords={keywords}
+  heroImage="/assets/img/destinations/destination-monaco.webp"
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Fleet", url: "/en/fleet" },
+    { name: "Monaco Yacht Show & Heliport", url: "/en/monaco-yacht-show-car-service-heliport" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Monaco Yacht Show &amp; Heliport Car Service"
+    subtitle="Dedicated Mercedes E-Class sedans and V-Class vans for Monaco Yacht Show, Cannes Yachting Festival, Port Hercule berths &amp; Fontvieille Heliport transfers."
+    backgroundImage="/assets/img/destinations/destination-monaco.webp"
+    badge="PORT HERCULE • MONACO HELIPORT • CANNES YACHTING"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Precision Logistics for Brokers, Owners &amp; Superyacht Crew"
+      image="/assets/img/hero/fleet-hero.webp"
+      alt="Luxury Mercedes chauffeur fleet Monaco Yacht Show and Heliport"
+      imageSide="right"
+      ctaText="Book Yacht Show Fleet"
+      ctaLink="/en/booking?vehicule=flotte#formulaire"
+    >
+      <p>
+        Navigating Monaco during the <strong>Monaco Yacht Show</strong> or Cannes during the <strong>Cannes Yachting Festival</strong> requires seasoned local chauffeurs who know quay access protocols, private terminal timings, and discrete drop-off bays.
+      </p>
+      <ul>
+        <li><strong>Monaco Heliport (Fontvieille):</strong> Seamless transfers synchronized with Monacair &amp; Blade helicopter flights from Nice Airport.</li>
+        <li><strong>Hourly Standby for Brokers &amp; Owners:</strong> Continuous disposal between Quai Antoine 1er, Yacht Club de Monaco, Hôtel de Paris, and Nice FBOs.</li>
+        <li><strong>Port Vauban &amp; Port Hercule Support:</strong> 8-seater V-Class vans ready for yacht guest shuttles, crew rotations, and urgent provisions.</li>
+      </ul>
+      <p style="margin-top:1rem;">
+        <a href="/en/private-jet-fbo-chauffeur-nice-cannes" style="color:#855b0c; font-weight:700;">→ Private Jet FBO Transfers</a> • <a href="/en/hourly-chauffeur-service-french-riviera" style="color:#855b0c; font-weight:700;">→ Hourly Standby &amp; Roadshows</a>
+      </p>
+    </SectionImageText>
+  </main>
+</BaseLayout>

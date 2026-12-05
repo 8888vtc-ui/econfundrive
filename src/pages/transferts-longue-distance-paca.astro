@@ -1,52 +1,137 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
 
-const title = "Transferts Longue Distance Paca | ECOFUNDRIVE";
-const description = "Service VTC sur la Côte d'Azur. Chauffeur privé professionnel pour vos déplacements. Service ECOFUNDRIVE professionnel 24h/24. Véhicules premium, chauffeurs ...";
+const title = "VTC Longue Distance PACA, France & Europe | ECOFUNDRIVE";
+const description = "VTC longue distance depuis Nice & Monaco vers Aix, Marseille, Lyon, Genève, Milan, Turin et stations de ski. Tarif fixe péages inclus en Berline ou Van.";
 const keywords = [
-  'VTC',
-  'chauffeur privé',
-  "Côte d\'Azur",
-  "VTC Côte d'Azur",
-  'transport premium'
+  "VTC longue distance France PACA",
+  "chauffeur privé Nice Milan Sanremo Turin",
+  "VTC Nice Aix-en-Provence Marseille Lyon Genève",
+  "alternative TGV avion chauffeur privé inter-villes",
+  "transfert VTC Courchevel Isola 2000 Auron",
+  "prix fixe VTC longue distance péages inclus"
 ];
+
+const intercityRoutes = [
+  { route: "Nice / Aéroport ↔ Aix-en-Provence & Marseille", dist: "~175-200 km (2h00)", berline: "380 €", van: "480 €" },
+  { route: "Nice / Aéroport ↔ Avignon & Luberon", dist: "~245 km (2h45)", berline: "490 €", van: "610 €" },
+  { route: "Nice / Aéroport ↔ Sanremo / Imperia (Italie)", dist: "~55 km (55 min)", berline: "150 €", van: "195 €" },
+  { route: "Nice / Aéroport ↔ Isola 2000 / Auron (Ski)", dist: "~95 km (1h45)", berline: "240 €", van: "320 €" },
+  { route: "Nice / Aéroport ↔ Gênes / Portofino (Italie)", dist: "~205 km (2h30)", berline: "460 €", van: "580 €" },
+  { route: "Nice / Monaco ↔ Turin (Italie)", dist: "~285 km (3h15)", berline: "650 €", van: "820 €" },
+  { route: "Nice / Monaco ↔ Milan & Aéroport Malpensa", dist: "~320 km (3h30)", berline: "750 €", van: "900 €" },
+  { route: "Nice / Monaco ↔ Lyon (Centre / Part-Dieu)", dist: "~470 km (4h30)", berline: "950 €", van: "1 200 €" },
+  { route: "Nice / Monaco ↔ Genève (Suisse)", dist: "~545 km (5h30)", berline: "1 050 €", van: "1 350 €" },
+  { route: "Nice / Monaco ↔ Courchevel / Megève (Alpes)", dist: "~400 km (4h15+)", berline: "Dès 1 350 €", van: "Dès 1 650 €" }
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transferts VTC Longue Distance PACA, Italie & Alpes",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["PACA", "Provence", "Italie du Nord", "Suisse", "Stations de Ski Alpes du Sud"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quelles destinations longue distance desservez-vous depuis Nice ou Monaco ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nous assurons des liaisons porte-à-porte vers Aix-en-Provence, Marseille, Avignon, le Luberon, Milan, Gênes, Sanremo, Portofino, Turin, Genève, Lyon et les stations de ski (Isola 2000, Auron, Courchevel)."
+          }
+        }
+      ]
+    }
+  ]
+};
 ---
 
-<BaseLayout title={title} description={description} currentPage="transferts-longue-distance-paca"
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="transferts-longue-distance-paca"
   canonical="/transferts-longue-distance-paca"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Longue Distance PACA", url: "/transferts-longue-distance-paca" }
+  ]}
+  schema={schema}
 >
-  <main class="page-content">
-    <div class="container">
-      <h1>{title}</h1>
-      <p>{description}</p>
-      <section>
-        <h2>Réservation</h2>
-        <p>Pour réserver votre chauffeur privé VTC :</p>
-        <div class="contact-buttons">
-          <a href="tel:+33616552811" class="btn btn-primary">06 16 55 28 11</a>
-          <a href="https://wa.me/33616552811" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </section>
-    </div>
-  
-    <section class="mb-xl">
-      <h2>Pourquoi choisir ECOFUNDRIVE ?</h2>
-      <p>ECOFUNDRIVE est votre partenaire de confiance pour tous vos déplacements sur la Côte d'Azur. Avec des années d'expérience, nous offrons un service premium, ponctuel et professionnel. Nos chauffeurs experts connaissent parfaitement la région et vous garantissent un voyage confortable et sans stress.</p>
-      <p>Que vous ayez besoin d'un transfert aéroport, d'un service business ou d'une mise à disposition pour vos visites touristiques, ECOFUNDRIVE répond à tous vos besoins de transport avec excellence.</p>
-      <a href="/services" class="btn-primary">Découvrir nos services</a>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Pages connexes</h2>
-      <p>Découvrez nos autres services : <a href="/services">services</a> | <a href="/vtc-nice">vtc-nice</a> | <a href="/contact">contact</a></p>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Nos services sur la Côte d'Azur</h2>
-      <p>ECOFUNDRIVE propose une gamme complète de services VTC pour répondre à tous vos besoins de transport. Découvrez nos solutions adaptées à chaque situation.</p>
-      <a href="/services" class="btn-primary">Voir tous nos services</a>
+  <PageHero
+    title="Transferts VTC Longue Distance PACA & Europe"
+    subtitle="Voyagez de porte à porte entre la Côte d'Azur, la Provence, l'Italie du Nord, la Suisse et les stations alpines sans correspondance ni attente."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="PACA • PROVENCE • ITALIE • ALPES • TARIF FORFAITAIRE"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="L'Alternative Premium à l'Avion et au Train"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Berline Mercedes Classe E VTC longue distance Côte d'Azur Provence Italie"
+      imageSide="right"
+      ctaText="Demander un Devis Forfaitaire"
+      ctaLink="/contact?vehicule=berline#formulaire"
+    >
+      <p>
+        Pour vos trajets interrégionaux ou transfrontaliers, la flotte <strong>ECOFUNDRIVE</strong> (Berlines Mercedes Classe E et Vans Classe V) vous offre un bureau mobile silencieux ou un salon familial tout confort.
+      </p>
+      <ul>
+        <li><strong>Provence & PACA :</strong> Aix-en-Provence, Marseille, Avignon, Saint-Rémy-de-Provence, Gordes, Cassis, Toulon.</li>
+        <li><strong>Italie du Nord :</strong> Sanremo, Ventimiglia, Portofino, Gênes, Turin, Milan Malpensa / Centre, Lac de Côme.</li>
+        <li><strong>Alpes & Suisse :</strong> Isola 2000, Auron, Valberg, Courchevel, Megève, Genève.</li>
+      </ul>
+      <p style="margin-top:1rem;">
+        Consultez aussi notre <a href="/guide-vtc-longue-distance">guide complet longue distance</a>, notre page dédiée <a href="/vtc-stations-ski-isola-2000-auron-nice">transferts ski depuis Nice</a> et nos <a href="/tarifs">forfaits VTC</a>.
+      </p>
+    </SectionImageText>
+
+    <!-- TABLEAU NATIONAL & TRANSFRONTALIER -->
+    <section class="container py-xl">
+      <div class="section-title-wrap">
+        <span class="section-kicker">Liaisons Inter-Villes &amp; Transfrontalières</span>
+        <h2 class="section-main-heading">Tarifs Forfaitaires VTC Longue Distance</h2>
+        <p class="section-main-subtitle">
+          Prix fixe par véhicule (jusqu'à 3 passagers en Mercedes Classe E ou 8 passagers en Classe V) — péages, carburant, bagages et pauses sur route inclus.
+        </p>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#ffffff;">
+            <tr>
+              <th style="padding:1rem 1.25rem; text-align:left;">Liaison Inter-Villes</th>
+              <th style="padding:1rem; text-align:center;">Distance / Durée</th>
+              <th style="padding:1rem; text-align:center;">Berline (1-3p)</th>
+              <th style="padding:1rem; text-align:center;">Van Classe V (1-8p)</th>
+              <th style="padding:1rem 1.25rem; text-align:right;">Devis Direct</th>
+            </tr>
+          </thead>
+          <tbody>
+            {intercityRoutes.map((r, idx) => (
+              <tr style={`border-bottom:1px solid #e2e8f0; ${idx % 2 === 1 ? 'background:#f8fafc;' : ''}`}>
+                <td style="padding:1rem 1.25rem; font-weight:700; color:#0b0d17;">{r.route}</td>
+                <td style="padding:1rem; text-align:center; color:#475569;">{r.dist}</td>
+                <td style="padding:1rem; text-align:center; font-weight:700; color:#855b0c;">{r.berline}</td>
+                <td style="padding:1rem; text-align:center; font-weight:700; color:#0b0d17;">{r.van}</td>
+                <td style="padding:1rem 1.25rem; text-align:right; white-space:nowrap;">
+                  <a href={`https://wa.me/33616552811?text=${encodeURIComponent(`Bonjour ECOFUNDRIVE, je souhaite réserver le trajet longue distance : ${r.route}.`)}`} target="_blank" rel="noopener noreferrer" style="background:#0b0d17; color:#e5c05b; padding:0.45rem 0.9rem; border-radius:8px; font-size:0.82rem; font-weight:700; text-decoration:none; border:1px solid rgba(229,192,91,0.45);">WhatsApp →</a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </section>
   </main>
 </BaseLayout>
-
-

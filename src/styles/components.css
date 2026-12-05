@@ -630,7 +630,7 @@ img {
   border-radius: 20px;
   padding: 2rem;
   box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5), 0 0 35px rgba(229, 192, 91, 0.12);
-  max-width: 1050px;
+  max-width: 1120px;
   margin: 0 auto;
   text-align: left;
 }
@@ -660,12 +660,18 @@ img {
 
 .widget-form-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr) 1.2fr 1fr;
-  gap: 1rem;
+  grid-template-columns: 1.35fr 1.35fr 0.95fr 0.78fr 1.25fr auto;
+  gap: 0.85rem;
   align-items: flex-end;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1080px) {
+  .widget-form-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
   .widget-form-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -675,6 +681,123 @@ img {
   .widget-form-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.hero-estimate-box {
+  margin-top: 1rem;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, rgba(229, 192, 91, 0.12), rgba(11, 13, 23, 0.92));
+  border: 1px solid rgba(229, 192, 91, 0.45);
+  border-radius: 14px;
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  animation: fadeSlideIn 0.25s ease-out;
+}
+
+.hero-estimate-box.is-visible {
+  display: flex;
+}
+
+.hero-estimate-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.hero-estimate-route {
+  font-size: 0.88rem;
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.hero-estimate-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.hero-estimate-price {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #e5c05b;
+  letter-spacing: -0.02em;
+}
+
+.hero-estimate-meta {
+  font-size: 0.82rem;
+  color: #cbd5e1;
+}
+
+.hero-estimate-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.hero-vol-inline {
+  width: 155px;
+  padding: 0.6rem 0.75rem;
+  background: #0b0d17;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 0.82rem;
+}
+
+.hero-vol-inline:focus {
+  outline: none;
+  border-color: #e5c05b;
+}
+
+.hero-estimate-btn-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1rem;
+  border-radius: 9px;
+  background: #16a34a;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.86rem;
+  text-decoration: none;
+  transition: transform 0.2s, background 0.2s;
+  white-space: nowrap;
+}
+
+.hero-estimate-btn-wa:hover {
+  background: #15803d;
+  transform: translateY(-1px);
+}
+
+.hero-estimate-btn-online {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1rem;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #e5c05b 0%, #c5a059 100%);
+  color: #0b0d17;
+  font-weight: 800;
+  font-size: 0.86rem;
+  text-decoration: none;
+  transition: transform 0.2s;
+  white-space: nowrap;
+}
+
+.hero-estimate-btn-online:hover {
+  transform: translateY(-1px);
+}
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .widget-field {
@@ -1370,4 +1493,127 @@ img {
   border-color: #f4d375;
   color: #ffffff;
   transform: translateY(-2px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  color: #ffffff !important;
+  font-weight: 600;
+  padding: 0.85rem 1.85rem;
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: all 0.25s ease;
+  font-size: 0.95rem;
+}
+
+.btn-outline:hover {
+  background: rgba(229, 192, 91, 0.18);
+  border-color: #e5c05b;
+  color: #fef7dc !important;
+  transform: translateY(-2px);
+}
+
+/* --- HERO DES PAGES INTERNES (.services-hero) --- */
+.services-hero {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 5rem 1rem;
+  background: #0b0d17;
+  text-align: center;
+}
+
+.services-hero .hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+.services-hero .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 13, 23, 0.72) 0%, rgba(11, 13, 23, 0.85) 100%);
+  z-index: 1;
+}
+
+.services-hero .hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  margin: 0 auto;
+  color: #ffffff;
+}
+
+.services-hero .hero-subtitle {
+  display: inline-block;
+  padding: 0.4rem 1.1rem;
+  border-radius: 50px;
+  border: 1px solid rgba(229, 192, 91, 0.5);
+  background: rgba(229, 192, 91, 0.12);
+  color: #e5c05b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.services-hero h1 {
+  color: #ffffff;
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  margin-bottom: 1rem;
+  line-height: 1.15;
+}
+
+.services-hero .lead {
+  color: #e2e8f0;
+  font-size: 1.1rem;
+  line-height: 1.65;
+  max-width: 680px;
+  margin: 0 auto 2rem;
+}
+
+.services-hero .hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* --- FIL D'ARIANE (BREADCRUMBS) --- */
+.breadcrumbs {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.85rem;
+  color: #64748b;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.breadcrumbs a {
+  color: #475569;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.breadcrumbs a:hover {
+  color: #c5a059;
+}
+
+.breadcrumb-separator {
+  color: #94a3b8;
 }

@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContactForm from '../../components/ContactForm.astro';
+
+const title = "Private Chauffeur Rates Nice & Monaco | ECOFUNDRIVE";
+const description = "Transparent fixed rates for Nice Airport transfers, Monaco, Cannes & St-Tropez. Instant booking in Mercedes E-Class sedan or V-Class van 24/7.";
+const keywords = [
+  'private chauffeur rates Nice airport',
+  'taxi alternative Nice to Monaco price',
+  'Mercedes V-Class van cost Cannes',
+  'fixed fare transfer French Riviera',
+  'hourly chauffeur price Monaco Nice'
+];
+
+const transfers = [
+  { route: "Nice Airport (NCE) ↔ Nice City Centre", berline: "€45", van: "€65", time: "15-20 min" },
+  { route: "Nice Airport (NCE) ↔ Monaco / Monte-Carlo", berline: "€85", van: "€120", time: "30-40 min" },
+  { route: "Nice Airport (NCE) ↔ Cannes (Croisette / Palais)", berline: "€75", van: "€110", time: "30-40 min" },
+  { route: "Nice Airport (NCE) ↔ Antibes / Juan-les-Pins", berline: "€55", van: "€85", time: "20-30 min" },
+  { route: "Nice Airport (NCE) ↔ Saint-Tropez / Ramatuelle", berline: "€280", van: "€380", time: "90-120 min" },
+  { route: "Nice City Centre ↔ Monaco", berline: "€65", van: "€95", time: "25-35 min" },
+  { route: "Nice City Centre ↔ Cannes", berline: "€70", van: "€105", time: "35-45 min" },
+  { route: "Monaco ↔ Cannes", berline: "€130", van: "€180", time: "50-60 min" },
+  { route: "Cannes ↔ Saint-Tropez", berline: "€220", van: "€310", time: "75-90 min" }
+];
+
+const breadcrumbItems = [
+  { name: "Home", url: "/en/" },
+  { name: "Rates & Quotes", url: "/en/rates" }
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Fixed Private Chauffeur Rates Nice Airport & French Riviera",
+  "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+  "areaServed": "French Riviera, Nice Airport, Monaco, Cannes, Antibes, Saint-Tropez",
+  "description": description
+};
+---
+
+<BaseLayout 
+  title={title}
+  description={description}
+  keywords={keywords}
+  lang="en"
+  currentPage="en-rates"
+  canonical="/en/rates"
+  breadcrumbItems={breadcrumbItems}
+  schema={schema}
+>
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="tarifs-hero" style="background: linear-gradient(135deg, #0b0d17 0%, #151a2d 100%); padding: 4rem 1rem; color: #ffffff; text-align: center;">
+      <div class="container">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; font-size:0.85rem;">Complete Transparency • Zero Surge Pricing</span>
+        <h1 style="color:#ffffff; margin-top:0.5rem;">Chauffeur Rates &amp; Instant Quotes</h1>
+        <p class="lead" style="color:#cbd5e1;">Guaranteed flat rates confirmed upfront • Tolls, VAT, flight tracking &amp; luggage included</p>
+      </div>
+    </section>
+
+    <!-- Fixed Transfer Table -->
+    <section class="container py-xl">
+      <div class="section-title-wrap">
+        <h2 class="section-main-heading">Nice Airport &amp; City Flat-Rate Transfers</h2>
+        <p class="section-main-subtitle">
+          All-inclusive pricing covering highway tolls, fuel, airport parking, and name-sign Meet &amp; Greet.
+        </p>
+      </div>
+      
+      <div class="tarifs-table-wrapper" style="overflow-x:auto;">
+        <table class="tarifs-table" style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#ffffff;">
+            <tr>
+              <th style="padding:1rem 1.25rem; text-align:left;">Main Route</th>
+              <th style="padding:1rem 1rem; text-align:center;">E-Class Sedan (1-3 pax)</th>
+              <th style="padding:1rem 1rem; text-align:center;">V-Class Van (Up to 8 pax)</th>
+              <th style="padding:1rem 1rem; text-align:center;">Drive Time</th>
+              <th style="padding:1rem 1.25rem; text-align:right;">Instant Book</th>
+            </tr>
+          </thead>
+          <tbody>
+            {transfers.map((t, idx) => (
+              <tr style={`border-bottom:1px solid #e2e8f0; ${idx % 2 === 1 ? 'background:#f8fafc;' : ''}`}>
+                <td style="padding:1rem 1.25rem; font-weight:600; color:#0b0d17;">{t.route}</td>
+                <td class="price" style="padding:1rem 1rem; text-align:center; font-weight:700; color:#855b0c;">{t.berline}</td>
+                <td class="price" style="padding:1rem 1rem; text-align:center; font-weight:700; color:#0b0d17;">{t.van}</td>
+                <td class="time" style="padding:1rem 1rem; text-align:center; color:#475569;">{t.time}</td>
+                <td style="padding:1rem 1.25rem; text-align:right; white-space:nowrap;">
+                  <a
+                    href={`https://wa.me/33616552811?text=${encodeURIComponent(`Hello ECOFUNDRIVE, I would like to book ${t.route} (${t.berline} Sedan / ${t.van} Van).`)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style="display:inline-block; background:#0b0d17; color:#e5c05b; padding:0.45rem 0.9rem; border-radius:8px; font-size:0.82rem; font-weight:700; text-decoration:none; border:1px solid rgba(229,192,91,0.45);"
+                  >
+                    WhatsApp →
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="notes mt-lg" style="margin-top:2rem; background:#f8fafc; padding:1.5rem; border-radius:12px; border-left:4px solid #e5c05b;">
+        <p><strong>Every ECOFUNDRIVE transfer automatically includes:</strong></p>
+        <ul style="list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.75rem; margin-top:0.75rem;">
+          <li>✅ Fixed upfront price — zero traffic meter surprises</li>
+          <li>✅ Complimentary luggage handling (up to 8 bags in V-Class)</li>
+          <li>✅ 60 min free airport wait time with live flight tracking</li>
+          <li>✅ Child &amp; baby seats fitted free on request</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Hourly Disposal Packages -->
+    <section class="container py-xl">
+      <div class="section-title-wrap">
+        <h2 class="section-main-heading">Hourly Disposal &amp; Private Tour Packages</h2>
+        <p class="section-main-subtitle">
+          A dedicated English-speaking chauffeur on standby for shopping, diplomatic meetings, or bespoke coastal tours.
+        </p>
+      </div>
+
+      <div class="grid-3-cols">
+        <div class="tarif-card" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:16px; padding:2.5rem 1.5rem; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.05);">
+          <h3>Half-Day Charter (4h)</h3>
+          <p class="price-big" style="font-size:2.5rem; font-weight:800; color:#855b0c; margin:1rem 0;">From €280</p>
+          <p style="color:#475569; margin-bottom:1.5rem;">Ideal for executive meetings in Monaco or an Èze &amp; Cap-Ferrat morning tour.</p>
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            <a href="https://wa.me/33616552811?text=Hello%20ECOFUNDRIVE%2C%20I%20would%20like%20to%20book%20a%204-hour%20chauffeur%20disposal." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp 4h Charter</a>
+            <a href="/en/booking?tour=Half-Day-4h-Charter#formulaire" style="font-size:0.85rem; color:#475569; font-weight:600; text-decoration:underline;">Or book online</a>
+          </div>
+        </div>
+
+        <div class="tarif-card featured" style="background:#0b0d17; color:#ffffff; border:2px solid #e5c05b; border-radius:16px; padding:2.5rem 1.5rem; text-align:center; box-shadow:0 15px 40px rgba(0,0,0,0.2); position:relative;">
+          <span style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:#e5c05b; color:#0b0d17; font-weight:800; font-size:0.75rem; padding:4px 14px; border-radius:50px; text-transform:uppercase;">Most Requested</span>
+          <h3 style="color:#ffffff;">Full-Day Chauffeur (8h)</h3>
+          <p class="price-big" style="font-size:2.5rem; font-weight:800; color:#f4d375; margin:1rem 0;">From €550</p>
+          <p style="color:#cbd5e1; margin-bottom:1.5rem;">Complete French Riviera sightseeing, Provence vineyards, or Cannes festival days.</p>
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            <a href="https://wa.me/33616552811?text=Hello%20ECOFUNDRIVE%2C%20I%20would%20like%20to%20book%20an%208-hour%20full-day%20chauffeur." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp 8h Full Day</a>
+            <a href="/en/booking?tour=Full-Day-8h-Charter#formulaire" style="font-size:0.85rem; color:#e5c05b; font-weight:600; text-decoration:underline;">Or book online</a>
+          </div>
+        </div>
+
+        <div class="tarif-card" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:16px; padding:2.5rem 1.5rem; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.05);">
+          <h3>Custom Multi-Vehicle Fleet</h3>
+          <p class="price-big" style="font-size:2.5rem; font-weight:800; color:#0b0d17; margin:1rem 0;">Custom Quote</p>
+          <p style="color:#475569; margin-bottom:1.5rem;">Synchronized E-Class sedans &amp; V-Class vans for weddings, summits &amp; yacht delegations.</p>
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            <a href="https://wa.me/33616552811?text=Hello%20ECOFUNDRIVE%2C%20we%20need%20a%20custom%20multi-vehicle%20quote." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp Fleet Quote</a>
+            <a href="/en/booking?vehicule=flotte#formulaire" style="font-size:0.85rem; color:#475569; font-weight:600; text-decoration:underline;">Or book online</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instant Quote Form -->
+    <section class="container py-xl" id="quote">
+      <div class="section-title-wrap">
+        <h2 class="section-main-heading">Request an Instant Tailored Quote</h2>
+        <p class="section-main-subtitle">English-speaking dispatch replies within 15 minutes via WhatsApp or email.</p>
+      </div>
+      <div style="max-width:750px; margin:0 auto;">
+        <ContactForm lang="en" />
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>

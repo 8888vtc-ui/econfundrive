@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "Mise à Disposition Chauffeur Privé & Roadshow | ECOFUNDRIVE";
+const description = "Chauffeur privé à l'heure ou journée (4h/8h) sur la Côte d'Azur : roadshows business Monaco, shopping Cannes & soirées VIP en Mercedes Classe E ou V.";
+const keywords = [
+  'mise à disposition chauffeur privé Côte d\'Azur',
+  'chauffeur privé à l\'heure Nice Monaco Cannes',
+  'roadshow corporate VTC Sophia Antipolis',
+  'chauffeur journée shopping Monte-Carlo Croisette',
+  'location voiture avec chauffeur privé journée'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Mise à disposition Chauffeur Privé à l'heure & Roadshows",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": "Nice, Monaco, Monte-Carlo, Cannes, Antibes, Sophia-Antipolis, Saint-Tropez",
+      "description": description
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment fonctionne la mise à disposition d'un chauffeur à l'heure ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Votre chauffeur privé et votre véhicule Mercedes restent exclusivement réservés pour vous pendant 4h, 8h ou plusieurs jours. Votre véhicule vous attend à chaque étape sans contrainte de stationnement ni de délais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel est le tarif d'une mise à disposition sur la Côte d'Azur ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les forfaits débutent dès 280 € pour une demi-journée (4h) et 550 € pour une journée complète (8h), kilométrage inclus selon l'itinéraire convenu."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="mise-a-disposition-chauffeur-cote-azur"
+  canonical="/mise-a-disposition-chauffeur-cote-azur"
+  keywords={keywords}
+  heroImage="/assets/img/hero/hero-business.webp"
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Mise à Disposition & Roadshow", url: "/mise-a-disposition-chauffeur-cote-azur" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Mise à Disposition &amp; Roadshows Business"
+    subtitle="Un chauffeur dédié en costume et votre Mercedes Classe E ou Classe V à votre disposition à l'heure, à la demi-journée (4h) ou à la journée complète (8h+)."
+    backgroundImage="/assets/img/hero/hero-business.webp"
+    badge="CHAUFFEUR À L'HEURE • ROADSHOWS • SHOPPING & GALAS"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Liberté Totale entre Nice, Monaco, Cannes &amp; Saint-Tropez"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes Classe E mise à disposition chauffeur privé Côte d'Azur"
+      imageSide="right"
+      ctaText="Réserver une Mise à Disposition"
+      ctaLink="/contact?tour=Mise-a-Disposition-4h#formulaire"
+    >
+      <p>
+        Contrairement à un transfert point-à-point, la <strong>mise à disposition horaire (As-Directed)</strong> vous garantit un véhicule stationné à proximité immédiate pendant tous vos rendez-vous, déjeuners d'affaires ou sessions shopping.
+      </p>
+      <ul>
+        <li><strong>Roadshows dirigeants &amp; financiers :</strong> enchaînement millimétré entre Aéroport de Nice, Sophia-Antipolis et Monaco Fontvieille.</li>
+        <li><strong>Shopping &amp; Art de vivre :</strong> dépose devant les boutiques du Carré d'Or Monte-Carlo ou de la Croisette avec conservation sécurisée de vos achats à bord.</li>
+        <li><strong>Soirées privées &amp; galas :</strong> attente dédiée devant votre restaurant étoilé ou gala, retour serein à toute heure de la nuit.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl">
+      <div class="section-title-wrap">
+        <h2 class="section-main-heading">Forfaits Mise à Disposition 24/7</h2>
+        <p class="section-main-subtitle">Kilométrage confort inclus • Carburant, péages et attente continue compris</p>
+      </div>
+      <div class="grid-3-cols">
+        <div class="tarif-card" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:16px; padding:2rem 1.5rem; text-align:center;">
+          <h3>Demi-Journée (4h)</h3>
+          <p style="font-size:2.2rem; font-weight:800; color:#855b0c; margin:1rem 0;">Dès 280 €</p>
+          <p style="color:#475569; margin-bottom:1.25rem;">Idéal pour 2 à 3 rendez-vous d'affaires, un déjeuner à Monaco ou une matinée shopping.</p>
+          <a href="https://wa.me/33616552811?text=Bonjour%20ECOFUNDRIVE%2C%20je%20souhaite%20r%C3%A9server%20une%20mise%20%C3%A0%20disposition%204h." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp Forfait 4h</a>
+        </div>
+        <div class="tarif-card" style="background:#0b0d17; color:#ffffff; border:2px solid #e5c05b; border-radius:16px; padding:2rem 1.5rem; text-align:center;">
+          <h3 style="color:#ffffff;">Journée Complète (8h)</h3>
+          <p style="font-size:2.2rem; font-weight:800; color:#f4d375; margin:1rem 0;">Dès 550 €</p>
+          <p style="color:#cbd5e1; margin-bottom:1.25rem;">Accompagnement intégral d'une journée congrès, roadshow multi-villes ou circuit sur mesure.</p>
+          <a href="https://wa.me/33616552811?text=Bonjour%20ECOFUNDRIVE%2C%20je%20souhaite%20r%C3%A9server%20une%20mise%20%C3%A0%20disposition%208h." target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;">WhatsApp Forfait 8h</a>
+        </div>
+        <div class="tarif-card" style="background:#ffffff; border:1px solid #e2e8f0; border-radius:16px; padding:2rem 1.5rem; text-align:center;">
+          <h3>Semaine &amp; Congrès</h3>
+          <p style="font-size:2.2rem; font-weight:800; color:#0b0d17; margin:1rem 0;">Sur Devis</p>
+          <p style="color:#475569; margin-bottom:1.25rem;">Tarif préférentiel sur engagement 3 à 10 jours avec coordinateur dédié et facturation société.</p>
+          <a href="/contact?vehicule=flotte#formulaire" class="btn-gold" style="width:100%;">Demander un Devis Pro</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

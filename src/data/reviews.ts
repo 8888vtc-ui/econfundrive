@@ -61,14 +61,14 @@ export const allReviews: Review[] = [
     language: "en"
   },
   {
-    author: "Nikola Hrelja",
+    author: "Olivier Combier",
     rating: 5,
-    reviewBody: "Fun drive",
-    reviewBodyExtended: "Fun drive! Great conversation during the trip from Nice to Monaco. The driver knew all the best viewpoints and stopped for us to take photos. Definitely the best way to discover the French Riviera. Will book again!",
-    datePublished: "2024-03-14",
-    location: "Nice → Monaco",
-    service: "Excursion touristique",
-    language: "en"
+    reviewBody: "Service professionnel et agréable",
+    reviewBodyExtended: "Service professionnel et agréable. J'utilise régulièrement ECOFUNDRIVE pour mes déplacements professionnels entre Nice et Sophia Antipolis. Ponctualité parfaite, véhicules toujours propres et chauffeur discret. La facturation par entreprise est simple et claire. Le meilleur VTC pour le business sur la Côte d'Azur.",
+    datePublished: "2024-03-06",
+    location: "Nice → Sophia Antipolis",
+    service: "Transport business",
+    language: "fr"
   },
   {
     author: "Laura Sabah",
@@ -81,16 +81,6 @@ export const allReviews: Review[] = [
     language: "fr"
   },
   {
-    author: "Olivier Combier",
-    rating: 5,
-    reviewBody: "Service professionnel et agréable",
-    reviewBodyExtended: "Service professionnel et agréable. J'utilise régulièrement ECOFUNDRIVE pour mes déplacements professionnels entre Nice et Sophia Antipolis. Ponctualité parfaite, véhicules toujours propres et chauffeur discret. La facturation par entreprise est simple et claire. Le meilleur VTC pour le business sur la Côte d'Azur.",
-    datePublished: "2024-03-06",
-    location: "Nice → Sophia Antipolis",
-    service: "Transport business",
-    language: "fr"
-  },
-  {
     author: "Philippe Aimar",
     rating: 5,
     reviewBody: "Chauffeur au top. Toujours à l'heure et attentif. Best drivers always on time and dedicated",
@@ -98,6 +88,16 @@ export const allReviews: Review[] = [
     datePublished: "2024-03-06",
     service: "Transfert aéroport",
     language: "fr"
+  },
+  {
+    author: "Nikola Hrelja",
+    rating: 5,
+    reviewBody: "Fun drive",
+    reviewBodyExtended: "Fun drive! Great conversation during the trip from Nice to Monaco. The driver knew all the best viewpoints and stopped for us to take photos. Definitely the best way to discover the French Riviera. Will book again!",
+    datePublished: "2024-03-14",
+    location: "Nice → Monaco",
+    service: "Excursion touristique",
+    language: "en"
   },
   {
     author: "serge kevorkian",

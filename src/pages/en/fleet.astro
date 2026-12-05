@@ -1,0 +1,195 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Luxury Mercedes Fleet French Riviera | ECOFUNDRIVE";
+const description = "Executive Mercedes E-Class sedans (1-3 pax) and V-Class vans (up to 8 pax) with English-speaking private chauffeurs across Nice, Monaco & Cannes.";
+const keywords = [
+  'luxury fleet French Riviera',
+  'Mercedes E-Class chauffeur Nice',
+  'Mercedes V-Class 8 seater van Monaco',
+  'private chauffeur Cannes Croisette fleet',
+  'executive airport transfer Nice vehicle',
+  'multi-vehicle congress transport Riviera'
+];
+
+const breadcrumbItems = [
+  { name: "Home", url: "/en/" },
+  { name: "Our Fleet", url: "/en/fleet" }
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Mercedes E-Class & V-Class Chauffeur Fleet",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": "French Riviera, Nice Airport, Monaco, Cannes, Saint-Tropez",
+      "description": description
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many passengers and bags fit in a Mercedes E-Class vs V-Class?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our Mercedes E-Class Executive Sedan accommodates 1 to 3 passengers and 3 standard suitcases. Our long-wheelbase Mercedes V-Class Prestige Van welcomes up to 7 or 8 passengers with up to 8 large suitcases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are your chauffeurs bilingual and discreet for palace or yacht transfers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All ECOFUNDRIVE chauffeurs speak fluent English and French, wear formal business attire, sign confidentiality protocols on request, and operate unmarked dark Mercedes vehicles."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={title}
+  description={description}
+  keywords={keywords}
+  lang="en"
+  currentPage="en-fleet"
+  canonical="/en/fleet"
+  heroImage="/assets/img/hero/fleet-hero.webp"
+  breadcrumbItems={breadcrumbItems}
+  schema={schema}
+>
+  <main id="main-content">
+    
+    <!-- HERO FLEET -->
+    <section class="services-hero">
+      <div class="hero-bg" style="background-image: url('/assets/img/hero/fleet-hero.webp'); background-size: cover; background-position: center;"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content fade-in-section">
+        <span class="hero-subtitle">MERCEDES-BENZ EXECUTIVE LINE &amp; PRESTIGE VANS</span>
+        <h1>Our Private Chauffeur Fleet</h1>
+        <p class="lead">Recent, meticulously detailed Mercedes-Benz sedans and 8-seater VIP vans driven by English-speaking Riviera chauffeurs, unmarked for absolute discretion.</p>
+        <div class="hero-buttons">
+          <a href="/en/booking#formulaire" class="btn-gold">Reserve Your Vehicle</a>
+          <a href="#fleet-models" class="btn-outline">Explore Models</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VEHICLE SHOWCASE -->
+    <section class="container py-xl fade-in-section" id="fleet-models">
+      
+      <!-- E-CLASS SEDAN -->
+      <div class="service-card full-width fade-in-section" style="margin-bottom: 4rem;">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/fleet/berline-mercedes-classe-e.webp" 
+            alt="Executive Mercedes E-Class black sedan private chauffeur French Riviera" 
+            width="720"
+            height="405"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#855b0c; padding:4px 14px; border-radius:50px; font-weight:700; font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.75rem;">
+            Executive Line • Solo, Couples &amp; Business
+          </span>
+          <h2>Mercedes-Benz E-Class Executive Sedan</h2>
+          <p class="service-desc">
+            Engineered for effortless acoustic comfort along the French Riviera coastline. Our dark metallic Mercedes E-Class sedans are the signature choice for private aviation FBO arrivals at Nice Airport, corporate roadshows in Sophia Antipolis, and diplomatic transfers to Monaco.
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Capacity:</strong> 1 to 3 passengers • 3 standard suitcases + hand luggage</li>
+            <li><strong>Interior:</strong> Nappa leather upholstery, privacy tinted rear glass, dual-zone climate control</li>
+            <li><strong>Onboard Amenities:</strong> High-speed 4G Wi-Fi, USB-C &amp; Lightning chargers, chilled mineral water, refreshing towelettes</li>
+            <li><strong>Discretion:</strong> Clean livery with zero external advertising or magnetic decals</li>
+          </ul>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="/en/booking?vehicule=berline#formulaire" class="btn-gold">Book E-Class Sedan</a>
+            <a href="https://wa.me/33616552811?text=Hello%20ECOFUNDRIVE%2C%20I%20would%20like%20to%20book%20a%20Mercedes%20E-Class%20sedan." class="btn-gold-outline" target="_blank" rel="noopener noreferrer">Instant WhatsApp Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- V-CLASS VAN -->
+      <div class="service-card full-width reverse fade-in-section">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/fleet/van-mercedes-classe-v.webp" 
+            alt="Luxury Mercedes V-Class 8-seater van salon leather interior French Riviera" 
+            width="720"
+            height="405"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#855b0c; padding:4px 14px; border-radius:50px; font-weight:700; font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.75rem;">
+            Prestige Van Collection • Families, Yachts &amp; Groups
+          </span>
+          <h2>Mercedes-Benz V-Class Long (Up to 8 Passengers)</h2>
+          <p class="service-desc">
+            First-class lounge spaciousness on four wheels. Ideal for multi-generational family holidays, Cannes Lions / MIPIM executive teams, and superyacht crew &amp; guest transfers with extensive trunks, golf bags, or ski cases.
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Capacity:</strong> Up to 7 or 8 passengers • 7 to 8 large suitcases</li>
+            <li><strong>Seating Layout:</strong> Face-to-face conference lounge or forward-facing captain rows with twin electric sliding doors</li>
+            <li><strong>Luggage Bay:</strong> Extra-long chassis accommodating XXL trunks, golf bags, strollers &amp; film equipment</li>
+            <li><strong>Onboard Amenities:</strong> Independent rear A/C, ambient lighting, Wi-Fi hotspot, multi-device charging, complimentary child seats</li>
+          </ul>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="/en/booking?vehicule=van#formulaire" class="btn-gold">Book V-Class Van</a>
+            <a href="https://wa.me/33616552811?text=Hello%20ECOFUNDRIVE%2C%20I%20would%20like%20to%20book%20a%20Mercedes%20V-Class%20Van." class="btn-gold-outline" target="_blank" rel="noopener noreferrer">Instant WhatsApp Quote</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- MULTI-VEHICLE COORDINATION -->
+    <section class="features-section" style="background:#0b0d17; color:#ffffff; padding: 4rem 0;">
+      <div class="container fade-in-section">
+        <div class="section-title text-center" style="margin-bottom: 3rem;">
+          <h2 style="color:#ffffff;">Multi-Vehicle Logistics &amp; Events Dispatch</h2>
+          <p style="color:#cbd5e1;">Planning a wedding, congress delegation, or superyacht turnaround? Our dispatch team coordinates synchronized sedans and vans.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box" style="background:#111424; border:1px solid rgba(255,255,255,0.08);">
+            <div class="feature-icon" style="color:#e5c05b;">📋</div>
+            <h3 style="color:#ffffff;">Dedicated Operations Desk</h3>
+            <p style="color:#cbd5e1;">One single coordinator tracks flight tail numbers, cruise dockings, and live chauffeur GPS positioning 24/7.</p>
+          </div>
+
+          <div class="feature-box" style="background:#111424; border:1px solid rgba(255,255,255,0.08);">
+            <div class="feature-icon" style="color:#e5c05b;">🚐</div>
+            <h3 style="color:#ffffff;">Scalable Group Capacity</h3>
+            <p style="color:#cbd5e1;">Combine executive Mercedes E-Class sedans for Principals with V-Class vans for guests, security, or production teams.</p>
+          </div>
+
+          <div class="feature-box" style="background:#111424; border:1px solid rgba(255,255,255,0.08);">
+            <div class="feature-icon" style="color:#e5c05b;">⚡</div>
+            <h3 style="color:#ffffff;">Consolidated Corporate Billing</h3>
+            <p style="color:#cbd5e1;">Clear VAT invoices per mission or monthly billing for embassies, palaces, travel agencies, and corporate travel desks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELATED LINKS -->
+    <section class="container py-xl text-center">
+      <h2 class="mb-md">Plan Your Riviera Journey</h2>
+      <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-top:1.5rem;">
+        <a href="/en/rates" class="btn-gold">View Fixed Rates</a>
+        <a href="/en/tours" class="btn-gold-outline">Explore Private Tours</a>
+        <a href="/en/mercedes-v-class-8-seater-van-nice-airport" class="btn-gold-outline">V-Class Airport Transfers</a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>

@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "VTC Aéroport Nice Stations de Ski : Isola 2000, Auron, Alpes";
+const description = "Transferts privés depuis Nice Aéroport vers Isola 2000, Auron, Valberg et Courchevel en Mercedes Classe V 8 places équipée pneus neige et porte-skis.";
+const keywords = [
+  'VTC Aéroport Nice Isola 2000',
+  'chauffeur privé Nice Auron Valberg',
+  'transfert VTC Nice Courchevel Megève',
+  'van Mercedes Classe V ski Nice Mercantour',
+  'taxi VTC montagne pneus neige Aéroport Nice'
+];
+
+const skiRoutes = [
+  { station: "Isola 2000", time: "~1h45", berline: "240 €", van: "320 €" },
+  { station: "Auron (Saint-Étienne-de-Tinée)", time: "~1h50", berline: "250 €", van: "330 €" },
+  { station: "Valberg / Beuil", time: "~1h35", berline: "230 €", van: "310 €" },
+  { station: "La Colmiane / Saint-Martin-Vésubie", time: "~1h20", berline: "190 €", van: "260 €" },
+  { station: "Limone Piemonte (Italie)", time: "~2h05", berline: "310 €", van: "390 €" },
+  { station: "Courchevel / Méribel / Megève (Alpes)", time: "~4h15+", berline: "Sur devis (dès 1 350 €)", van: "Sur devis (dès 1 650 €)" }
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transferts VTC Stations de Ski depuis Aéroport Nice Côte d'Azur",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Isola 2000", "Auron", "Valberg", "Limone Piemonte", "Courchevel", "Megève"],
+      "description": description
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Vos véhicules sont-ils équipés pour la neige (Loi Montagne) vers Isola 2000 et Auron ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, toute notre flotte d'hiver dispose de pneumatiques hiver homologués, chaînes à neige embarquées et grand volume de coffre Mercedes Classe V pour housses de skis, snowboards et valises grand format."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="vtc-ski-nice"
+  canonical="/vtc-stations-ski-isola-2000-auron-nice"
+  keywords={keywords}
+  heroImage="/assets/img/fleet/van-mercedes-classe-v.webp"
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Transferts Ski depuis Nice", url: "/vtc-stations-ski-isola-2000-auron-nice" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Transferts VTC Stations de Ski depuis Nice"
+    subtitle="Liaisons directes porte-à-porte vers Isola 2000, Auron, Valberg, Limone Piemonte &amp; les grandes stations des Alpes en Mercedes Classe V équipée hiver."
+    backgroundImage="/assets/img/fleet/van-mercedes-classe-v.webp"
+    badge="PNEUS NEIGE • HOUSSE À SKIS • ACCUEIL VOL NCE T1/T2"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Votre Salon Roulant Jusqu'aux Pistes, Sans Changement"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Mercedes Classe V 8 places transfert ski Isola 2000 Auron Nice Aéroport"
+      imageSide="right"
+      ctaText="Réserver un Transfert Ski"
+      ctaLink="/contact?vehicule=van#formulaire"
+    >
+      <p>
+        Atterrissez à l'Aéroport de Nice ou en aviation privée à Cannes-Mandelieu et rejoignez votre chalet ou hôtel de montagne dans le Mercantour ou en Savoie sans attente de bus ni manipulation de bagages lourds.
+      </p>
+      <ul>
+        <li><strong>Conformité Loi Montagne 100 % :</strong> pneus neige certifiés + chaînes embarquées systématiquement en saison hivernale.</li>
+        <li><strong>Volume XXL :</strong> Mercedes Classe V version longue jusqu'à 7-8 passagers avec housses à skis, snowboards, luges et sièges bébé/enfant offerts.</li>
+        <li><strong>Suivi de vol en direct :</strong> même si votre avion a du retard en hiver, votre chauffeur vous attend gratuitement aux arrivées.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl">
+      <div class="section-title-wrap">
+        <h2 class="section-main-heading">Tarifs Forfaitaires Transferts Ski (Départ Aéroport Nice)</h2>
+        <p class="section-main-subtitle">Tarifs fixes par véhicule tout compris (péages, équipements montagne &amp; bagages ski inclus)</p>
+      </div>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#ffffff;">
+            <tr>
+              <th style="padding:1rem 1.25rem; text-align:left;">Station de Ski</th>
+              <th style="padding:1rem; text-align:center;">Durée Est.</th>
+              <th style="padding:1rem; text-align:center;">Berline (1-3p)</th>
+              <th style="padding:1rem; text-align:center;">Van Classe V (1-8p)</th>
+              <th style="padding:1rem 1.25rem; text-align:right;">Réserver</th>
+            </tr>
+          </thead>
+          <tbody>
+            {skiRoutes.map((s, idx) => (
+              <tr style={`border-bottom:1px solid #e2e8f0; ${idx % 2 === 1 ? 'background:#f8fafc;' : ''}`}>
+                <td style="padding:1rem 1.25rem; font-weight:700; color:#0b0d17;">{s.station}</td>
+                <td style="padding:1rem; text-align:center; color:#475569;">{s.time}</td>
+                <td style="padding:1rem; text-align:center; font-weight:700; color:#855b0c;">{s.berline}</td>
+                <td style="padding:1rem; text-align:center; font-weight:700; color:#0b0d17;">{s.van}</td>
+                <td style="padding:1rem 1.25rem; text-align:right;">
+                  <a href={`https://wa.me/33616552811?text=${encodeURIComponent(`Bonjour ECOFUNDRIVE, je souhaite réserver un transfert ski Nice -> ${s.station} en Van Classe V.`)}`} target="_blank" rel="noopener noreferrer" style="background:#0b0d17; color:#e5c05b; padding:0.45rem 0.9rem; border-radius:8px; font-size:0.82rem; font-weight:700; text-decoration:none; border:1px solid rgba(229,192,91,0.45);">WhatsApp →</a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

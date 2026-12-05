@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Nice Airport Ski Transfers: Isola, Courchevel | ECOFUNDRIVE";
+const description = "Private ski transfers from Nice Airport to Isola 2000, Auron, Valberg & Courchevel in winter-equipped Mercedes V-Class vans with fixed upfront fares.";
+const keywords = [
+  'Nice airport to Isola 2000 transfer',
+  'Nice airport to Auron ski chauffeur',
+  'Nice to Courchevel private driver',
+  'Mercedes V-Class ski transfer French Alps',
+  'Mercantour ski resort luxury van Nice'
+];
+
+const skiRoutes = [
+  { station: "Isola 2000", time: "~1h45", sedan: "€240", van: "€320" },
+  { station: "Auron", time: "~1h50", sedan: "€250", van: "€330" },
+  { station: "Valberg", time: "~1h35", sedan: "€230", van: "€310" },
+  { station: "Limone Piemonte (Italy)", time: "~2h05", sedan: "€310", van: "€390" },
+  { station: "Courchevel / Méribel / Megève", time: "~4h15+", sedan: "From €1,350", van: "From €1,650" }
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Nice Airport Private Ski Resort Transfers",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Isola 2000", "Auron", "Valberg", "Limone Piemonte", "Courchevel", "Megève"],
+      "description": description
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do your Mercedes vans fit ski bags and carry winter tires?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All winter fleet vehicles comply with French Loi Montagne using certified snow tires and chains, while long-wheelbase Mercedes V-Class vans effortlessly hold up to 8 passengers, suitcases, ski bags, and complimentary child seats."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang="en"
+  currentPage="en-ski-transfers"
+  canonical="/en/nice-airport-ski-transfers-isola-auron-courchevel"
+  keywords={keywords}
+  heroImage="/assets/img/fleet/van-mercedes-classe-v.webp"
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Fleet", url: "/en/fleet" },
+    { name: "Ski Transfers", url: "/en/nice-airport-ski-transfers-isola-auron-courchevel" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Nice Airport Private Ski Resort Transfers"
+    subtitle="Winter-equipped Mercedes V-Class vans and sedans from Nice Côte d'Azur Airport (NCE) direct to Isola 2000, Auron, Valberg, Limone &amp; Courchevel."
+    backgroundImage="/assets/img/fleet/van-mercedes-classe-v.webp"
+    badge="WINTER TIRES &amp; CHAINS • SKI LUGGAGE • NCE MEET &amp; GREET"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Seamless Door-to-Chalet Alpine Comfort"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Winter-equipped Mercedes V-Class 8-seater ski transfer Nice Airport"
+      imageSide="right"
+      ctaText="Book Ski Transfer"
+      ctaLink="/en/booking?vehicule=van#formulaire"
+    >
+      <p>
+        From commercial Terminals 1 &amp; 2 or private jet FBOs at Nice Airport, step straight into a warm, spacious Mercedes V-Class and reach your chalet without shuttle bus delays.
+      </p>
+      <ul>
+        <li><strong>Loi Montagne Compliant:</strong> Certified winter tires and snow chains onboard throughout the season.</li>
+        <li><strong>Oversized Gear Welcome:</strong> Ski bags, snowboards, boot trunks, and free infant/child seats fit comfortably.</li>
+        <li><strong>Live Flight Tracking:</strong> 60 minutes complimentary waiting at Nice arrivals regardless of winter weather delays.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl">
+      <div class="section-title-wrap">
+        <h2 class="section-main-heading">Flat Ski Transfer Rates (From Nice Airport)</h2>
+        <p class="section-main-subtitle">Per-vehicle flat fare including mountain equipment, tolls, ski gear &amp; VAT</p>
+      </div>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#ffffff;">
+            <tr>
+              <th style="padding:1rem 1.25rem; text-align:left;">Ski Destination</th>
+              <th style="padding:1rem; text-align:center;">Est. Drive</th>
+              <th style="padding:1rem; text-align:center;">E-Class (1-3 pax)</th>
+              <th style="padding:1rem; text-align:center;">V-Class Van (1-8 pax)</th>
+              <th style="padding:1rem 1.25rem; text-align:right;">Book Now</th>
+            </tr>
+          </thead>
+          <tbody>
+            {skiRoutes.map((s, idx) => (
+              <tr style={`border-bottom:1px solid #e2e8f0; ${idx % 2 === 1 ? 'background:#f8fafc;' : ''}`}>
+                <td style="padding:1rem 1.25rem; font-weight:700; color:#0b0d17;">{s.station}</td>
+                <td style="padding:1rem; text-align:center; color:#475569;">{s.time}</td>
+                <td style="padding:1rem; text-align:center; font-weight:700; color:#855b0c;">{s.sedan}</td>
+                <td style="padding:1rem; text-align:center; font-weight:700; color:#0b0d17;">{s.van}</td>
+                <td style="padding:1rem 1.25rem; text-align:right;">
+                  <a href={`https://wa.me/33616552811?text=${encodeURIComponent(`Hello ECOFUNDRIVE, I would like to book a ski transfer Nice Airport -> ${s.station}.`)}`} target="_blank" rel="noopener noreferrer" style="background:#0b0d17; color:#e5c05b; padding:0.45rem 0.9rem; border-radius:8px; font-size:0.82rem; font-weight:700; text-decoration:none; border:1px solid rgba(229,192,91,0.45);">WhatsApp →</a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

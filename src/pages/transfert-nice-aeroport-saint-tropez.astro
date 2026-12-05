@@ -1,52 +1,91 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
 
-const title = "Transfert Nice Aeroport Saint Tropez | ECOFUNDRIVE";
-const description = "Service VTC sur la Côte d'Azur. Chauffeur privé professionnel pour vos déplacements. Service ECOFUNDRIVE professionnel 24h/24. Véhicules premium, chauffeurs ...";
+const title = "Transfert VTC Aéroport Nice ↔ Saint-Tropez | ECOFUNDRIVE";
+const description = "Transfert VTC direct Aéroport Nice (NCE) vers Saint-Tropez et Ramatuelle. Tarifs fixes garantis en Berline Mercedes Classe E ou Van Classe V 24h/24.";
 const keywords = [
-  'VTC',
-  'chauffeur privé',
-  "Côte d\'Azur",
-  "VTC Côte d'Azur",
-  'transport premium'
+  "transfert aéroport Nice Saint-Tropez VTC",
+  "chauffeur privé Nice Saint-Tropez Pampelonne",
+  "van Mercedes 8 places Nice Saint-Tropez",
+  "tarif VTC Nice Ramatuelle Gassin"
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transfert VTC Aéroport Nice ↔ Saint-Tropez & Ramatuelle",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Aéroport Nice (NCE)", "Saint-Tropez", "Ramatuelle", "Pampelonne", "Gassin", "Port Grimaud"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel est le prix d'un transfert VTC de l'aéroport de Nice à Saint-Tropez ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le tarif fixe garanti est à partir de 280€ en Berline Mercedes Classe E (1 à 3 passagers) et 380€ en Van Mercedes Classe V (jusqu'à 8 passagers avec bagages)."
+          }
+        }
+      ]
+    }
+  ]
+};
 ---
 
-<BaseLayout title={title} description={description} currentPage="transfert-nice-aeroport-saint-tropez"
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="transfert-nice-aeroport-saint-tropez"
   canonical="/transfert-nice-aeroport-saint-tropez"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Transfert Nice ↔ Saint-Tropez", url: "/transfert-nice-aeroport-saint-tropez" }
+  ]}
+  schema={schema}
 >
-  <main class="page-content">
-    <div class="container">
-      <h1>{title}</h1>
-      <p>{description}</p>
-      <section>
-        <h2>Réservation</h2>
-        <p>Pour réserver votre chauffeur privé VTC :</p>
-        <div class="contact-buttons">
-          <a href="tel:+33616552811" class="btn btn-primary">06 16 55 28 11</a>
-          <a href="https://wa.me/33616552811" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </section>
-    </div>
-  
-    <section class="mb-xl">
-      <h2>Pourquoi choisir ECOFUNDRIVE ?</h2>
-      <p>ECOFUNDRIVE est votre partenaire de confiance pour tous vos déplacements sur la Côte d'Azur. Avec des années d'expérience, nous offrons un service premium, ponctuel et professionnel. Nos chauffeurs experts connaissent parfaitement la région et vous garantissent un voyage confortable et sans stress.</p>
-      <p>Que vous ayez besoin d'un transfert aéroport, d'un service business ou d'une mise à disposition pour vos visites touristiques, ECOFUNDRIVE répond à tous vos besoins de transport avec excellence.</p>
-      <a href="/services" class="btn-primary">Découvrir nos services</a>
+  <PageHero
+    title="Transfert VTC Aéroport Nice ↔ Saint-Tropez"
+    subtitle="Voyagez confortablement jusqu'au Golfe de Saint-Tropez, Ramatuelle et les plages de Pampelonne avec un chauffeur connaissant parfaitement les raccourcis du littoral."
+    backgroundImage="/assets/img/destinations/destination-saint-tropez.webp"
+    badge="NICE NCE ↔ SAINT-TROPEZ • 1H30–2H • TARIF FIXE"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Longue Distance Presqu'île de Saint-Tropez</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Sérénité Totale jusqu'à Votre Villa ou Yacht</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          En haute saison, l'accès au Golfe de Saint-Tropez demande une parfaite maîtrise des horaires et itinéraires alternatifs (La Garde-Freinet, Grimaud, Ramatuelle). Votre chauffeur ECOFUNDRIVE vous prend en charge dès votre sortie d'avion à Nice NCE ou La Môle LTT pour un trajet direct sans rupture de charge.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/nice-airport-to-saint-tropez-transfer" style="color:#ffffff; text-decoration:underline;">Nice Airport to Saint-Tropez Private Transfer</a>
+        </p>
+      </div>
     </section>
-  
-    <section class="mb-xl">
-      <h2>Pages connexes</h2>
-      <p>Découvrez nos autres services : <a href="/services#transferts">services transferts</a> | <a href="/vtc-nice">vtc-nice</a> | <a href="/contact">reservation</a></p>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Nos services sur la Côte d'Azur</h2>
-      <p>ECOFUNDRIVE propose une gamme complète de services VTC pour répondre à tous vos besoins de transport. Découvrez nos solutions adaptées à chaque situation.</p>
-      <a href="/services" class="btn-primary">Voir tous nos services</a>
-    </section>
+
+    <SectionImageText
+      title="Forfaits Fixes Berline & Van Grand Volume"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Van Mercedes Classe V pour transfert aéroport Nice Saint-Tropez avec bagages"
+      imageSide="left"
+      ctaText="Réserver Nice ↔ Saint-Tropez"
+      ctaLink="/contact?vehicule=van#formulaire"
+    >
+      <ul>
+        <li><strong>Berline Mercedes Classe E :</strong> Dès <strong>280€ TTC</strong> (1–3 passagers, 3 valises).</li>
+        <li><strong>Van Mercedes Classe V :</strong> Dès <strong>380€ TTC</strong> (4–8 passagers, jusqu'à 8 grandes valises).</li>
+        <li><strong>Dépose directe :</strong> Port de Saint-Tropez, Club 55, Nikki Beach, Cheval Blanc, Byblos, villas de Ramatuelle et Gassin.</li>
+      </ul>
+    </SectionImageText>
   </main>
 </BaseLayout>
-
-

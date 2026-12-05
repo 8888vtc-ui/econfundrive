@@ -7,11 +7,14 @@
     padding: 3rem 0;
     background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
     margin: 2rem 0;
-    color: #1a1a1a !important;
+    color: #1a1a1a;
 }
 
-.reviews-section * {
-    color: #1a1a1a !important;
+.reviews-title,
+.rating-value,
+.review-text,
+.review-author {
+    color: #1a1a1a;
 }
 
 .reviews-header {
@@ -62,8 +65,8 @@
 
 .trustindex-badge {
     padding: 0.5rem 1rem;
-    background: #0066cc;
-    color: #fff;
+    background: #0056b3;
+    color: #ffffff !important;
     text-decoration: none;
     border-radius: 20px;
     font-size: 0.9rem;
@@ -163,25 +166,27 @@
 }
 
 .reviews-cta .btn-primary {
-    background: #0066cc;
-    color: #fff;
+    background: #0b0d17;
+    color: #e5c05b !important;
+    border: 1px solid #c5a059;
 }
 
 .reviews-cta .btn-primary:hover {
-    background: #0052a3;
+    background: #1a2035;
+    color: #ffffff !important;
     transform: translateY(-2px);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .reviews-cta .btn-secondary {
     background: transparent;
-    color: #0066cc;
-    border-color: #0066cc;
+    color: #0b0d17 !important;
+    border: 1px solid #0b0d17;
 }
 
 .reviews-cta .btn-secondary:hover {
-    background: #0066cc;
-    color: #fff;
+    background: #0b0d17;
+    color: #ffffff !important;
 }
 
 @media (max-width: 768px) {

@@ -46,11 +46,15 @@
     }
   }
 
-  /* Version Desktop : En bas à DROITE, mais au-dessus du chatbot */
+  /* Version Desktop : En bas à DROITE, juste au-dessus du chatbot */
   @media (min-width: 769px) {
     .whatsapp-btn {
-      bottom: 100px;
-      right: 30px;
+      bottom: 84px;
+      right: 20px;
+    }
+
+    :global(body:has(.cookie-banner)) .whatsapp-btn {
+      bottom: 158px;
     }
   }
 </style>

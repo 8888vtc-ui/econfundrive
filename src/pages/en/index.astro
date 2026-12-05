@@ -3,45 +3,47 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import SectionImageText from '../../components/SectionImageText.astro';
 import CategoryCard from '../../components/CategoryCard.astro';
 
-const title = "French Riviera Private Driver | ECOFUNDRIVE";
-const description = "Premium private driver service on the French Riviera. Nice Airport transfers, Monaco, Cannes, Saint-Tropez. Luxury vehicles, professional multilingual chauffeurs 24/7.";
+const title = "French Riviera Private Chauffeur & Car Service | ECOFUNDRIVE";
+const description = "Luxury private driver, limousine & car service across Nice Airport, Monaco, Cannes & St-Tropez. Fixed rates in Mercedes E-Class & 8-seat V-Class 24/7.";
 const keywords = [
   'French Riviera private driver',
-  'Cote d Azur chauffeur',
-  'Nice Airport transfer',
-  'premium VTC French Riviera',
-  'fun ID Buzz van service Riviera'
+  'Nice airport car service',
+  'Nice airport limo service',
+  'Monaco chauffeur service',
+  'Cannes limousine rental',
+  'luxury Mercedes V-Class French Riviera'
 ];
 
 const servicesEN = [
-  { icon: "✈️", title: "Airport Transfers", desc: "Meet & greet at Nice Airport with name board. Flight tracking, luggage assistance, fixed prices." },
-  { icon: "🏨", title: "Hotel Transfers", desc: "Direct transfers to all luxury hotels on the Riviera. Palace-level service from door to door." },
-  { icon: "⏰", title: "Hourly Disposal", desc: "Your dedicated driver for half-day or full day. Perfect for sightseeing, shopping, or business." },
-  { icon: "💼", title: "Business Travel", desc: "Corporate transportation, executive car service, meetings and congress transfers." },
-  { icon: "💒", title: "Weddings & Events", desc: "Elegant chauffeur service for your special day. Decorated vehicles available on request." },
-  { icon: "🗺️", title: "Scenic Tours", desc: "Discover the Riviera with guided tours: Nice, Eze, Monaco, hillside villages, wine tours." }
+  { icon: "✈️", title: "Nice Airport Car Service", desc: "Meet & greet at Terminals 1 & 2 and private jet FBOs with name board, flight tracking, luggage assistance, and flat fixed fares." },
+  { icon: "🏨", title: "Palace & Superyacht Transfers", desc: "Door-to-door chauffeur service to Cap-Ferrat, Cap-Eden-Roc, Hôtel de Paris Monte-Carlo, Port Hercule, and Port Vauban." },
+  { icon: "⏰", title: "Hourly Disposal & Roadshows", desc: "Dedicated limousine & driver at disposal by the hour (4h/8h) for Monte-Carlo shopping, corporate roadshows, and Monaco Yacht Show." },
+  { icon: "🏔️", title: "Alpine Ski & Long Distance", desc: "Year-round cross-border car service to Milan, Geneva, Turin, and snow-equipped Mercedes V-Class transfers to Isola 2000, Auron & Courchevel." },
+  { icon: "💒", title: "Weddings & Red-Carpet Galas", desc: "VIP executive fleet coordination for Cannes Film Festival, MIPIM, Cannes Lions, Monaco Grand Prix, and private coastal estates." },
+  { icon: "🗺️", title: "Private Riviera Day Tours", desc: "Discover Nice, Èze Village, Monte-Carlo, Saint-Paul-de-Vence, Bellet vineyards, and Saint-Tropez in pure Mercedes comfort." }
 ];
 
 const popularRoutes = [
-  { from: "Nice Airport", to: "Nice City Center", time: "15-20 min", price: "Price on request" },
-  { from: "Nice Airport", to: "Cannes", time: "35-45 min", price: "Price on request" },
-  { from: "Nice Airport", to: "Monaco", time: "30-45 min", price: "Price on request" },
-  { from: "Nice Airport", to: "Saint-Tropez", time: "1h30-2h", price: "Price on request" },
-  { from: "Nice Airport", to: "Antibes", time: "20-30 min", price: "Price on request" },
-  { from: "Cannes", to: "Monaco", time: "55-70 min", price: "Price on request" }
+  { from: "Nice Airport (NCE)", to: "Nice City Center", time: "15-20 min", price: "From €45" },
+  { from: "Nice Airport (NCE)", to: "Antibes / Juan-les-Pins", time: "20-30 min", price: "From €55" },
+  { from: "Nice Airport (NCE)", to: "Cannes (Croisette / Palais)", time: "30-40 min", price: "From €75" },
+  { from: "Nice Airport (NCE)", to: "Monaco / Monte-Carlo", time: "30-40 min", price: "From €85" },
+  { from: "Nice Airport (NCE)", to: "Saint-Tropez / Ramatuelle", time: "90-120 min", price: "From €280" },
+  { from: "Nice Airport (NCE)", to: "Milan / Geneva (City-to-City)", time: "3h30-5h30", price: "Fixed Quote" }
 ];
 ---
 
 <BaseLayout 
   title={title}
   description={description}
-  currentPage="en-index"
+  currentPage="en"
   canonical="/en"
   lang="en"
+  keywords={keywords}
   breadcrumbItems={[
     { name: "Home", url: "/en" }
   ]}
-  schema={{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I book a private driver?","acceptedAnswer":{"@type":"Answer","text":"You can book online through our booking form, via WhatsApp at +33 6 16 55 28 11, or by calling us directly. We confirm all bookings within 1 hour."}},{"@type":"Question","name":"What types of vehicles do you offer?","acceptedAnswer":{"@type":"Answer","text":"We operate premium vehicles including Van VW ID Buzz 7 places, Van VW ID Buzz E-Class and S-Class sedans, and Van VW ID Buzz V-Class vans for groups up to 7 passengers. All vehicles are less than 3 years old."}},{"@type":"Question","name":"Do your drivers speak English?","acceptedAnswer":{"@type":"Answer","text":"Yes, all our chauffeurs are fluent in English and French. Some also speak Italian and Russian. We match drivers to client language preferences when possible."}},{"@type":"Question","name":"Can you provide child seats?","acceptedAnswer":{"@type":"Answer","text":"Absolutely. We provide infant seats, child seats, and booster seats free of charge. Simply mention the ages of your children when booking."}}]}}
+  schema={{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I book a private driver?","acceptedAnswer":{"@type":"Answer","text":"You can book online through our booking form, via WhatsApp at +33 6 16 55 28 11, or by calling us directly. We confirm all bookings within 1 hour."}},{"@type":"Question","name":"What types of vehicles do you offer?","acceptedAnswer":{"@type":"Answer","text":"We operate premium vehicles including Mercedes E-Class executive sedans and Mercedes V-Class luxury vans for groups up to 7 passengers. All vehicles are less than 3 years old."}},{"@type":"Question","name":"Do your drivers speak English?","acceptedAnswer":{"@type":"Answer","text":"Yes, all our chauffeurs are fluent in English and French. Some also speak Italian and Russian. We match drivers to client language preferences when possible."}},{"@type":"Question","name":"Can you provide child seats?","acceptedAnswer":{"@type":"Answer","text":"Absolutely. We provide infant seats, child seats, and booster seats free of charge. Simply mention the ages of your children when booking."}}]}}
 >
   <main id="main-content">
     <!-- Hero Section -->
@@ -89,30 +91,30 @@ const popularRoutes = [
           ))}
         </tbody>
       </table>
-      <p class="text-center mt-md"><em>Fixed prices with no hidden fees. Meet & greet service included.</em></p>
+      <p class="text-center mt-md"><em>Fixed upfront prices with tolls, VAT &amp; Meet &amp; Greet included. <a href="/en/rates" style="color:#855b0c; font-weight:700; text-decoration:underline;">View full E-Class &amp; V-Class rates →</a></em></p>
     </section>
 
     <!-- Destinations -->
     <section class="container py-xl fade-in-section">
-      <h2 class="text-center mb-lg">Explore the French Riviera</h2>
+      <h2 class="text-center mb-lg">Explore the French Riviera &amp; Monaco</h2>
       <div class="grid-3-cols">
         <CategoryCard
-          image="/assets/img/destinations/destination-nice.png"
-          alt="Nice Private Driver"
+          image="/assets/img/destinations/destination-nice.webp"
+          alt="Nice Private Driver & Airport Car Service"
           title="Nice"
           description="Capital of the French Riviera. Old Town, Promenade des Anglais, Castle Hill. Your gateway to the Côte d'Azur."
           link="/en/nice-private-driver"
         />
         <CategoryCard
-          image="/assets/img/destinations/destination-monaco.png"
-          alt="Monaco Private Driver"
+          image="/assets/img/destinations/destination-monaco.webp"
+          alt="Monaco Private Driver & Yacht Show Chauffeur"
           title="Monaco"
           description="The glamorous principality. Monte-Carlo Casino, Grand Prix circuit, Port Hercule superyachts."
           link="/en/monaco-private-driver"
         />
         <CategoryCard
-          image="/assets/img/destinations/cannes-palais-festivals.png"
-          alt="Cannes Private Driver"
+          image="/assets/img/destinations/cannes-palais-festivals.webp"
+          alt="Cannes Private Driver & Limousine Service"
           title="Cannes"
           description="Home of the famous Film Festival. La Croisette, Palais des Festivals, luxury boutiques."
           link="/en/cannes-private-driver"
@@ -125,17 +127,17 @@ const popularRoutes = [
           link="/en/saint-tropez-private-driver"
         />
         <CategoryCard
-          image="/assets/img/fun-buzz/681263469_10241088269927762_2493126442291772736_n.jpg"
-          alt="Eze Village Tour"
-          title="Eze & Perfumeries"
-          description="Medieval hilltop village with stunning views. Fragonard perfume factory, Exotic Garden."
+          image="/assets/img/tours/tour-patrimoine-monaco.webp"
+          alt="Eze Village & Monaco Chauffeur Tour"
+          title="Èze &amp; Monaco Heritage"
+          description="Medieval hilltop village perched over the sea, Fragonard perfumery &amp; Monte-Carlo."
           link="/en/eze-private-driver"
         />
         <CategoryCard
-          image="/assets/img/fun-buzz/OIPhh.jpg"
-          alt="Antibes Private Driver"
-          title="Antibes & Cap d'Antibes"
-          description="Old Town charm, Port Vauban superyachts, Picasso Museum, legendary Hotel du Cap."
+          image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+          alt="Antibes Cap d'Antibes & Port Vauban Private Driver"
+          title="Antibes &amp; Cap d'Antibes"
+          description="Old Town charm, Port Vauban superyachts, Picasso Museum, legendary Hotel du Cap-Eden-Roc."
           link="/en/antibes-private-driver"
         />
       </div>
@@ -144,20 +146,20 @@ const popularRoutes = [
     <!-- Why Choose Us -->
     <SectionImageText
       title="Why Choose ECOFUNDRIVE?"
-      image="/assets/img/about/chauffeur-professionnel.png"
-      alt="Professional chauffeur French Riviera"
+      image="/assets/img/hero/fleet-hero.webp"
+      alt="Mercedes E-Class and V-Class private chauffeur fleet French Riviera"
       imageSide="right"
-      ctaText="Book Now"
-      ctaLink="/en/booking"
+      ctaText="Explore Our Fleet"
+      ctaLink="/en/fleet"
     >
       <ul class="benefits-list fade-in-section">
-        <li><strong>Fixed Prices</strong> – Know your fare upfront, no surprises with traffic or detours</li>
-        <li><strong>Premium Vehicles</strong> – Van VW ID Buzz 7 places, Van VW ID Buzz S-Class, spacious vans for groups</li>
-        <li><strong>Professional Chauffeurs</strong> – Trained, multilingual (EN/FR/IT/RU), local experts</li>
-        <li><strong>Meet & Greet</strong> – Personal welcome with name board at airport arrivals</li>
-        <li><strong>Flight Tracking</strong> – We monitor your flight and adjust pickup time if needed</li>
-        <li><strong>Available 24/7</strong> – Early morning flights, late-night returns, we're always there</li>
-        <li><strong>Free Cancellation</strong> – Up to 24 hours before with full refund</li>
+        <li><strong>Fixed Transparent Rates</strong> – Know your flat fare upfront, zero traffic or surge surprises</li>
+        <li><strong>Late-Model Mercedes Fleet</strong> – Executive E-Class sedans &amp; 8-seater V-Class VIP vans</li>
+        <li><strong>English-Speaking Chauffeurs</strong> – Formally dressed, discreet, local Riviera &amp; Alps experts</li>
+        <li><strong>Terminal &amp; FBO Meet &amp; Greet</strong> – Personal welcome with name sign at arrivals or jet terminals</li>
+        <li><strong>Real-Time Flight Tracking</strong> – 60 min complimentary waiting at Nice Airport (NCE)</li>
+        <li><strong>Available 24/7/365</strong> – Early-morning departures, yacht show logistics, long-distance cross-border rides</li>
+        <li><strong>Flexible Cancellation</strong> – Free modification &amp; cancellation up to 24h before pickup</li>
       </ul>
     </SectionImageText>
 
@@ -192,15 +194,17 @@ const popularRoutes = [
           link="/en/guide-family-day-french-riviera"
         />
         <CategoryCard
-          image="/assets/img/destinations/cannes-palais-festivals.png"
-          alt="Cannes Congress"
-          title="Business Travel"
-          description="Transport guide for MIPIM, Cannes Lions and festivals."
+          image="/assets/img/destinations/cannes-palais-festivals.webp"
+          alt="Cannes Congress Corporate Chauffeur"
+          title="Business &amp; Congress Fleet"
+          description="Transport guide for MIPIM, Cannes Lions, Monaco Yacht Show and roadshows."
           link="/en/guide-cannes-congress-transport"
         />
       </div>
-      <div class="text-center mt-lg">
-        <a href="/en/guides" class="btn btn-outline" style="color:#00b0f0; border-color:#00b0f0;">View all Guides</a>
+      <div class="text-center mt-lg" style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
+        <a href="/en/guides" class="btn" style="background:#0b0d17; color:#e5c05b; border:1px solid #e5c05b;">View all Riviera Guides</a>
+        <a href="/en/hourly-chauffeur-service-french-riviera" class="btn" style="background:#ffffff; color:#0b0d17; border:1px solid #0b0d17;">Hourly &amp; Roadshow Service</a>
+        <a href="/en/nice-airport-ski-transfers-isola-auron-courchevel" class="btn" style="background:#ffffff; color:#0b0d17; border:1px solid #0b0d17;">Ski Resort Transfers</a>
       </div>
     </section>
 
@@ -217,7 +221,7 @@ const popularRoutes = [
         <div class="faq-item">
           <h3 class="faq-question">What types of vehicles do you offer?</h3>
           <div class="faq-answer">
-            <p>We operate premium vehicles including Van VW ID Buzz 7 places, Van VW ID Buzz E-Class and S-Class sedans, and Van VW ID Buzz V-Class vans for groups up to 7 passengers. All vehicles are less than 3 years old.</p>
+            <p>We operate premium vehicles including Mercedes E-Class executive sedans and Mercedes V-Class luxury vans for groups up to 7 passengers. All vehicles are less than 3 years old.</p>
           </div>
         </div>
         <div class="faq-item">
@@ -239,7 +243,7 @@ const popularRoutes = [
 
 <style>
   .hero-section {
-    background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('/assets/img/fun-buzz/OIPhh.jpg');
+    background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('/assets/img/fleet/berline-mercedes-classe-e.webp');
     background-size: cover;
     background-position: center;
     padding: 8rem 2rem;
@@ -270,11 +274,12 @@ const popularRoutes = [
     transition: all 0.3s ease;
   }
   .btn-gold {
-    background: #00b0f0;
-    color: #000;
+    background: linear-gradient(135deg, #e5c05b 0%, #c5a059 100%);
+    color: #0b0d17;
+    font-weight: 800;
   }
   .btn-gold:hover {
-    background: #006b8c;
+    background: linear-gradient(135deg, #f4d375 0%, #d4af37 100%);
     transform: translateY(-2px);
   }
   .btn-outline {
@@ -283,14 +288,14 @@ const popularRoutes = [
   }
   .btn-outline:hover {
     background: white;
-    color: #000;
+    color: #0b0d17;
   }
   .btn-whatsapp {
-    background: #25D366;
-    color: white;
+    background: #15803d;
+    color: #ffffff;
   }
   .btn-whatsapp:hover {
-    background: #1da851;
+    background: #166534;
   }
   .btn-lg {
     padding: 1.25rem 2.5rem;
@@ -302,15 +307,16 @@ const popularRoutes = [
     gap: 1.5rem;
   }
   .service-card {
-    background: #f9f9f9;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
     padding: 2rem;
-    border-radius: 12px;
+    border-radius: 14px;
     text-align: center;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
   .service-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    box-shadow: 0 12px 30px rgba(11,13,23,0.1);
   }
   .service-icon {
     font-size: 2.5rem;
@@ -319,15 +325,15 @@ const popularRoutes = [
   }
   .service-card h3 {
     margin-bottom: 0.5rem;
-    color: #00b0f0;
+    color: #0b0d17;
   }
   
   .price-cell {
     font-weight: 700;
-    color: #00b0f0;
+    color: #855b0c;
   }
   .bg-light {
-    background: #f9f9f9;
+    background: #f8fafc;
     padding: 2rem;
   }
   .benefits-list {
@@ -342,9 +348,12 @@ const popularRoutes = [
     border-bottom: none;
   }
   .cta-section {
-    background: linear-gradient(135deg, #00b0f0, #006b8c);
+    background: linear-gradient(135deg, #0b0d17, #151a2d);
     padding: 4rem 2rem;
-    color: #000;
+    color: #ffffff;
+  }
+  .cta-section h2, .cta-section p {
+    color: #ffffff;
   }
   .cta-buttons {
     display: flex;
@@ -353,10 +362,10 @@ const popularRoutes = [
     flex-wrap: wrap;
   }
   .cta-section .btn-gold {
-    background: #000;
-    color: #00b0f0;
+    background: linear-gradient(135deg, #e5c05b 0%, #c5a059 100%);
+    color: #0b0d17;
   }
   .cta-section .btn-gold:hover {
-    background: #222;
+    background: linear-gradient(135deg, #f4d375 0%, #d4af37 100%);
   }
 </style>

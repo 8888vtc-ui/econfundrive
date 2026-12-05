@@ -1,0 +1,176 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Private French Riviera Tours | Chauffeur – ECOFUNDRIVE";
+const description = "Tailor-made private day tours on the French Riviera & Provence: Monaco, Eze, St-Tropez & Bellet vineyards in a luxury Mercedes sedan or 8-seat van.";
+const keywords = [
+  'private French Riviera tour chauffeur',
+  'Nice Eze Monaco day tour private driver',
+  'Provence wine tour private van',
+  'Saint-Tropez private excursion Nice',
+  'bespoke Côte d Azur shore excursion Villefranche'
+];
+
+const breadcrumbItems = [
+  { name: "Home", url: "/en/" },
+  { name: "Private Tours", url: "/en/tours" }
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Bespoke French Riviera Private Chauffeur Tours",
+  "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+  "areaServed": "Nice, Eze, Monaco, Saint-Paul-de-Vence, Antibes, Cannes, Saint-Tropez",
+  "description": description
+};
+---
+
+<BaseLayout 
+  title={title}
+  description={description}
+  keywords={keywords}
+  lang="en"
+  currentPage="en-tours"
+  canonical="/en/tours"
+  heroImage="/assets/img/tours/tour-patrimoine-monaco.webp"
+  breadcrumbItems={breadcrumbItems}
+  schema={schema}
+>
+  <main id="main-content">
+    
+    <!-- HERO TOURS -->
+    <section class="services-hero">
+      <div class="hero-bg" style="background-image: url('/assets/img/tours/tour-patrimoine-monaco.webp'); background-size: cover; background-position: center;"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content fade-in-section">
+        <span class="hero-subtitle">BESPOKE RIVIERA &amp; PROVENCE ITINERARIES</span>
+        <h1>Private Sightseeing Tours with Dedicated Chauffeur</h1>
+        <p class="lead">Discover coastal villages, cliffside Corniches, Monaco palaces, and Provençal vineyards at your own rhythm—with zero parking stress—from your hotel, villa, or cruise port.</p>
+        <div class="hero-buttons">
+          <a href="#signature-tours" class="btn-gold">Explore Signature Tours</a>
+          <a href="/en/booking?tour=Bespoke-Riviera-Tour#formulaire" class="btn-outline">Customize Your Route</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE TOURS -->
+    <section class="container py-xl fade-in-section" id="signature-tours">
+      <div class="section-title-wrap">
+        <span class="section-kicker">Curated Experiences</span>
+        <h2 class="section-main-heading">Our 3 Signature Private Tours</h2>
+        <p class="section-main-subtitle">
+          Every itinerary adapts live to your pace. Pickup directly from Nice, Villefranche Cruise Port, Cannes, Monaco, or private villas.
+        </p>
+      </div>
+
+      <!-- TOUR 1 -->
+      <div class="service-card full-width fade-in-section" style="margin-bottom: 4rem;">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/tours/tour-patrimoine-monaco.webp" 
+            alt="Private chauffeur tour Eze Village and Monaco Monte-Carlo French Riviera" 
+            width="640"
+            height="400"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#855b0c; padding:4px 12px; border-radius:50px; font-weight:700; font-size:0.85rem; text-transform:uppercase; margin-bottom:0.75rem;">
+            Half-Day (4h) or Full-Day (8h)
+          </span>
+          <h2>Heritage &amp; Principality Tour: Nice, Èze &amp; Monaco</h2>
+          <p class="service-desc">
+            Travel the dramatic coastal Corniches overlooking Villefranche Bay and Saint-Jean-Cap-Ferrat. Stroll the cobblestone lanes of medieval Èze Perched Village (427m above sea level) with an optional Fragonard perfumery stop, before arriving at the Prince's Palace of Monaco, Port Hercule, and the Place du Casino in Monte-Carlo.
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Highlights:</strong> Middle Corniche vistas, Exotic Garden of Èze, full Monaco Formula 1 Grand Prix circuit loop</li>
+            <li><strong>Vehicles:</strong> Executive Mercedes E-Class (1-3 pax) or Prestige V-Class Van (up to 8 pax)</li>
+            <li><strong>Included:</strong> Door-to-door pickup, chilled water, high-speed Wi-Fi, waiting time at every stop</li>
+          </ul>
+          <a href="/en/booking?tour=Eze-Monaco-Heritage-Tour#formulaire" class="btn-gold">Request This Itinerary</a>
+        </div>
+      </div>
+
+      <!-- TOUR 2 -->
+      <div class="service-card full-width reverse fade-in-section" style="margin-bottom: 4rem;">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/tours/tour-vignoble-gastronomie.webp" 
+            alt="Provence vineyards and Bellet wine tasting private chauffeur tour" 
+            width="640"
+            height="400"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#855b0c; padding:4px 12px; border-radius:50px; font-weight:700; font-size:0.85rem; text-transform:uppercase; margin-bottom:0.75rem;">
+            Full-Day (7h - 8h)
+          </span>
+          <h2>Provence Vineyards &amp; Gastronomy Tour</h2>
+          <p class="service-desc">
+            Enjoy sommelier tastings across rare hill-top Bellet AOP estates above Nice or renowned Côtes de Provence châteaux without ever worrying about driving. Your chauffeur handles restaurant drop-offs in hilltop villages like Saint-Paul-de-Vence, Tourrettes-sur-Loup, or Mougins.
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Highlights:</strong> Private estate cellar tastings, Saint-Paul-de-Vence art galleries, Provençal gourmet lunch</li>
+            <li><strong>Vehicles:</strong> Mercedes V-Class salon configuration ideal for couples &amp; culinary groups</li>
+            <li><strong>Included:</strong> Trunk space for wine cases purchased at estates, flexible cellar schedule</li>
+          </ul>
+          <a href="/en/booking?tour=Provence-Wine-Gastronomy-Tour#formulaire" class="btn-gold">Request This Itinerary</a>
+        </div>
+      </div>
+
+      <!-- TOUR 3 -->
+      <div class="service-card full-width fade-in-section">
+        <div class="service-image-box">
+          <img 
+            src="/assets/img/tours/tour-panoramique-corniche.webp" 
+            alt="Three Corniches scenic drive private chauffeur Côte d Azur" 
+            width="640"
+            height="400"
+            loading="lazy"
+            style="border-radius: 16px; object-fit: cover; width: 100%; height: 100%;"
+          />
+        </div>
+        <div class="service-content">
+          <span style="display:inline-block; background:rgba(229,192,91,0.15); color:#855b0c; padding:4px 12px; border-radius:50px; font-weight:700; font-size:0.85rem; text-transform:uppercase; margin-bottom:0.75rem;">
+            Full-Day (6h - 8h)
+          </span>
+          <h2>Western Riviera &amp; Saint-Tropez Golden Coast</h2>
+          <p class="service-desc">
+            From Cannes Boulevard de la Croisette and the red rocks of the Estérel Massif to glamorous Pampelonne Beach clubs in Saint-Tropez and medieval Port Grimaud. Avoid summer traffic hassles while your local chauffeur navigates scenic coastal secrets.
+          </p>
+          <ul class="service-features" style="margin-bottom: 1.5rem;">
+            <li><strong>Highlights:</strong> Antibes Billionaires' Quay, La Croisette Cannes, Corniche d'Or Estérel, Place des Lices Saint-Tropez</li>
+            <li><strong>Shore Excursions:</strong> Guaranteed timely return to Cannes or Villefranche cruise tenders</li>
+            <li><strong>Included:</strong> 100% custom itinerary adjusted live to weather and preferences</li>
+          </ul>
+          <a href="/en/booking?tour=Cannes-Esterel-Saint-Tropez-Tour#formulaire" class="btn-gold">Request This Itinerary</a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- BESPOKE TOUR CTA BAND -->
+    <section class="container py-xl fade-in-section">
+      <div style="background:linear-gradient(135deg, #0b0d17 0%, #151a2d 100%); border:1px solid rgba(229,192,91,0.4); border-radius:20px; padding:3rem 2rem; text-align:center; color:#ffffff;">
+        <span style="color:#e5c05b; font-weight:700; font-size:0.85rem; letter-spacing:0.12em; text-transform:uppercase;">Hourly Disposal • 4h From €280 • 8h From €550</span>
+        <h2 style="color:#ffffff; margin:0.75rem 0;">Design Your Own French Riviera Day</h2>
+        <p style="color:#cbd5e1; max-width:680px; margin:0 auto 1.75rem;">
+          Share your desired stops, pickup time, and party size (1–8 passengers). Our bilingual concierge replies in 15 minutes with a confirmed fixed package.
+        </p>
+        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
+          <a href="https://wa.me/33616552811?text=Hello%20ECOFUNDRIVE%2C%20I%20would%20like%20to%20plan%20a%20private%20French%20Riviera%20tour." target="_blank" rel="noopener noreferrer" class="btn-gold">
+            Plan via WhatsApp
+          </a>
+          <a href="/en/booking?tour=Custom-Riviera-Tour#formulaire" class="btn-outline">
+            Online Tour Quote
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>

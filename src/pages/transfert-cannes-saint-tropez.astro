@@ -1,52 +1,84 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
 
-const title = "Transfert Cannes Saint Tropez | ECOFUNDRIVE";
-const description = "Service VTC sur la Côte d'Azur. Chauffeur privé professionnel pour vos déplacements. Service ECOFUNDRIVE professionnel 24h/24. Véhicules premium, chauffeurs ...";
+const title = "Transfert VTC Cannes ↔ Saint-Tropez | ECOFUNDRIVE";
+const description = "Transfert privé VTC entre Cannes et Saint-Tropez en Berline Mercedes Classe E ou Van Classe V. Tarif fixe garanti, accueil VIP 24h/24.";
 const keywords = [
-  'VTC',
-  'chauffeur privé',
-  "Côte d\'Azur",
-  "VTC Côte d'Azur",
-  'transport premium'
+  "transfert VTC Cannes Saint-Tropez",
+  "chauffeur privé La Croisette Pampelonne",
+  "prix VTC Cannes Saint-Tropez aller retour",
+  "van 8 places Cannes Golfe de Saint-Tropez"
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transfert VTC Cannes ↔ Saint-Tropez",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Cannes", "Mandelieu", "Saint-Raphaël", "Sainte-Maxime", "Saint-Tropez", "Ramatuelle"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte un VTC entre Cannes et Saint-Tropez ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le tarif fixe garanti débute à 220€ en Berline Mercedes Classe E et 310€ en Van Mercedes Classe V. Possibilité de mise à disposition journée pour déjeuner à Pampelonne et retour le soir."
+          }
+        }
+      ]
+    }
+  ]
+};
 ---
 
-<BaseLayout title={title} description={description} currentPage="transfert-cannes-saint-tropez"
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="transfert-cannes-saint-tropez"
   canonical="/transfert-cannes-saint-tropez"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Transfert Cannes ↔ Saint-Tropez", url: "/transfert-cannes-saint-tropez" }
+  ]}
+  schema={schema}
 >
-  <main class="page-content">
-    <div class="container">
-      <h1>{title}</h1>
-      <p>{description}</p>
-      <section>
-        <h2>Réservation</h2>
-        <p>Pour réserver votre chauffeur privé VTC :</p>
-        <div class="contact-buttons">
-          <a href="tel:+33616552811" class="btn btn-primary">06 16 55 28 11</a>
-          <a href="https://wa.me/33616552811" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </section>
-    </div>
-  
-    <section class="mb-xl">
-      <h2>Pourquoi choisir ECOFUNDRIVE ?</h2>
-      <p>ECOFUNDRIVE est votre partenaire de confiance pour tous vos déplacements sur la Côte d'Azur. Avec des années d'expérience, nous offrons un service premium, ponctuel et professionnel. Nos chauffeurs experts connaissent parfaitement la région et vous garantissent un voyage confortable et sans stress.</p>
-      <p>Que vous ayez besoin d'un transfert aéroport, d'un service business ou d'une mise à disposition pour vos visites touristiques, ECOFUNDRIVE répond à tous vos besoins de transport avec excellence.</p>
-      <a href="/services" class="btn-primary">Découvrir nos services</a>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Pages connexes</h2>
-      <p>Découvrez nos autres services : <a href="/services#transferts">services transferts</a> | <a href="/vtc-nice">vtc-nice</a> | <a href="/contact">reservation</a></p>
-    </section>
-  
-    <section class="mb-xl">
-      <h2>Nos services sur la Côte d'Azur</h2>
-      <p>ECOFUNDRIVE propose une gamme complète de services VTC pour répondre à tous vos besoins de transport. Découvrez nos solutions adaptées à chaque situation.</p>
-      <a href="/services" class="btn-primary">Voir tous nos services</a>
-    </section>
+  <PageHero
+    title="Transfert VTC Cannes ↔ Saint-Tropez"
+    subtitle="Liaison privée porte-à-porte entre la Croisette, le Massif de l'Estérel, Sainte-Maxime et la Presqu'île de Saint-Tropez."
+    backgroundImage="/assets/img/destinations/destination-saint-tropez.webp"
+    badge="CANNES ↔ SAINT-TROPEZ • 1H15–1H30 • ALLER SIMPLE OU JOURNÉE"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Liaison Directe ou Journée Mise à Disposition à Pampelonne"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Berline Mercedes Classe E transfert privé Cannes Saint-Tropez"
+      imageSide="right"
+      ctaText="Réserver Cannes ↔ Saint-Tropez"
+      ctaLink="/contact?vehicule=berline#formulaire"
+    >
+      <p>
+        Profitez d'une escapade d'une journée ou d'un transfert direct entre votre hôtel cannois et le port ou les plages privées de Saint-Tropez :
+      </p>
+      <ul>
+        <li><strong>Berline Mercedes Classe E (1–3 pers.) :</strong> Forfait dès <strong>220€ TTC</strong> l'aller simple.</li>
+        <li><strong>Van Mercedes Classe V (4–8 pers.) :</strong> Forfait dès <strong>310€ TTC</strong> avec grand coffre.</li>
+        <li><strong>Formule Aller-Retour Journée :</strong> Départ de Cannes le matin, attente chauffeur pendant votre déjeuner à Pampelonne et votre promenade en ville, retour serein le soir.</li>
+      </ul>
+      <p style="margin-top:1rem;">
+        Consultez également nos pages <a href="/vtc-cannes">VTC Cannes</a> et <a href="/vtc-saint-tropez">VTC Saint-Tropez</a>.
+      </p>
+    </SectionImageText>
   </main>
 </BaseLayout>
-
-

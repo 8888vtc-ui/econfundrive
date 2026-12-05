@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "8-Seater Mercedes Van Chauffeur Nice Airport | ECOFUNDRIVE";
+const description = "Book an 8-seater Mercedes V-Class van with private driver at Nice Airport. Huge luggage capacity for families, golf bags, ski gear & superyacht crews.";
+const keywords = [
+  "8 seater luxury van Nice airport transfer",
+  "Mercedes V-Class chauffeur French Riviera",
+  "private van Nice airport golf bags ski gear",
+  "family group van transfer Nice to Monaco Cannes",
+  "large luggage taxi alternative Nice airport"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "8-Seater Mercedes V-Class Private Van Service Nice Airport",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": "Nice Airport (NCE), Monaco, Cannes, Antibes, Saint-Tropez, Isola 2000, Auron"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many passengers and suitcases fit in your Mercedes V-Class at Nice Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our Extra-Long Mercedes V-Class vans seat up to 7 or 8 passengers comfortably alongside 7–8 full-sized suitcases plus carry-on bags, strollers, golf bags, or ski equipment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide child seats and booster seats free of charge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Infant capsules, rear/forward-facing child seats, and boosters are pre-installed free of charge upon request."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="flotte"
+  canonical="/en/mercedes-v-class-8-seater-van-nice-airport"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Services", url: "/en/services" },
+    { name: "8-Seater Mercedes Van", url: "/en/mercedes-v-class-8-seater-van-nice-airport" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="8-Seater Mercedes V-Class Van Chauffeur"
+    subtitle="Travel together from Nice Airport with generous luggage capacity for families, golf clubs, ski gear, and business teams."
+    backgroundImage="/assets/img/fleet/van-mercedes-classe-v.webp"
+    badge="UP TO 8 PASSENGERS • 8 SUITCASES • FREE CHILD SEATS"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">One Vehicle, Fixed Price</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Avoid Splitting Your Group into Two Airport Taxis</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          At Nice Côte d'Azur Airport (Terminals 1 & 2), standard taxis cannot accommodate 5–8 travelers with full holiday luggage or golf bags. Our <strong>Extra-Long Mercedes V-Class vans</strong> keep everyone together in leather conference seating with independent rear A/C, Wi-Fi, and USB-C charging.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version française : <a href="/vtc-van-8-places-bagages-golf-ski-cote-azur" style="color:#ffffff; text-decoration:underline;">VTC Van 8 Places Bagages, Golf & Ski</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Built for Families, Golf Trips & Ski Resorts"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Extra-long Mercedes V-Class 8-seater van at Nice Airport"
+      imageSide="right"
+      ctaText="Book 8-Seater Van"
+      ctaLink="/en/contact"
+    >
+      <ul>
+        <li><strong>Golf Transfers:</strong> Fits 4–6 full golf travel bags + luggage for Royal Mougins, Terre Blanche & Monte-Carlo Golf Club.</li>
+        <li><strong>Winter Ski Transfers:</strong> Winter-equipped vans directly from Nice Airport to <strong>Isola 2000, Auron & Valberg</strong>.</li>
+        <li><strong>Yacht Crews & Families:</strong> Complimentary baby/booster seats, bottled water, and flight tracking at arrivals.</li>
+      </ul>
+    </SectionImageText>
+  </main>
+</BaseLayout>

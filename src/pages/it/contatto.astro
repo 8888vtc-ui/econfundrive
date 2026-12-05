@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContactForm from '../../components/ContactForm.astro';
 
 const title = "Contatto | NCC a Villeneuve-Loubet | ECOFUNDRIVE";
 const description = "Contatta ECOFUNDRIVE per prenotare un autista privato a Villeneuve-Loubet, Nizza e in Costa Azzurra. Telefono, WhatsApp, email e preventivi.";
@@ -53,11 +54,11 @@ const description = "Contatta ECOFUNDRIVE per prenotare un autista privato a Vil
       <section class="info-box mt-xl">
         <h2>Indirizzo</h2>
         <address>
-          1001 Avenue de la Batterie, Marina Baie des Anges – Le Ducal – APP<br />
+          Marina Baie des Anges – Le Ducal – App 1001, Avenue de la Batterie<br />
           06270 Villeneuve-Loubet, Francia
         </address>
         <p>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=1001%20Avenue%20de%20la%20Batterie%2C%20Marina%20Baie%20des%20Anges%20-%20Le%20Ducal%20-%20APP%2C%2006270%20Villeneuve-Loubet" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Marina%20Baie%20des%20Anges%20-%20Le%20Ducal%20-%20App%201001%2C%20Avenue%20de%20la%20Batterie%2C%2006270%20Villeneuve-Loubet" target="_blank" rel="noopener noreferrer">
             Indicazioni su Google Maps
           </a>
         </p>
@@ -116,6 +117,11 @@ const description = "Contatta ECOFUNDRIVE per prenotare un autista privato a Vil
           <a href="/it/ncc-grasse">Grasse</a>
         </div>
       </section>
+
+      <!-- Modulo Prenotazione Online -->
+      <section id="formulaire" class="mt-xl" style="max-width: 750px; margin: 2.5rem auto 0;">
+        <ContactForm lang="it" />
+      </section>
     </section>
   </main>
 </BaseLayout>
@@ -141,14 +147,14 @@ const description = "Contatta ECOFUNDRIVE per prenotare un autista privato a Vil
     transform: translateY(-5px);
     box-shadow: 0 20px 40px rgba(0,0,0,0.3);
   }
-  .whatsapp-card { border: 2px solid #25D366; }
-  .phone-card { border: 2px solid #00b0f0; }
-  .email-card { border: 2px solid #60a5fa; }
+  .whatsapp-card { border: 2px solid #16a34a; }
+  .phone-card { border: 2px solid #e5c05b; }
+  .email-card { border: 2px solid #c5a059; }
   .contact-icon { font-size: 3rem; margin-bottom: 1rem; }
-  .contact-card h3 { color: #00b0f0; margin-bottom: 0.5rem; }
+  .contact-card h3 { color: #e5c05b; margin-bottom: 0.5rem; }
   .contact-value { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; }
-  .contact-desc { opacity: 0.8; font-size: 0.9rem; }
-  .contact-cta { display: inline-block; margin-top: 1rem; color: #00b0f0; font-weight: 600; }
+  .contact-desc { opacity: 0.85; font-size: 0.9rem; }
+  .contact-cta { display: inline-block; margin-top: 1rem; color: #e5c05b; font-weight: 600; }
   
   .steps-grid {
     display: grid;
@@ -165,8 +171,9 @@ const description = "Contatta ECOFUNDRIVE per prenotare un autista privato a Vil
     justify-content: center;
     width: 50px;
     height: 50px;
-    background: #00b0f0;
-    color: #000;
+    background: #0b0d17;
+    color: #e5c05b;
+    border: 1px solid #e5c05b;
     border-radius: 50%;
     font-size: 1.5rem;
     font-weight: 700;
@@ -177,7 +184,7 @@ const description = "Contatta ECOFUNDRIVE per prenotare un autista privato a Vil
     background: #f8fafc;
     border-radius: 12px;
     padding: 2rem;
-    border-left: 4px solid #00b0f0;
+    border-left: 4px solid #e5c05b;
   }
   .info-box ul { padding-left: 1.5rem; }
   .info-box li { margin-bottom: 0.75rem; }
@@ -198,7 +205,7 @@ const description = "Contatta ECOFUNDRIVE per prenotare un autista privato a Vil
     transition: all 0.3s ease;
   }
   .destinations-grid a:hover {
-    background: #00b0f0;
-    color: #000;
+    background: #0b0d17;
+    color: #e5c05b;
   }
 </style>

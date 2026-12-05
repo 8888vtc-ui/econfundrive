@@ -4,7 +4,7 @@ import PageHero from '../components/PageHero.astro';
 import SectionImageText from '../components/SectionImageText.astro';
 
 const title = "Chauffeur VTC pour hôtels & conciergeries | ECOFUNDRIVE";
-const description = "Partenariat privilégié pour concierges d'hôtels 4* et 5*, palaces, agences événementielles et capitaines de yachts sur la Côte d'Azur. Flotte Mercedes E & V, ligne 24/7 prioritaire.";
+const description = "Partenariat VTC pour conciergeries 4*/5*, palaces, capitaines de yachts et agences sur la Côte d'Azur. Flotte Mercedes 24/7.";
 const keywords = [
   'partenariat VTC hôtel Nice',
   'conciergerie chauffeur privé Cannes',
@@ -165,22 +165,26 @@ const schema = {
         </div>
 
         <form 
-          action="https://formspree.io/f/mqakvjnd" 
-          method="POST" 
+          name="partenaires"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          id="partenaires-form"
           class="widget-form-grid" 
           style="display: flex; flex-direction: column; gap: 1.25rem;"
         >
-          <input type="hidden" name="_subject" value="Nouvelle Demande Partenaire / Conciergerie ECOFUNDRIVE" />
+          <input type="hidden" name="form-name" value="partenaires" />
+          <p style="display:none;"><label>Ne pas remplir : <input name="bot-field" /></label></p>
 
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
             <div>
-              <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Nom de l'établissement / Société *</label>
-              <input type="text" name="etablissement" required placeholder="Ex: Hôtel Martinez, Yacht M/Y..." class="widget-input" style="width:100%;" />
+              <label for="part-etab" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Nom de l'établissement / Société *</label>
+              <input id="part-etab" type="text" name="etablissement" required placeholder="Ex: Hôtel Martinez, Yacht M/Y..." class="widget-input" style="width:100%;" />
             </div>
 
             <div>
-              <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Type d'activité *</label>
-              <select name="type_partenaire" required class="widget-input widget-select" style="width:100%;">
+              <label for="part-type" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Type d'activité *</label>
+              <select id="part-type" name="type_partenaire" required class="widget-input widget-select" style="width:100%;">
                 <option value="Hotel_Palace">Hôtel / Palace / Conciergerie Clefs d'Or</option>
                 <option value="Yachting">Yachting / Capitaine / Agence Maritime</option>
                 <option value="Evenementiel">Agence Événementielle / Congrès</option>
@@ -192,31 +196,35 @@ const schema = {
 
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
             <div>
-              <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Nom & Prénom du Référent *</label>
-              <input type="text" name="nom_referent" required placeholder="Ex: Jean Dupont (Chef Concierge)" class="widget-input" style="width:100%;" />
+              <label for="part-ref" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Nom & Prénom du Référent *</label>
+              <input id="part-ref" type="text" name="nom_referent" required placeholder="Ex: Jean Dupont (Chef Concierge)" class="widget-input" style="width:100%;" />
             </div>
 
             <div>
-              <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Numéro de téléphone direct *</label>
-              <input type="tel" name="telephone" required placeholder="+33 6 .. .. .. .." class="widget-input" style="width:100%;" />
+              <label for="part-tel" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Numéro de téléphone direct *</label>
+              <input id="part-tel" type="tel" name="telephone" required placeholder="+33 6 .. .. .. .." class="widget-input" style="width:100%;" />
             </div>
           </div>
 
           <div>
-            <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Email professionnel *</label>
-            <input type="email" name="email" required placeholder="concierge@hotel-prestige.com" class="widget-input" style="width:100%;" />
+            <label for="part-email" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Email professionnel *</label>
+            <input id="part-email" type="email" name="email" required placeholder="concierge@hotel-prestige.com" class="widget-input" style="width:100%;" />
           </div>
 
           <div>
-            <label style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Vos besoins spécifiques / Fréquence estimée</label>
-            <textarea name="message" rows="3" placeholder="Ex: Transferts réguliers aéroport pour nos suites, besoins de vans pour le Festival de Cannes, navettes équipage..." class="widget-input" style="width:100%;"></textarea>
+            <label for="part-msg" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Vos besoins spécifiques / Fréquence estimée</label>
+            <textarea id="part-msg" name="message" rows="3" placeholder="Ex: Transferts réguliers aéroport pour nos suites, besoins de vans pour le Festival de Cannes, navettes équipage..." class="widget-input" style="width:100%;"></textarea>
           </div>
 
-          <div style="margin-top: 0.5rem; text-align: center;">
-            <button type="submit" class="btn-gold" style="width: 100%; padding: 14px 28px; font-size: 1rem;">
+          <div style="margin-top: 0.5rem; text-align: center; display:flex; flex-direction:column; gap:0.75rem;">
+            <button type="submit" id="part-submit-btn" class="btn-gold" style="width: 100%; padding: 14px 28px; font-size: 1rem;">
               Demander l'Accès Partenaire Privilégié
             </button>
-            <p style="color: #94a3b8; font-size: 0.8rem; margin-top: 0.75rem;">
+            <a href="https://wa.me/33616552811?text=Bonjour%20ECOFUNDRIVE%2C%20je%20souhaite%20ouvrir%20un%20compte%20partenaire%20conciergerie%20%2F%20B2B." target="_blank" rel="noopener noreferrer" class="btn-outline" style="width: 100%; text-align:center;">
+              💬 Contact Direct Direction Partenaires (WhatsApp 24/7)
+            </a>
+            <div id="part-form-status" style="display:none; padding:0.9rem; border-radius:10px; font-weight:600;"></div>
+            <p style="color: #94a3b8; font-size: 0.8rem; margin-top: 0.25rem;">
               🔒 Confidentialité absolue garantie. Ligne directe conciergerie : <a href="tel:+33616552811" style="color: #e5c05b; text-decoration: underline;">06 16 55 28 11</a>
             </p>
           </div>
@@ -227,3 +235,52 @@ const schema = {
 
   </main>
 </BaseLayout>
+
+<script is:inline>
+function initPartenairesForm() {
+  const form = document.getElementById('partenaires-form');
+  const status = document.getElementById('part-form-status');
+  const btn = document.getElementById('part-submit-btn');
+  if (!form || form.dataset.boundPart === '1') return;
+  form.dataset.boundPart = '1';
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = 'Envoi en cours...';
+    }
+    try {
+      const resp = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      });
+      if (resp.ok) {
+        if (status) {
+          status.style.display = 'block';
+          status.style.background = '#064e3b';
+          status.style.color = '#d1fae5';
+          status.textContent = '✅ Demande partenaire enregistrée ! Notre direction vous contacte sous 2h.';
+        }
+        form.reset();
+      } else {
+        throw new Error('HTTP ' + resp.status);
+      }
+    } catch {
+      if (status) {
+        status.style.display = 'block';
+        status.style.background = '#7f1d1d';
+        status.style.color = '#fee2e2';
+        status.textContent = '❌ Envoi indisponible — contactez-nous directement sur WhatsApp ou au 06 16 55 28 11.';
+      }
+    }
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = "Demander l'Accès Partenaire Privilégié";
+    }
+  });
+}
+document.addEventListener('DOMContentLoaded', initPartenairesForm);
+document.addEventListener('astro:page-load', initPartenairesForm);
+</script>

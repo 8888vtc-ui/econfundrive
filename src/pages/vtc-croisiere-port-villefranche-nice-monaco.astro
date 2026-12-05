@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "VTC Port de Croisière Villefranche & Monaco | ECOFUNDRIVE";
+const description = "Chauffeur privé sortie paquebot à Villefranche-sur-Mer, Port Hercule Monaco et Port de Nice. Transferts aéroport et excursions escale Èze & Monte-Carlo.";
+const keywords = [
+  "VTC port de croisière Villefranche-sur-Mer",
+  "chauffeur privé escale croisière Nice Monaco",
+  "excursion sortie paquebot Villefranche Èze Monaco",
+  "transfert port Hercule Monaco aéroport Nice",
+  "VTC van 8 places terminal croisière Côte d'Azur"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transferts & Excursions Ports de Croisière Côte d'Azur",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Port de Villefranche-sur-Mer", "Port Hercule Monaco", "Port de Nice Lympia", "Port de Cannes"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Où le chauffeur nous attend-il à la sortie de la chaloupe à Villefranche-sur-Mer ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Votre chauffeur privé vous attend directement à la sortie de la gare maritime (quai des chaloupes de Villefranche-sur-Mer) avec une pancarte nominative, prêt à partir immédiatement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Garantissez-vous le retour au navire avant l'heure limite d'embarquement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Nos chauffeurs connaissent parfaitement les temps de trajet et les pics de circulation entre Monaco, Èze, Cannes et Villefranche afin de vous ramener au quai au minimum 45 à 60 minutes avant le dernier tender."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="tours"
+  canonical="/vtc-croisiere-port-villefranche-nice-monaco"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Excursions & Tours", url: "/excursions-tours" },
+    { name: "VTC Ports de Croisière", url: "/vtc-croisiere-port-villefranche-nice-monaco" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="VTC Ports de Croisière & Excursions d'Escale"
+    subtitle="Accueil direct au quai à Villefranche-sur-Mer, Port Hercule Monaco, Port de Nice et Cannes pour vos transferts ou tours privés sur-mesure."
+    backgroundImage="/assets/img/tours/tour-panoramique-corniche.webp"
+    badge="ESCALE CROISIÈRE • VILLEFRANCHE • MONACO • NICE"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">L'Alternative Privée aux Bus de Croisière</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Profitez de votre Escale sans Foule ni Attente</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Au lieu d'attendre le départ d'un autocar collectif de 50 personnes, voyagez à votre rythme en <strong>Berline Mercedes Classe E (1–3 pers.)</strong> ou en <strong>Van Mercedes Classe V (4–8 pers.)</strong> dès votre débarquement à Villefranche, Monaco ou Cannes. Prix fixe par véhicule, plus économique qu'une excursion vendue à bord dès 3 passagers.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/villefranche-monaco-cruise-port-excursions" style="color:#ffffff; text-decoration:underline;">Villefranche & Monaco Cruise Shore Excursions</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Excursions d'Escale Sur-Mesure (4h à 8h)"
+      image="/assets/img/tours/tour-patrimoine-monaco.webp"
+      alt="Excursion privée port de croisière Villefranche vers Èze et Monaco"
+      imageSide="right"
+      ctaText="Composer mon Escale"
+      ctaLink="/excursions-tours#planificateur-tour"
+    >
+      <p>
+        Organisez votre journée exactement selon l'horaire de votre paquebot (Royal Caribbean, Celebrity, MSC, Regent, Silversea, Ponant, Norwegian). Votre chauffeur garde vos achats en sécurité à bord à chaque arrêt.
+      </p>
+      <ul>
+        <li><strong>Circuit Classique (5h) :</strong> Villefranche → Village médiéval d'Èze & Parfumerie Fragonard → Monaco Monte-Carlo (Palais, Casino) → Retour Port.</li>
+        <li><strong>Circuit Grand Tour (8h) :</strong> Nice Promenade des Anglais & Vieux-Nice + Èze + Monaco + Saint-Jean-Cap-Ferrat.</li>
+        <li><strong>Option Côte Ouest (6h–8h) :</strong> Vieil Antibes, Saint-Paul-de-Vence & Croisette de Cannes.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Temps de Trajet & Transferts Ports ↔ Aéroport Nice (NCE)</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Port de Croisière</th>
+              <th style="padding:1rem; text-align:left;">Transfert Aéroport Nice (NCE)</th>
+              <th style="padding:1rem; text-align:left;">Tour Escale Recommandé</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Port de Villefranche-sur-Mer</strong></td>
+              <td style="padding:1rem;">25 – 30 min (avec prise en charge bagages)</td>
+              <td style="padding:1rem;">Èze + Monaco + Cap-Ferrat (4h à 6h)</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Port Hercule / Fontvieille (Monaco)</strong></td>
+              <td style="padding:1rem;">35 – 45 min</td>
+              <td style="padding:1rem;">Èze + Saint-Paul-de-Vence + Nice (6h)</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Port Lympia (Nice)</strong></td>
+              <td style="padding:1rem;">20 – 25 min</td>
+              <td style="padding:1rem;">Corniches, Èze, Monte-Carlo (4h à 8h)</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Port de Cannes (Quai Laubeuf)</strong></td>
+              <td style="padding:1rem;">35 – 45 min</td>
+              <td style="padding:1rem;">Grasse, Mougins & Saint-Paul-de-Vence (5h)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

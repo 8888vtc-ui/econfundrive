@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "Chauffeur Privé Palaces & Hôtels Côte d'Azur | ECOFUNDRIVE";
+const description = "Transferts VTC haut de gamme vers les palaces de la Côte d'Azur : Cap-Ferrat, Cap-Eden-Roc, Hôtel de Paris Monte-Carlo, Negresco & Martinez.";
+const keywords = [
+  'chauffeur privé palaces Côte d Azur',
+  'VTC Grand-Hôtel du Cap-Ferrat',
+  'transfert Hôtel du Cap-Eden-Roc Antibes',
+  'chauffeur Hôtel de Paris Monte-Carlo',
+  'VTC Hôtel Martinez Carlton Cannes Negresco Nice'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transferts Chauffeur Privé Palaces & Hôtels 5 Étoiles Côte d'Azur",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Saint-Jean-Cap-Ferrat", "Cap d'Antibes", "Monaco", "Cannes", "Nice", "Saint-Tropez"],
+      "description": description
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Vos chauffeurs connaissent-ils les protocoles d'accueil des Palaces ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, ECOFUNDRIVE collabore régulièrement avec les conciergeries Clefs d'Or. Chauffeurs en costume, véhicules Mercedes sombres sans marquage publicitaire et coordination directe avec les bagagistes de l'hôtel."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="chauffeur-palaces-luxe"
+  canonical="/chauffeur-palaces-luxe-cote-azur"
+  keywords={keywords}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Palaces Côte d'Azur", url: "/chauffeur-palaces-luxe-cote-azur" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Chauffeur Privé des Palaces de la Riviera"
+    subtitle="Service de transport discret aux standards Palace vers les hôtels 5 étoiles et villas privées du Cap-Ferrat, d'Antibes, de Monte-Carlo, de Cannes et de Saint-Tropez."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="STANDARDS PALACE • CONCIERGERIE • DISCRÉTION ABSOLUE"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Accueil VIP depuis l'Aéroport de Nice jusqu'à Votre Suite"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes Classe E devant palace Côte d'Azur"
+      imageSide="right"
+      ctaText="Réserver un Transfert Palace"
+      ctaLink="/contact#formulaire"
+    >
+      <p>
+        Chaque arrivée mérite un protocole irréprochable. Nos chauffeurs assurent vos liaisons directes sans attente entre l'<strong>Aéroport Nice Côte d'Azur (NCE)</strong> et les adresses les plus emblématiques de la French Riviera :
+      </p>
+      <ul>
+        <li><strong>Nice &amp; Cap-Ferrat :</strong> Grand-Hôtel du Cap-Ferrat (Four Seasons), La Réserve de Beaulieu, Hôtel Le Negresco, Anantara Plaza.</li>
+        <li><strong>Antibes &amp; Cannes :</strong> Hôtel du Cap-Eden-Roc, Hôtel Martinez, Carlton Cannes, Majestic Barrière, Château Saint-Martin.</li>
+        <li><strong>Monaco &amp; Saint-Tropez :</strong> Hôtel de Paris Monte-Carlo, Hôtel Hermitage, Hôtel de la Messardière, Hôtel Byblos, Cheval Blanc.</li>
+      </ul>
+      <p style="margin-top:1rem;">
+        <a href="/partenaires-conciergerie" style="color:#855b0c; font-weight:700;">→ Espace Partenaires &amp; Conciergeries Hôtelières</a>
+      </p>
+    </SectionImageText>
+  </main>
+</BaseLayout>
