@@ -39,6 +39,9 @@ Thumbs.db
 # Build artifacts
 *.log
 .cache/
+playwright-audit/
+playwright-seo-audit/
+playwright-nav-audit/
 
 netlify-token.txt
 *.txt
