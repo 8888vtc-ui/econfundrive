@@ -13,6 +13,22 @@ export interface Review {
 
 export const allReviews: Review[] = [
   {
+    author: "Misterprompt.contact",
+    rating: 5,
+    reviewBody: "Service fiable et très agréable. Conduite très fluide en véhicule électrique, avec un chauffeur à la fois discret, sympathique et très professionnel. Le trajet s’est déroulé dans une ambiance agréable et rassurante, ce qui est vraiment appréciable. C’est rare de trouver un service aussi fiable et de qualité sur la Côte d’Azur, et cette expérience a largement dépassé mes attentes. Je recommande sans hésiter pour ceux qui recherchent un transport confortable et serein.",
+    datePublished: "2026-12-05",
+    service: "Chauffeur privé",
+    language: "fr"
+  },
+  {
+    author: "Virginie Lacamp",
+    rating: 5,
+    reviewBody: "Superbe aventure avec Fundrive. Une expérience fun parfaite... vraiment surprise par la qualité du véhicule... aventure garantie dans de très bonnes conditions.",
+    datePublished: "2026-05-01",
+    service: "Chauffeur privé",
+    language: "fr"
+  },
+  {
     author: "Belladii",
     rating: 5,
     reviewBody: "Excellent driver",

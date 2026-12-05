@@ -37,7 +37,7 @@ const breadcrumbItems = [
           <div class="rating-display">
             <div class="rating-stars">★★★★★</div>
             <div class="rating-value">5.0 / 5.0</div>
-            <div class="rating-count">27 avis sur Trustindex</div>
+            <div class="rating-count">28 avis sur Trustindex</div>
             <div class="rating-source">
               <span>Sources : </span>
               <a href="https://www.trustindex.io/reviews/ecofundrive.com" target="_blank" rel="noopener noreferrer" class="trustindex-link">
@@ -114,6 +114,78 @@ const breadcrumbItems = [
         </div>
       </section>
 
+      <section class="review-submit-section" id="laisser-un-avis">
+        <div class="review-submit-card">
+          <h2>Laisser un avis client</h2>
+          <p class="review-submit-intro">Vous avez voyagé avec ECOFUNDRIVE ? Partagez votre expérience directement sur notre site.</p>
+
+          <form
+            name="avis-clients"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="review-submit-form"
+            id="avis-clients-form"
+          >
+            <input type="hidden" name="form-name" value="avis-clients" />
+            <p class="hidden" aria-hidden="true">
+              <label>Ne pas remplir : <input name="bot-field" /></label>
+            </p>
+
+            <div class="review-form-grid">
+              <div class="review-field">
+                <label for="review-author">Nom ou Prénom *</label>
+                <input type="text" id="review-author" name="author" required placeholder="Ex : Marc L." />
+              </div>
+
+              <div class="review-field">
+                <label for="review-rating">Note *</label>
+                <select id="review-rating" name="rating" required>
+                  <option value="5">★★★★★ — 5 / 5 (Excellent)</option>
+                  <option value="4">★★★★☆ — 4 / 5 (Très bien)</option>
+                  <option value="3">★★★☆☆ — 3 / 5 (Correct)</option>
+                  <option value="2">★★☆☆☆ — 2 / 5 (Moyen)</option>
+                  <option value="1">★☆☆☆☆ — 1 / 5 (Décevant)</option>
+                </select>
+              </div>
+
+              <div class="review-field">
+                <label for="review-location">Trajet effectué</label>
+                <input type="text" id="review-location" name="location" placeholder="Ex : Aéroport Nice → Monaco" />
+              </div>
+
+              <div class="review-field">
+                <label for="review-service">Type de prestation</label>
+                <select id="review-service" name="service">
+                  <option value="Transfert aéroport">Transfert aéroport</option>
+                  <option value="Mise à disposition">Mise à disposition</option>
+                  <option value="Excursion privée">Excursion privée</option>
+                  <option value="Transport business / Congrès">Transport business / Congrès</option>
+                  <option value="Autre trajet">Autre trajet</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="review-field">
+              <label for="review-body">Votre commentaire *</label>
+              <textarea
+                id="review-body"
+                name="reviewBody"
+                rows="4"
+                required
+                placeholder="Ponctualité, confort du véhicule, accueil du chauffeur..."
+              ></textarea>
+            </div>
+
+            <div class="review-submit-actions">
+              <button type="submit" class="btn btn-gold" id="review-submit-btn">Envoyer mon avis</button>
+            </div>
+
+            <div id="review-form-status" class="review-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
       <section class="contact-section">
         <h2>Réservez votre chauffeur privé</h2>
         <p>Rejoignez nos clients satisfaits et réservez dès maintenant votre transfert VTC sur la Côte d'Azur.</p>
@@ -125,5 +197,160 @@ const breadcrumbItems = [
     </div>
   </main>
 </BaseLayout>
+
+<style>
+  .review-submit-section {
+    margin: 3rem 0;
+  }
+
+  .review-submit-card {
+    background: linear-gradient(145deg, rgba(20, 20, 28, 0.96), rgba(10, 10, 15, 0.98));
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+  }
+
+  .review-submit-card h2 {
+    color: #d4af37;
+    margin-bottom: 0.5rem;
+    text-align: center;
+  }
+
+  .review-submit-intro {
+    color: #c8c8d8;
+    text-align: center;
+    margin-bottom: 1.75rem;
+  }
+
+  .review-submit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+    max-width: 780px;
+    margin: 0 auto;
+  }
+
+  .review-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .review-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .review-field label {
+    color: #f3e5ab;
+    font-size: 0.92rem;
+    font-weight: 600;
+  }
+
+  .review-field input,
+  .review-field select,
+  .review-field textarea {
+    width: 100%;
+    padding: 0.8rem 0.95rem;
+    border-radius: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    background: rgba(8, 8, 13, 0.92);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.96rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .review-field input:focus,
+  .review-field select:focus,
+  .review-field textarea:focus {
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.16);
+  }
+
+  .review-submit-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 0.35rem;
+  }
+
+  .review-form-status {
+    text-align: center;
+    font-size: 0.95rem;
+    min-height: 1.4rem;
+  }
+
+  .review-form-status.success {
+    color: #8ce99a;
+  }
+
+  .review-form-status.error {
+    color: #ff8787;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  @media (max-width: 680px) {
+    .review-submit-card {
+      padding: 1.35rem;
+    }
+
+    .review-form-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script is:inline>
+  (() => {
+    const bindReviewForm = () => {
+      const form = document.getElementById('avis-clients-form');
+      if (!form || form.dataset.bound === 'true') return;
+      form.dataset.bound = 'true';
+
+      const statusEl = document.getElementById('review-form-status');
+      const submitBtn = document.getElementById('review-submit-btn');
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        if (!statusEl || !submitBtn) return;
+
+        submitBtn.disabled = true;
+        statusEl.className = 'review-form-status';
+        statusEl.textContent = 'Envoi en cours...';
+
+        try {
+          const formData = new FormData(form);
+          const response = await fetch('/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams(formData).toString(),
+          });
+
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+          }
+
+          form.reset();
+          statusEl.className = 'review-form-status success';
+          statusEl.textContent = 'Merci ! Votre avis a bien été envoyé et sera publié après vérification.';
+        } catch (_err) {
+          statusEl.className = 'review-form-status error';
+          statusEl.textContent = 'Une erreur est survenue. Vous pouvez aussi nous écrire à contact@ecofundrive.com.';
+        } finally {
+          submitBtn.disabled = false;
+        }
+      });
+    };
+
+    document.addEventListener('astro:page-load', bindReviewForm);
+    bindReviewForm();
+  })();
+</script>
 
 
