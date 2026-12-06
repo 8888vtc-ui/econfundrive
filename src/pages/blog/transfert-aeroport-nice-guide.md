@@ -61,7 +61,20 @@ Suivez les panneaux « TAXIS » jusqu’à la station. L’aéroport recommande 
 
 Un transfert pré-réservé peut être adapté si vous souhaitez organiser le trajet à l’avance, voyagez en groupe ou avez des besoins particuliers. Le point de rencontre dépend des consignes du transporteur et des règles d’accès en vigueur à l’aéroport : confirmez-le avant le départ et suivez les instructions reçues.
 
-Pour obtenir un devis adapté, précisez le terminal, le numéro de vol, l’adresse de destination, le nombre de passagers et les bagages. Pour une famille, indiquez aussi l’âge des enfants et les sièges nécessaires. Vous pouvez [demander un devis à ECOFUNDRIVE](/contact) ou consulter notre [comparatif VTC et taxi à l’aéroport de Nice](/guide-vtc-ou-taxi-aeroport-nice).
+Pour obtenir un devis adapté, précisez le terminal, le numéro de vol, l’adresse de destination, le nombre de passagers et les bagages. Pour une famille, indiquez aussi l’âge des enfants et les sièges nécessaires. Vous pouvez [réserver un chauffeur VTC à Nice](/vtc-nice), consulter nos [tarifs VTC aéroport Nice à prix fixe](/vtc-aeroport-nice-prix) ou lire notre [comparatif VTC et taxi à l’aéroport de Nice](/guide-vtc-ou-taxi-aeroport-nice).
+
+Si vous arrivez en groupe ou avec des valises volumineuses, prévoyez un [van Mercedes Classe V 8 places avec grand coffre depuis l’aéroport de Nice](/vtc-van-8-places-bagages-golf-ski-cote-azur). Pour un atterrissage tardif ou un décollage très tôt, notre service de [chauffeur privé 24h/24 à Nice](/chauffeur-24h-nice) assure la prise en charge de nuit comme de jour.
+
+## Liaisons fréquentes depuis l’aéroport de Nice
+
+Selon votre destination finale sur la Côte d’Azur, vous pouvez anticiper votre trajet vers les principaux pôles :
+
+- [transfert VTC aéroport Nice vers Cannes](/transfert-nice-aeroport-cannes) (congrès, Croisette, hôtels) et notre guide [navette aéroport Nice Cannes, Monaco, Menton](/blog/navette-aeroport-nice-cannes-menton-monaco) ;
+- [transfert VTC aéroport Nice vers Monaco](/transfert-nice-aeroport-monaco) (Monte-Carlo, Port Hercule, héliport) ;
+- [navette aéroport Nice vers Fréjus et Saint-Raphaël](/blog/navette-aeroport-nice-frejus-saint-raphael) (option [Tesla Model Y Navette Éco](/blog/vtc-tesla-model-y-eco-cote-azur-aeroport-nice)) ;
+- [transfert privé aéroport Nice vers Saint-Tropez](/transfert-nice-aeroport-saint-tropez) et [liaisons longue distance Nice Milan / Marseille](/blog/transfert-longue-distance-nice-milan-marseille-saint-tropez) ;
+- [transfert aéroport Nice vers les stations de ski Isola 2000 et Auron](/vtc-stations-ski-isola-2000-auron-nice) ([guide ski Valberg / Auron / Isola](/blog/navette-aeroport-nice-ski-isola-2000-auron-valberg)) ;
+- [demander un devis VTC personnalisé](/contact) pour toute autre commune des Alpes-Maritimes ou du Var.
 
 ## À l’arrivée : une séquence simple pour éviter les erreurs
 

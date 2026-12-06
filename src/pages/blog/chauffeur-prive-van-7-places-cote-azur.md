@@ -10,7 +10,7 @@ readingTime: 4
 tags: ["chauffeur privé van Côte d'Azur", "VTC van Nice", "chauffeur privé groupe", "van avec chauffeur Cannes"]
 ---
 
-Un trajet en groupe sur la Côte d’Azur demande de vérifier le nombre de places, les bagages et l'itinéraire avant de confirmer le véhicule. ECOFUNDRIVE propose des trajets privés avec berline ou van selon les disponibilités.
+Un trajet en groupe sur la Côte d’Azur demande de vérifier le nombre de places, les bagages et l'itinéraire avant de confirmer le véhicule. ECOFUNDRIVE propose des trajets privés en berline ou en [van Mercedes Classe V 8 places avec bagages, golf et ski](/vtc-van-8-places-bagages-golf-ski-cote-azur) selon les disponibilités.
 
 ## Choisir un véhicule adapté
 
@@ -31,9 +31,9 @@ Si un siège enfant est nécessaire, transmettez l'âge et la taille de l'enfant
 
 ## Quel service demander ?
 
-Vous pouvez demander un trajet simple, un aller-retour ou une mise à disposition. Indiquez la durée et les étapes souhaitées pour recevoir les modalités correspondant à votre besoin.
+Vous pouvez demander un trajet simple, un aller-retour ou une [mise à disposition de chauffeur privé sur la Côte d’Azur](/mise-a-disposition-chauffeur-cote-azur). Indiquez la durée et les étapes souhaitées pour recevoir les modalités correspondant à votre besoin.
 
-ECOFUNDRIVE dessert notamment Nice, Cannes, Monaco, Antibes et Saint-Tropez. Pour les trajets vers une autre destination, précisez-la dans votre demande afin de vérifier la disponibilité.
+ECOFUNDRIVE dessert notamment [Nice](/vtc-nice), [Cannes](/vtc-cannes), [Monaco](/vtc-monaco), [Antibes](/vtc-antibes) et [Saint-Tropez](/vtc-saint-tropez). Pour les trajets vers une autre destination ou un [transfert aéroport Nice à tarif fixe](/vtc-aeroport-nice-prix), précisez-la dans votre demande afin de vérifier la disponibilité.
 
 ## Vérifier le tarif
 

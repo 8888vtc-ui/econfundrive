@@ -50,3 +50,10 @@
   for = "/*.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# Redirection permanente www -> sans www (domaine canonique)
+[[redirects]]
+  from = "https://www.ecofundrive.com/*"
+  to = "https://ecofundrive.com/:splat"
+  status = 301
+  force = true

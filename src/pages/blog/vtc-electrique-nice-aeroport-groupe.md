@@ -26,13 +26,15 @@ Le point de rendez-vous et les coordonnées utiles sont confirmés lors de la r�
 
 ## Vérifier la capacité du véhicule
 
-Les berlines et vans présentés sur la page [Notre flotte](/notre-flotte) ont des capacités différentes. Le nombre de passagers transportable avec leurs bagages dépend du véhicule et de sa configuration : faites confirmer le véhicule correspondant à votre groupe avant le départ.
+Les berlines et vans présentés sur la page [Notre flotte](/notre-flotte) ont des capacités différentes, notamment notre [van Mercedes Classe V 8 places pour groupes, bagages, golf et ski](/vtc-van-8-places-bagages-golf-ski-cote-azur). Le nombre de passagers transportable avec leurs bagages dépend du véhicule et de sa configuration : faites confirmer le véhicule correspondant à votre groupe avant le départ.
+
+Pour les vols tardifs ou matinaux, notre service de [chauffeur privé 24h/24 à Nice](/chauffeur-24h-nice) assure votre accueil au terminal à toute heure.
 
 Si un siège enfant est nécessaire, indiquez l'âge et la taille de l'enfant lors de la demande. En France, les enfants de moins de 10 ans doivent être installés dans un dispositif homologué adapté à leur morphologie et à leur poids ; les règles et exceptions figurent sur [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F628).
 
 ## Consulter les tarifs
 
-Les tarifs indicatifs publiés sont accessibles sur la page [Tarifs](/tarifs). Demandez un devis pour confirmer le prix en fonction de votre destination, du véhicule et des conditions de prise en charge.
+Les tarifs indicatifs publiés sont accessibles sur la page [Tarifs](/tarifs) et sur notre page dédiée aux [prix d’un VTC depuis l’aéroport de Nice](/vtc-aeroport-nice-prix). Demandez un devis pour confirmer le prix vers votre destination : [transfert aéroport Nice – Monaco](/transfert-nice-aeroport-monaco), [transfert aéroport Nice – Cannes](/transfert-nice-aeroport-cannes), [transfert aéroport Nice – Saint-Tropez](/transfert-nice-aeroport-saint-tropez) ou [transfert vers les stations de ski Isola 2000 et Auron](/vtc-stations-ski-isola-2000-auron-nice).
 
 ## Questions fréquentes
 

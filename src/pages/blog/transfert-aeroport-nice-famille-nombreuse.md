@@ -26,7 +26,7 @@ Ces détails permettent de vérifier la capacité du véhicule et les conditions
 
 ## Choisir un véhicule adapté au groupe
 
-La [page de notre flotte](/notre-flotte) présente les catégories de véhicules et leurs capacités annoncées. La capacité réellement adaptée dépend aussi des bagages et de la configuration demandée : indiquez ces éléments pour que le véhicule soit confirmé dans le devis.
+La [page de notre flotte](/notre-flotte) et notre guide dédié au [van 8 places avec grand coffre pour familles et bagages](/vtc-van-8-places-bagages-golf-ski-cote-azur) présentent les catégories de véhicules et leurs capacités annoncées. La capacité réellement adaptée dépend aussi des bagages et de la configuration demandée : indiquez ces éléments pour que le véhicule soit confirmé dans le devis.
 
 Pour les poussettes ou les bagages volumineux, donnez si possible leur nombre et leurs dimensions approximatives. Ne présumez pas qu’un véhicule peut accueillir simultanément le nombre maximal de passagers et tous les bagages sans validation préalable.
 
@@ -38,7 +38,7 @@ Si un siège enfant ou un rehausseur est nécessaire, indiquez l’âge et la ta
 
 ## Vérifier le tarif du trajet
 
-Les tarifs indicatifs et les itinéraires disponibles sont présentés sur la page [Tarifs](/tarifs). Demandez un devis pour confirmer le prix correspondant à l’adresse exacte, au véhicule et aux conditions de votre trajet.
+Les tarifs indicatifs et les itinéraires disponibles sont présentés sur la page [Tarifs](/tarifs) ainsi que sur notre grille des [prix VTC depuis l’aéroport de Nice](/vtc-aeroport-nice-prix). Demandez un devis pour confirmer le prix correspondant à votre destination, par exemple un [chauffeur privé VTC à Nice](/vtc-nice), un [transfert aéroport Nice vers Cannes](/transfert-nice-aeroport-cannes) ou un [transfert aéroport Nice vers Monaco](/transfert-nice-aeroport-monaco). Pour organiser vos sorties sur place, consultez aussi notre [guide journée en famille sur la Côte d’Azur](/guide-journee-famille-cote-d-azur).
 
 ## Questions fréquentes
 

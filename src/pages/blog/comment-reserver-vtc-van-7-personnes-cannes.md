@@ -10,7 +10,7 @@ readingTime: 4
 tags: ["réserver VTC van Cannes", "VTC groupe Cannes", "chauffeur privé Cannes", "transfert Cannes"]
 ---
 
-Pour réserver un chauffeur privé à Cannes, transmettez votre itinéraire et les besoins du groupe avant le trajet. ECOFUNDRIVE confirme la disponibilité, le véhicule adapté et le tarif dans le devis.
+Pour réserver un [chauffeur privé VTC à Cannes](/vtc-cannes), transmettez votre itinéraire et les besoins du groupe avant le trajet. ECOFUNDRIVE confirme la disponibilité, le [van 8 places adapté aux bagages](/vtc-van-8-places-bagages-golf-ski-cote-azur) et le tarif dans le devis.
 
 ## Les détails à préparer
 
@@ -31,7 +31,7 @@ Consultez la page [Notre flotte](/notre-flotte) pour connaître les catégories 
 
 ## Réserver à l'avance
 
-Un trajet en VTC nécessite une réservation préalable. Le [site officiel Service-Public.fr](https://entreprendre.service-public.gouv.fr/vosdroits/F31027) précise qu'un chauffeur VTC ne peut pas prendre en charge un client qui n'a pas réservé sa course à l'avance. Pendant les congrès, festivals et périodes de forte demande, contactez le transporteur dès que votre programme est connu afin de vérifier les disponibilités.
+Un trajet en VTC nécessite une réservation préalable. Le [site officiel Service-Public.fr](https://entreprendre.service-public.gouv.fr/vosdroits/F31027) précise qu'un chauffeur VTC ne peut pas prendre en charge un client qui n'a pas réservé sa course à l'avance. Pendant les congrès, festivals et périodes de forte demande (MIPIM, Cannes Lions, Festival), contactez notre service de [flotte VTC pour congrès et événements à Cannes](/vtc-cannes-lions-mipem-evenements-flotte) dès que votre programme est connu afin de vérifier les disponibilités.
 
 ## Consulter les tarifs et demander un devis
 
@@ -49,11 +49,11 @@ Les capacités annoncées selon les véhicules sont indiquées sur la page [Notr
 
 ### Quel est le prix d'un transfert entre Nice et Cannes ?
 
-Consultez les tarifs indicatifs sur la page [Tarifs](/tarifs) et demandez un devis pour confirmer le véhicule et le prix correspondant à vos adresses et conditions de trajet.
+Consultez notre page dédiée au [transfert VTC aéroport Nice – Cannes](/transfert-nice-aeroport-cannes) ainsi que les tarifs indicatifs sur la page [Tarifs](/tarifs), puis demandez un devis pour confirmer le véhicule et le prix correspondant à vos adresses.
 
 ### Peut-on demander plusieurs étapes ou une mise à disposition ?
 
-Indiquez les étapes et la durée souhaitées dans votre demande. ECOFUNDRIVE vous confirmera la disponibilité et les modalités dans le devis.
+Indiquez les étapes et la durée souhaitées dans votre demande de [mise à disposition de chauffeur privé à Cannes et sur la Côte d’Azur](/mise-a-disposition-chauffeur-cote-azur). ECOFUNDRIVE vous confirmera la disponibilité et les modalités dans le devis.
 
 ## Demander un devis
 

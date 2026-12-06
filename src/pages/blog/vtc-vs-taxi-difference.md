@@ -16,7 +16,7 @@ VTC et taxi répondent à des règles et à des usages différents. Pour choisir
 
 Un trajet en VTC doit être réservé avant la prise en charge. Le chauffeur ne peut pas accepter un client qui n'a pas réservé sa course à l'avance, comme l'indique la fiche officielle [Devenir chauffeur de VTC – Service-Public.fr](https://entreprendre.service-public.gouv.fr/vosdroits/F31027).
 
-Lors d'une réservation, demandez la confirmation écrite de l'itinéraire, du véhicule, du tarif et des conditions applicables. Pour ECOFUNDRIVE, les tarifs publiés sont présentés sur la page [Tarifs](/tarifs).
+Lors d'une réservation, demandez la confirmation écrite de l'itinéraire, du véhicule, du tarif et des conditions applicables. Pour ECOFUNDRIVE, les tarifs publiés sont présentés sur la page [Tarifs](/tarifs) et détaillés sur notre page [prix VTC aéroport Nice](/vtc-aeroport-nice-prix). Vous pouvez également consulter notre [comparatif VTC, taxi et Uber à Nice](/comparatif-vtc-taxi-uber-nice) ou notre [guide VTC ou taxi à l'aéroport de Nice](/guide-vtc-ou-taxi-aeroport-nice).
 
 ## Le taxi : des tarifs réglementés
 
@@ -39,4 +39,4 @@ Dans les deux cas, indiquez le nombre de passagers, les bagages, les adresses ex
 
 ## Demander un devis VTC
 
-Pour un trajet avec ECOFUNDRIVE, consultez la page [Tarifs](/tarifs) puis envoyez votre itinéraire via le [formulaire de contact](/contact) ou par [WhatsApp](https://wa.me/33616552811). Le devis permet de confirmer les modalités avant réservation.
+Pour un trajet avec ECOFUNDRIVE, consultez la page [Tarifs](/tarifs), réservez votre [chauffeur privé VTC à Nice](/vtc-nice) ou notre service de [chauffeur anglophone à Nice](/chauffeur-anglais-nice), puis envoyez votre itinéraire via le [formulaire de contact](/contact) ou par [WhatsApp](https://wa.me/33616552811). Le devis permet de confirmer les modalités avant réservation.
