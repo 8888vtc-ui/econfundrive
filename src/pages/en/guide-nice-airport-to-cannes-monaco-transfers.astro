@@ -1,0 +1,96 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Nice Airport Transfer to Cannes & Monaco | ECOFUNDRIVE";
+const description = "Direct Nice Airport transfer to Cannes (from €75) and Monaco (from €85) plus return trips to NCE Airport in Mercedes Sedan, V-Class Van or Tesla Eco.";
+const keywords = [
+  'nice airport transfer to cannes',
+  'nice airport transfer to monaco',
+  'cannes to nice airport transfer',
+  'monaco to nice airport transfer',
+  'Nice Airport private transfer rates'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Nice Airport Transfer to Cannes & Monaco",
+  "provider": { "@type": "Organization", "name": "ECOFUNDRIVE" },
+  "areaServed": ["Nice Côte d'Azur Airport (NCE)", "Cannes", "Monaco", "Monte-Carlo", "Antibes"],
+  "description": "Two-way private chauffeur transfers between Nice Airport, Cannes and Monaco."
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="guide-nice-airport-to-cannes-monaco-transfers"
+  canonical="/en/guide-nice-airport-to-cannes-monaco-transfers"
+  lang="en"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en" },
+    { name: "Guides", url: "/en/guides" },
+    { name: "Cannes & Monaco Airport Transfers", url: "/en/guide-nice-airport-to-cannes-monaco-transfers" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Nice Airport ↔ Cannes & Monaco Transfers"
+    subtitle="Fixed-price door-to-door transfers in both directions: Airport Arrivals and early-morning Hotel / Yacht / Congress Departures."
+    backgroundImage="/assets/img/destinations/destination-monaco.webp"
+    badge="CANNES FROM €75 • MONACO FROM €85"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Nice Airport Transfer to Cannes (30–40 min)"
+      image="/assets/img/destinations/cannes-palais-festivals.webp"
+      alt="Nice Airport transfer to Cannes Croisette"
+      imageSide="right"
+      ctaText="Book Nice ↔ Cannes"
+      ctaLink="/en/nice-airport-to-cannes-transfer"
+    >
+      <p>
+        Whether arriving for MIPIM, Cannes Lions, Cannes Film Festival, or a luxury stay on La Croisette, our <strong>Nice Airport transfer to Cannes</strong> drops you directly at your hotel, villa or Palais des Festivals entrance.
+      </p>
+      <ul>
+        <li><strong>Mercedes E-Class (1–3 pax):</strong> €75 fixed | <strong>V-Class Van (4–8 pax):</strong> €110 fixed;</li>
+        <li><strong>Cannes to Nice Airport return transfers:</strong> 24/7 early-morning pickups with luggage assistance;</li>
+        <li><strong>Multi-vehicle congress logistics:</strong> see <a href="/en/cannes-lions-mipim-corporate-fleet-chauffeur">Cannes Corporate Fleet</a>.</li>
+      </ul>
+    </SectionImageText>
+
+    <SectionImageText
+      title="Nice Airport Transfer to Monaco (30–40 min)"
+      image="/assets/img/destinations/monaco-casino.webp"
+      alt="Nice Airport transfer to Monaco Monte-Carlo"
+      imageSide="left"
+      ctaText="Book Nice ↔ Monaco"
+      ctaLink="/en/nice-airport-to-monaco-transfer"
+    >
+      <p>
+        Travel smoothly along the A8 or scenic Basse Corniche to Monte-Carlo, Port Hercule, or Fontvieille Heliport. Our <strong>Nice Airport transfer to Monaco</strong> includes full flight monitoring and zero traffic-jam surcharges.
+      </p>
+      <ul>
+        <li><strong>Mercedes E-Class (1–3 pax):</strong> €85 fixed | <strong>V-Class Van (4–8 pax):</strong> €120 fixed;</li>
+        <li><strong>Monaco to Nice Airport transfers:</strong> punctual hotel, yacht berth &amp; heliport pickups;</li>
+        <li><strong>Yacht Show &amp; Grand Prix:</strong> see <a href="/en/monaco-yacht-show-car-service-heliport">Monaco Yacht Show &amp; Heliport Service</a>.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-lg bg-gold-light rounded-lg">
+      <h3 class="h4 mb-md text-center">Related Riviera Airport Services</h3>
+      <div class="grid-4-cols-responsive text-sm text-center">
+        <a href="/en/rates" class="text-dark hover-gold">Full Rate Table</a>
+        <a href="/en/guide-nice-airport-chauffeur-car-service" class="text-dark hover-gold">Nice Airport Car Service</a>
+        <a href="/en/antibes-private-driver" class="text-dark hover-gold">Nice Airport to Antibes</a>
+        <a href="/en/menton-private-driver" class="text-dark hover-gold">Nice Airport to Menton</a>
+        <a href="/en/fleet#tesla-model-y" class="text-dark hover-gold">Tesla Model Y Eco Shuttle</a>
+        <a href="/en/booking" class="text-dark hover-gold">Reserve Online</a>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

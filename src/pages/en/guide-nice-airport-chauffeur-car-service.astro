@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Nice Airport Chauffeur & Car Service | ECOFUNDRIVE";
+const description = "Book a Nice Airport chauffeur & car service (NCE) 24/7. Fixed fares, Terminal 1 & 2 meet & greet, Mercedes sedans, 8-seater vans & Tesla Eco Shuttle.";
+const keywords = [
+  'nice airport chauffeur service',
+  'nice airport car service',
+  'nice airport limo service',
+  'private driver nice france',
+  'Nice Airport NCE private transfer'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Nice Airport Chauffeur & Car Service",
+  "provider": { "@type": "Organization", "name": "ECOFUNDRIVE" },
+  "areaServed": ["Nice", "Nice Côte d'Azur Airport (NCE)", "Cannes", "Monaco", "Antibes", "Saint-Tropez"],
+  "description": "24/7 private chauffeur and car service at Nice Côte d'Azur Airport with fixed upfront pricing."
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="guide-nice-airport-chauffeur-car-service"
+  canonical="/en/guide-nice-airport-chauffeur-car-service"
+  lang="en"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en" },
+    { name: "Guides", url: "/en/guides" },
+    { name: "Nice Airport Chauffeur Service", url: "/en/guide-nice-airport-chauffeur-car-service" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="Nice Airport Chauffeur & Car Service"
+    subtitle="Seamless 24/7 arrivals & departures at Nice Côte d'Azur Airport (NCE) Terminal 1, Terminal 2 & Private Aviation FBO."
+    backgroundImage="/assets/img/hero/hero-aeroport-nice.webp"
+    badge="NCE TERMINAL 1 & 2 • FIXED FARE • 24/7"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Executive Car Service at Nice Côte d'Azur Airport"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Nice Airport chauffeur service Mercedes E-Class"
+      imageSide="right"
+      ctaText="Book Your Airport Chauffeur"
+      ctaLink="/en/booking"
+    >
+      <p>
+        Skip taxi queues and unpredictable ride-hailing surge pricing. Our <strong>Nice Airport car service</strong> guarantees a dedicated English-speaking chauffeur waiting at Arrivals with a personalised name sign and live flight tracking.
+      </p>
+      <ul>
+        <li><strong>60 minutes complimentary airport wait time</strong> after touchdown;</li>
+        <li><strong>Fixed all-inclusive rates</strong> (tolls, luggage and VAT included);</li>
+        <li><strong>Private Jet FBO pickups</strong> available — see our <a href="/en/private-jet-fbo-chauffeur-nice-cannes">Private Jet FBO Chauffeur</a> page.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl">
+      <h2 class="text-center mb-lg">Choose Your Nice Airport Vehicle</h2>
+      <div class="grid-3-cols">
+        <div class="p-4 bg-light rounded">
+          <h3>Mercedes E-Class Sedan (1–3 pax)</h3>
+          <p>Discreet executive limo service for solo travellers, couples and corporate arrivals. Wi-Fi, water and chargers on board.</p>
+          <a href="/en/fleet" class="text-dark hover-gold">Explore Mercedes Fleet →</a>
+        </div>
+        <div class="p-4 bg-light rounded">
+          <h3>Mercedes V-Class Van (4–8 pax)</h3>
+          <p>Extra-long 8-seater van for families, yacht crews, golf bags and ski cases. <a href="/en/mercedes-v-class-8-seater-van-nice-airport">See 8-Seater Van details →</a></p>
+        </div>
+        <div class="p-4 bg-light rounded">
+          <h3>Tesla Model Y Eco Shuttle (1–4 pax)</h3>
+          <p>100% electric value shuttle on advance booking (24h–48h) for Cannes, Antibes, Fréjus &amp; Menton. <a href="/en/fleet#tesla-model-y">See Eco Tesla →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg bg-gold-light rounded-lg">
+      <h3 class="h4 mb-md text-center">Popular Nice Airport Routes &amp; Rates</h3>
+      <div class="grid-4-cols-responsive text-sm text-center">
+        <a href="/en/rates" class="text-dark hover-gold">Fixed Airport Rates</a>
+        <a href="/en/nice-private-driver" class="text-dark hover-gold">Nice City Private Driver</a>
+        <a href="/en/nice-airport-to-cannes-transfer" class="text-dark hover-gold">Nice Airport to Cannes</a>
+        <a href="/en/nice-airport-to-monaco-transfer" class="text-dark hover-gold">Nice Airport to Monaco</a>
+        <a href="/en/nice-airport-to-saint-tropez-transfer" class="text-dark hover-gold">Nice Airport to St-Tropez</a>
+        <a href="/en/guide-nice-airport-to-cannes-monaco-transfers" class="text-dark hover-gold">Cannes &amp; Monaco Return Guide</a>
+        <a href="/en/hourly-chauffeur-service-french-riviera" class="text-dark hover-gold">Hourly Chauffeur Service</a>
+        <a href="/en/booking" class="text-dark hover-gold">Book Online Now</a>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

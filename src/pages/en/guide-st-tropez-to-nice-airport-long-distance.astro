@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "St-Tropez to Nice Airport & Long Distance | ECOFUNDRIVE";
+const description = "Private chauffeur transfers between Saint-Tropez, Fréjus, Isola 2000, Milan, Marseille and Nice Airport (NCE). Mercedes sedans, 8-seater vans & Tesla Eco.";
+const keywords = [
+  'st tropez to nice airport transfer',
+  'nice airport to st tropez transfer',
+  'nice airport to isola 2000 transfer',
+  'long distance private driver Nice Airport',
+  'nice to milan private transfer'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Saint-Tropez & Long-Distance Nice Airport Transfers",
+  "provider": { "@type": "Organization", "name": "ECOFUNDRIVE" },
+  "areaServed": ["Saint-Tropez", "Sainte-Maxime", "Fréjus", "Isola 2000", "Auron", "Milan", "Marseille", "Nice Côte d'Azur Airport (NCE)"],
+  "description": "High-distance private transfers to and from Nice Airport across the Var, French Alps, Provence and Northern Italy."
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="guide-st-tropez-to-nice-airport-long-distance"
+  canonical="/en/guide-st-tropez-to-nice-airport-long-distance"
+  lang="en"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en" },
+    { name: "Guides", url: "/en/guides" },
+    { name: "St-Tropez & Long Distance", url: "/en/guide-st-tropez-to-nice-airport-long-distance" }
+  ]}
+  schema={schema}
+>
+  <PageHero
+    title="St-Tropez, Var, Alps & Italy Airport Transfers"
+    subtitle="High-comfort long-distance private transfers to and from Nice Côte d'Azur Airport (NCE), private villas, ski resorts and cruise ports."
+    backgroundImage="/assets/img/destinations/destination-saint-tropez.webp"
+    badge="ST-TROPEZ • VAR • SKI • ITALY"
+  />
+
+  <main id="main-content" class="page-content">
+    <SectionImageText
+      title="Saint-Tropez to Nice Airport Transfer (90–120 min)"
+      image="/assets/img/destinations/saint-tropez-port.webp"
+      alt="Saint-Tropez to Nice Airport private chauffeur"
+      imageSide="right"
+      ctaText="Book St-Tropez Transfer"
+      ctaLink="/en/nice-airport-to-saint-tropez-transfer"
+    >
+      <p>
+        Whether heading to Pampelonne, Ramatuelle, Sainte-Maxime or returning with a <strong>Saint-Tropez to Nice Airport transfer</strong> for an early flight, travel directly with zero ferry or bus connections.
+      </p>
+      <ul>
+        <li><strong>Mercedes E-Class (1–3 pax):</strong> €280 fixed | <strong>V-Class Van (4–8 pax):</strong> €380 fixed;</li>
+        <li><strong>Fréjus &amp; Saint-Raphaël (55 min):</strong> smart value option available with our <a href="/en/fleet#tesla-model-y">Tesla Model Y Eco Shuttle</a>;</li>
+        <li><strong>Local St-Tropez chauffeur:</strong> see <a href="/en/saint-tropez-private-driver">Saint-Tropez Private Driver</a>.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl">
+      <h2 class="text-center mb-lg">Other High-Distance Nice Airport Routes</h2>
+      <div class="grid-3-cols">
+        <div class="p-4 bg-light rounded">
+          <h3>Ski Resorts: Isola 2000, Auron &amp; Courchevel</h3>
+          <p>Winter-equipped Mercedes V-Class 8-seater vans with ski &amp; luggage capacity. <a href="/en/nice-airport-ski-transfers-isola-auron-courchevel">See Ski Transfers →</a></p>
+        </div>
+        <div class="p-4 bg-light rounded">
+          <h3>Northern Italy: Sanremo, Portofino &amp; Milan</h3>
+          <p>Seamless cross-border private transfers to the Italian Riviera, Milan Malpensa &amp; Turin. <a href="/en/guide-long-distance-transfers">See Cross-Border Guide →</a></p>
+        </div>
+        <div class="p-4 bg-light rounded">
+          <h3>Provence &amp; 24/7 Last-Minute Assistance</h3>
+          <p>Direct transfers to Marseille Cruise Port, Aix-en-Provence TGV, Toulon &amp; flight-cancellation repatriation with official invoice. <a href="/en/booking">Request Quote →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg bg-gold-light rounded-lg">
+      <h3 class="h4 mb-md text-center">Plan Your Long-Distance Transfer</h3>
+      <div class="grid-4-cols-responsive text-sm text-center">
+        <a href="/en/rates" class="text-dark hover-gold">Fixed Transfer Rates</a>
+        <a href="/en/mercedes-v-class-8-seater-van-nice-airport" class="text-dark hover-gold">8-Seater Van Luggage &amp; Ski</a>
+        <a href="/en/guide-nice-airport-chauffeur-car-service" class="text-dark hover-gold">Nice Airport Car Service</a>
+        <a href="/en/booking" class="text-dark hover-gold">Book Online</a>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
