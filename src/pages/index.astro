@@ -198,6 +198,7 @@ const schema = {
             </label>
             <select id="hero-vehicule" name="vehicule" class="widget-input widget-select">
               <option value="Berline">Berline • Classe E</option>
+              <option value="TeslaEco">Tesla Model Y • Navette Éco</option>
               <option value="Van">Van • Classe V (4-8p)</option>
               <option value="Flotte">Flotte Multi-Véhicules</option>
               <option value="Tour">Tour Privé Sur Mesure</option>
@@ -885,7 +886,10 @@ const schema = {
     if (z1 && z2 && z1 !== z2) {
       route = HERO_ROUTES[`${z1}|${z2}`] || HERO_ROUTES[`${z2}|${z1}`] || null;
     }
-    const isVan = veh === 'Van' || pax >= 4;
+    const isVan = veh === 'Van' || (pax >= 4 && veh !== 'TeslaEco') || pax >= 5;
+    if (veh === 'TeslaEco') {
+      return { priceText: 'Tarif Navette Éco', meta: 'Tesla Model Y 100 % électrique (1–4 pers.) • Devis immédiat', estimatedPrice: null };
+    }
     if (veh === 'Flotte') {
       return { priceText: 'Devis Flotte 15 min', meta: 'Multi-véhicules congrès & événements', estimatedPrice: null };
     }
@@ -925,6 +929,8 @@ const schema = {
     const pax = parseInt(paxEl?.value || '2', 10) || 2;
     if (pax >= 4 && vehEl && vehEl.value === 'Berline') {
       vehEl.value = 'Van';
+    } else if (pax >= 5 && vehEl && vehEl.value === 'TeslaEco') {
+      vehEl.value = 'Van';
     }
     const veh = vehEl?.value || 'Berline';
     const date = dateEl?.value || '';
@@ -962,7 +968,7 @@ const schema = {
     const params = new URLSearchParams({
       depart: dep,
       arrivee: dest,
-      vehicule: veh === 'Van' ? 'van' : veh === 'Flotte' ? 'flotte' : veh === 'Tour' ? 'tour' : 'berline',
+      vehicule: veh === 'Van' ? 'van' : veh === 'TeslaEco' ? 'tesla-eco' : veh === 'Flotte' ? 'flotte' : veh === 'Tour' ? 'tour' : 'berline',
       passagers: String(pax)
     });
     if (date) params.set('date', date);

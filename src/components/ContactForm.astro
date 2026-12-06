@@ -17,6 +17,7 @@ const dict: Record<string, any> = {
     airportLabel: '✈️ Aéroport',
     airportVal: "Aéroport Nice Côte d'Azur",
     vehBerline: 'Berline Mercedes Classe E (1-3 passagers)',
+    vehTesla: 'Tesla Model Y • Navette Éco Électrique (1-4 passagers)',
     vehVan: 'Van Mercedes Classe V (4-8 passagers)',
     vehFlotte: 'Flotte Multi-Véhicules (Congrès, Mariage)',
     vehTour: 'Excursion & Tour Touristique Privé',
@@ -46,6 +47,7 @@ const dict: Record<string, any> = {
     airportLabel: '✈️ Nice Airport',
     airportVal: 'Nice Côte d’Azur Airport (NCE)',
     vehBerline: 'Mercedes E-Class Sedan (1-3 passengers)',
+    vehTesla: 'Tesla Model Y • Eco Electric Shuttle (1-4 passengers)',
     vehVan: 'Mercedes V-Class Van (4-8 passengers)',
     vehFlotte: 'Multi-Vehicle Fleet (Events, Congress, Wedding)',
     vehTour: 'Private Bespoke Riviera Tour',
@@ -75,6 +77,7 @@ const dict: Record<string, any> = {
     airportLabel: '✈️ Aeroporto Nizza',
     airportVal: 'Aeroporto Nizza Costa Azzurra (NCE)',
     vehBerline: 'Berlina Mercedes Classe E (1-3 passeggeri)',
+    vehTesla: 'Tesla Model Y • Navetta Eco Elettrica (1-4 passeggeri)',
     vehVan: 'Van Mercedes Classe V (4-8 passeggeri)',
     vehFlotte: 'Flotta Multi-Veicolo (Eventi, Matrimoni)',
     vehTour: 'Tour Privato su Misura Costa Azzurra',
@@ -104,6 +107,7 @@ const dict: Record<string, any> = {
     airportLabel: '✈️ Аэропорт Ниццы',
     airportVal: 'Nice Côte d’Azur Airport (NCE)',
     vehBerline: 'Седан Mercedes E-Class (1-3 пассажира)',
+    vehTesla: 'Tesla Model Y • Эко-шаттл (1-4 пассажира)',
     vehVan: 'Минивэн Mercedes V-Class (4-8 пассажиров)',
     vehFlotte: 'Кортеж / Несколько авто (События, Свадьба)',
     vehTour: 'Индивидуальная экскурсия по Ривьере',
@@ -169,6 +173,7 @@ const tr = dict[lang] || dict.fr;
         <span class="input-icon">🚘</span>
         <select id="vehicule" name="vehicule" class="vehicle-select" required>
           <option value="Berline Executive (1-3 passagers)">{tr.vehBerline}</option>
+          <option value="Tesla Model Y Navette Éco (1-4 passagers)">{tr.vehTesla}</option>
           <option value="Van Prestige (Jusqu'à 7-8 passagers)">{tr.vehVan}</option>
           <option value="Flotte Multi-Véhicules (Berlines & Vans)">{tr.vehFlotte}</option>
           <option value="Excursion & Tour Privé">{tr.vehTour}</option>
@@ -713,7 +718,9 @@ function initBookingContactForm() {
   }
 
   if (paramVehicule && vehSelect) {
-    if (paramVehicule.toLowerCase().includes('van')) {
+    if (paramVehicule.toLowerCase().includes('tesla') || paramVehicule.toLowerCase().includes('eco')) {
+      vehSelect.value = "Tesla Model Y Navette Éco (1-4 passagers)";
+    } else if (paramVehicule.toLowerCase().includes('van')) {
       vehSelect.value = "Van Prestige (Jusqu'à 7-8 passagers)";
     } else if (paramVehicule.toLowerCase().includes('berline')) {
       vehSelect.value = "Berline Executive (1-3 passagers)";
@@ -735,6 +742,8 @@ function initBookingContactForm() {
     paxSelect.addEventListener('change', () => {
       const count = parseInt(paxSelect.value || '1', 10);
       if (count >= 4 && vehSelect.value === "Berline Executive (1-3 passagers)") {
+        vehSelect.value = "Van Prestige (Jusqu'à 7-8 passagers)";
+      } else if (count >= 5 && vehSelect.value === "Tesla Model Y Navette Éco (1-4 passagers)") {
         vehSelect.value = "Van Prestige (Jusqu'à 7-8 passagers)";
       }
     });

@@ -117,6 +117,7 @@ const popularRoutes = [
               </label>
               <select id="en-hero-vehicule" name="vehicule" class="widget-input widget-select">
                 <option value="Berline">Sedan • E-Class</option>
+                <option value="TeslaEco">Tesla Model Y • Eco Shuttle</option>
                 <option value="Van">Van • V-Class (4-8p)</option>
                 <option value="Flotte">Multi-Vehicle Fleet</option>
                 <option value="Tour">Bespoke Day Tour</option>
@@ -546,7 +547,8 @@ const popularRoutes = [
     const z1 = detectEnZone(dep);
     const z2 = detectEnZone(dest);
     let route = (z1 && z2 && z1 !== z2) ? (EN_ROUTES[`${z1}|${z2}`] || EN_ROUTES[`${z2}|${z1}`] || null) : null;
-    const isVan = veh === 'Van' || pax >= 4;
+    const isVan = veh === 'Van' || (pax >= 4 && veh !== 'TeslaEco') || pax >= 5;
+    if (veh === 'TeslaEco') return { priceText: 'Eco Tesla Quote', meta: '100% Electric Smart Shuttle (1–4 pax) • Instant quote' };
     if (veh === 'Flotte') return { priceText: '15-Min Fleet Quote', meta: 'Multi-vehicle congress & event coordination' };
     if (veh === 'Tour') {
       const base = isVan ? 360 : 280;
@@ -579,6 +581,7 @@ const popularRoutes = [
     const dest = destEl.value.trim();
     const pax = parseInt(paxEl?.value || '2', 10) || 2;
     if (pax >= 4 && vehEl && vehEl.value === 'Berline') vehEl.value = 'Van';
+    else if (pax >= 5 && vehEl && vehEl.value === 'TeslaEco') vehEl.value = 'Van';
     const veh = vehEl?.value || 'Berline';
     const date = dateEl?.value || '';
     const vol = volEl?.value.trim() || '';
@@ -609,7 +612,7 @@ const popularRoutes = [
     const params = new URLSearchParams({
       depart: dep,
       arrivee: dest,
-      vehicule: veh === 'Van' ? 'van' : veh === 'Flotte' ? 'flotte' : veh === 'Tour' ? 'tour' : 'berline',
+      vehicule: veh === 'Van' ? 'van' : veh === 'TeslaEco' ? 'tesla-eco' : veh === 'Flotte' ? 'flotte' : veh === 'Tour' ? 'tour' : 'berline',
       passagers: String(pax)
     });
     if (date) params.set('date', date);
