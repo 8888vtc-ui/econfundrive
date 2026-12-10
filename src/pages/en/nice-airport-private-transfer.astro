@@ -1,0 +1,266 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+import CategoryCard from '../../components/CategoryCard.astro';
+
+const title = "Nice Airport Private Transfer — Book Your Chauffeur (NCE) | ECOFUNDRIVE";
+const description = "Book your private transfer from Nice Côte d'Azur Airport (NCE). Chauffeur to Monaco, Cannes, Antibes, Saint-Tropez & beyond. Fixed rates, meet & greet, 60 min free waiting. Available 24/7.";
+const keywords = [
+  'Nice airport private transfer',
+  'private driver Nice airport',
+  'NCE airport chauffeur',
+  'Nice airport to Monaco',
+  'Nice airport to Cannes transfer',
+  'private car service Nice airport',
+  'Nice airport taxi private',
+  'French Riviera airport transfer'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Nice Airport Private Transfer — ECOFUNDRIVE",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Nice Airport NCE", "Nice", "Monaco", "Cannes", "Antibes", "Saint-Tropez", "French Riviera"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Nice Airport Transfer Rates",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Nice Airport to Monaco — Sedan" }, "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Nice Airport to Cannes — Sedan" }, "price": "75", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Nice Airport to Nice Centre — Sedan" }, "price": "45", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much is a private transfer from Nice Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fixed rates from Nice Airport (NCE): Nice Centre from €45, Antibes from €55, Cannes from €75, Monaco from €85, Saint-Tropez from €280. All rates include tolls, meet & greet, and 60 minutes free waiting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find my driver at Nice Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your ECOFUNDRIVE chauffeur waits in the arrivals hall with a name sign. For private aviation (FBO), pickup is directly on the apron. You receive your driver's details and phone number before landing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my flight is delayed at Nice Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We track your flight in real time. Your chauffeur adjusts their arrival accordingly and waits 60 minutes after landing at no extra charge. No hidden fees for delays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I book a private transfer from Nice Airport to Saint-Tropez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ECOFUNDRIVE operates direct private transfers from Nice Airport (NCE) to Saint-Tropez and the Gulf of Saint-Tropez (Ramatuelle, Gassin, Pampelonne). Fixed rate from €280 in a Mercedes E-Class sedan or €380 in a Mercedes V-Class van."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="en-nice-airport-private-transfer"
+  canonical="/en/nice-airport-private-transfer"
+  heroImage="/assets/img/hero/hero-aeroport-nice.webp"
+  keywords={keywords}
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Services", url: "/en/services" },
+    { name: "Nice Airport Transfer", url: "/en/nice-airport-private-transfer" }
+  ]}
+>
+  <PageHero
+    title="Nice Airport Private Transfer — All Destinations, Fixed Rates"
+    subtitle="Meet & greet at Terminals 1, 2 & FBO · 60 min free wait · Flight tracking included. Mercedes sedan & 8-seat van available 24/7."
+    backgroundImage="/assets/img/hero/hero-aeroport-nice.webp"
+    badge="NICE AIRPORT NCE • FIXED RATES • 24/7 AVAILABLE"
+  />
+
+  <main id="main-content" class="page-content">
+
+    <!-- RATES TABLE -->
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-xl">Nice Airport Transfer Prices at a Glance</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+          <thead>
+            <tr style="background:#0b0d17; color:#e5c05b;">
+              <th style="padding:0.75rem 1rem; text-align:left;">Destination</th>
+              <th style="padding:0.75rem 1rem; text-align:center;">Sedan E-Class (1–3 pax)</th>
+              <th style="padding:0.75rem 1rem; text-align:center;">Van V-Class (4–8 pax)</th>
+              <th style="padding:0.75rem 1rem; text-align:center;">Travel time</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ["Nice City Centre", "from €45", "from €65", "~15 min"],
+              ["Antibes / Juan-les-Pins", "from €55", "from €85", "~20 min"],
+              ["Cannes / La Croisette", "from €75", "from €110", "~35 min"],
+              ["Monaco / Monte-Carlo", "from €85", "from €120", "~30 min"],
+              ["Saint-Tropez / Pampelonne", "from €280", "from €380", "~1h45"],
+              ["Èze / Moyenne Corniche", "from €65", "from €95", "~25 min"],
+              ["Menton / Italian Border", "from €90", "from €130", "~45 min"],
+            ].map(([dest, sedan, van, time]) => (
+              <tr style="border-bottom:1px solid rgba(229,192,91,0.15);">
+                <td style="padding:0.75rem 1rem; font-weight:600;">{dest}</td>
+                <td style="padding:0.75rem 1rem; text-align:center;">{sedan}</td>
+                <td style="padding:0.75rem 1rem; text-align:center;">{van}</td>
+                <td style="padding:0.75rem 1rem; text-align:center; color:#94a3b8;">{time}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem; font-size:0.85rem; color:#64748b; text-align:center;">All-inclusive flat rates · Tolls, meet & greet, 60 min wait & luggage assistance included</p>
+    </section>
+
+    <SectionImageText
+      title="Meet & Greet at Terminals 1, 2 & Private Aviation"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Private driver Nice Airport NCE Mercedes chauffeur meet greet"
+      imageSide="right"
+      ctaText="Book your Nice Airport transfer"
+      ctaLink="/en/booking"
+    >
+      <p>
+        Your ECOFUNDRIVE chauffeur waits in the arrivals hall with a personalised name sign.
+        No searching for your driver — your phone receives their details and direct number before landing.
+      </p>
+      <ul>
+        <li><strong>Terminal 1 & 2</strong> — standard international and domestic arrivals</li>
+        <li><strong>Private Aviation FBO</strong> — direct apron pickup for private jets</li>
+        <li><strong>Real-time flight tracking</strong> — no charge for delays, ever</li>
+        <li><strong>60 minutes free waiting</strong> included after landing</li>
+        <li><strong>Luggage assistance</strong> — door-to-door, no extra cost</li>
+      </ul>
+    </SectionImageText>
+
+    <SectionImageText
+      title="Why choose a private transfer over a taxi at Nice Airport?"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Mercedes V-Class van private transfer Nice Airport group family"
+      imageSide="left"
+      ctaText="See all rates"
+      ctaLink="/en/rates"
+    >
+      <p>
+        Nice Airport taxis use a meter — your final price is unknown until arrival.
+        ECOFUNDRIVE charges a <strong>guaranteed flat rate confirmed at booking</strong>,
+        with no surge pricing, no hidden fees, and no unpleasant surprises after a long flight.
+      </p>
+      <ul>
+        <li>✅ Fixed price known before you board</li>
+        <li>✅ Premium Mercedes fleet — not a standard saloon</li>
+        <li>✅ English-speaking professional chauffeur</li>
+        <li>✅ Wi-Fi, charging cables & bottled water onboard</li>
+        <li>✅ Child seats available at no extra charge</li>
+        <li>✅ Direct booking — no app, no commission platform</li>
+      </ul>
+    </SectionImageText>
+
+    <!-- POPULAR ROUTES -->
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-xl">Most Popular Routes from Nice Airport</h2>
+      <div class="grid-3-cols" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem;">
+        <CategoryCard
+          image="/assets/img/destinations/destination-monaco.webp"
+          alt="Monaco Monte-Carlo private transfer from Nice Airport"
+          title="Nice Airport → Monaco"
+          description="30 min · From €85 sedan / €120 van. Meet & greet, direct to Casino Square, Hôtel de Paris or Port Hercule."
+          link="/en/nice-airport-to-monaco-transfer"
+        />
+        <CategoryCard
+          image="/assets/img/destinations/destination-cannes.webp"
+          alt="Cannes Croisette private transfer Nice Airport"
+          title="Nice Airport → Cannes"
+          description="35 min · From €75 sedan / €110 van. Direct to La Croisette, Palais des Festivals and Cannes palaces."
+          link="/en/nice-airport-to-cannes-transfer"
+        />
+        <CategoryCard
+          image="/assets/img/destinations/destination-saint-tropez.webp"
+          alt="Saint-Tropez transfer from Nice Airport private driver"
+          title="Nice Airport → Saint-Tropez"
+          description="1h45 · From €280 sedan / €380 van. Direct to port, Pampelonne, Club 55 and Cheval Blanc."
+          link="/en/nice-airport-to-saint-tropez-transfer"
+        />
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-xl">Frequently Asked Questions — Nice Airport Transfer</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question"><h3>How much is a private transfer from Nice Airport?</h3><span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>Fixed rates from Nice Airport (NCE): Nice Centre from €45, Antibes from €55, Cannes from €75, Monaco from €85, Saint-Tropez from €280. All rates include tolls, meet & greet, and 60 minutes free waiting.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question"><h3>How do I find my driver at Nice Airport?</h3><span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>Your ECOFUNDRIVE chauffeur waits in the arrivals hall with a name sign. You receive their details and direct phone number before landing. For FBO private aviation, pickup is on the apron.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question"><h3>What if my flight is delayed?</h3><span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>We track your flight in real time. Your chauffeur adjusts arrival accordingly. 60 minutes of free waiting included after landing — no hidden fees for delays.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question"><h3>Can I book a transfer from Nice Airport to Saint-Tropez?</h3><span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>Yes. Direct transfers from Nice Airport to Saint-Tropez, Ramatuelle, Gassin and Pampelonne. Fixed rate from €280 (sedan) or €380 (van). Booking in advance recommended in high season.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question"><h3>Do you offer private transfers for groups at Nice Airport?</h3><span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>Yes. The Mercedes V-Class van accommodates up to 8 passengers with 8 large suitcases. For groups over 8, we coordinate a fleet of multiple vehicles.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container py-xl fade-in-section">
+      <div style="background:linear-gradient(135deg,#0b0d17,#171d33); border-radius:20px; padding:3rem 2rem; text-align:center; border:1px solid rgba(229,192,91,0.3);">
+        <h2 style="color:white; margin-bottom:1rem;">Book your Nice Airport private transfer</h2>
+        <p style="color:#cbd5e1; max-width:560px; margin:0 auto 2rem;">Fixed rate · Meet & greet · Flight tracking · 60 min free wait. Available 24/7.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="/en/booking" class="btn-gold-hero">Book Now</a>
+          <a href="https://wa.me/33616552811" class="btn-whatsapp-hero" aria-label="WhatsApp ECOFUNDRIVE">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .btn-gold-hero { background:linear-gradient(135deg,#e5c05b,#f4d375); color:#000; padding:1rem 2.5rem; border-radius:50px; font-weight:700; text-decoration:none; transition:all 0.3s; }
+  .btn-whatsapp-hero { background:#25D366; color:white; padding:1rem 2rem; border-radius:50px; font-weight:600; text-decoration:none; display:flex; align-items:center; gap:0.5rem; transition:all 0.3s; }
+  .faq-list { display:flex; flex-direction:column; gap:1rem; max-width:800px; margin:0 auto; }
+  .faq-item { border:1px solid rgba(229,192,91,0.3); border-radius:12px; overflow:hidden; }
+  .faq-question { display:flex; justify-content:space-between; align-items:center; padding:1.25rem 1.5rem; cursor:pointer; background:#0b0d17; }
+  .faq-question h3 { margin:0; font-size:1rem; color:#f8fafc; }
+  .faq-icon { color:#e5c05b; font-size:1.5rem; }
+  .faq-answer { padding:1rem 1.5rem; background:#111827; color:#cbd5e1; display:none; }
+  .faq-item.open .faq-answer { display:block; }
+</style>

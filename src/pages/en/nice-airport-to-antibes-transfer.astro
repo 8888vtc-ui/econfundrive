@@ -1,0 +1,342 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Nice Airport to Antibes Transfer — Private Chauffeur (NCE) | ECOFUNDRIVE";
+const description = "Private chauffeur from Nice Airport (NCE) to Antibes, Juan-les-Pins & Port Vauban. Fixed fare from €65. Meet & Greet, luggage included, 24/7 service.";
+const keywords = [
+  'Nice airport to Antibes transfer',
+  'Nice airport Antibes private car',
+  'NCE to Antibes chauffeur',
+  'private driver Nice airport Antibes',
+  'Nice airport Juan-les-Pins transfer',
+  'Port Vauban transfer Nice airport'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Nice Airport to Antibes Private Transfer",
+      "description": "Private chauffeur service from Nice Côte d'Azur Airport (NCE) to Antibes, Juan-les-Pins and Port Vauban. Fixed fare, Meet & Greet included.",
+      "provider": {
+        "@type": "Organization",
+        "name": "ECOFUNDRIVE",
+        "url": "https://ecofundrive.com",
+        "telephone": "+33616552811"
+      },
+      "areaServed": ["Nice Airport (NCE)", "Antibes", "Juan-les-Pins", "Port Vauban", "Cap d'Antibes"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "NCE to Antibes Rates",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Mercedes Berline (1–3 pax)" },
+            "price": "65",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Mercedes V-Class Van (4–8 pax)" },
+            "price": "95",
+            "priceCurrency": "EUR"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does a private transfer from Nice Airport to Antibes cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A fixed-fare private transfer from Nice Airport (NCE) to Antibes starts at €65 for a Mercedes Berline (1–3 passengers) and €95 for a Mercedes V-Class Van (4–8 passengers). Meet & Greet and all tolls are included."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is the drive from Nice Airport to Antibes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The drive from Nice Airport to Antibes takes approximately 20 to 30 minutes via the A8 motorway in normal traffic. During summer peak season, allow 35–45 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you serve Port Vauban superyacht marina from Nice Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We regularly transfer yacht crew, owners and guests between Nice Airport and Port Vauban, the largest superyacht marina in Europe. We can accommodate large luggage, duffel bags, and oversized equipment with our V-Class Van."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I book a transfer from Antibes back to Nice Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Return transfers from Antibes (or Juan-les-Pins, Cap d'Antibes, Port Vauban) to Nice Airport are available at the same rates. We track your departure time and ensure on-time pickup."
+          }
+        }
+      ]
+    }
+  ]
+};
+
+const breadcrumbItems = [
+  { name: "Home", url: "/en" },
+  { name: "Airport Transfers", url: "/en/nice-airport-private-transfer" },
+  { name: "Nice Airport to Antibes", url: "/en/nice-airport-to-antibes-transfer" }
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="nice-airport-to-antibes-transfer"
+  canonical="/en/nice-airport-to-antibes-transfer"
+  breadcrumbItems={breadcrumbItems}
+  schema={schema}
+  heroImage="/assets/img/hero/hero-aeroport-nice.webp"
+>
+  <main id="main-content" class="page-content">
+
+    <!-- Hero -->
+    <section class="page-hero" style="background-image:url('/assets/img/hero/hero-aeroport-nice.webp')">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <span class="hero-badge">NICE NCE → ANTIBES · FROM €65 · MEET &amp; GREET</span>
+        <h1>Nice Airport to Antibes<br>Private Transfer</h1>
+        <p class="lead">Direct chauffeur service from NCE to Antibes, Juan-les-Pins &amp; Port Vauban. Fixed fare, flight tracking, 24/7 availability.</p>
+        <div class="hero-actions">
+          <a href="/en/booking" class="btn-primary">Book Your Transfer</a>
+          <a href="https://wa.me/33616552811" class="btn-whatsapp" rel="noopener noreferrer">WhatsApp Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rates -->
+    <section class="rates-section container py-lg fade-in-section">
+      <h2 class="section-title">Fixed Rates — Nice Airport to Antibes</h2>
+      <p class="section-intro">All-inclusive prices: Meet &amp; Greet, tolls, luggage assistance. No supplements.</p>
+      <div class="rates-table-wrap">
+        <table class="rates-table">
+          <thead>
+            <tr>
+              <th>Vehicle</th>
+              <th>Passengers</th>
+              <th>Luggage</th>
+              <th>Fixed Fare</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td><strong>Mercedes E-Class Berline</strong></td>
+              <td>1 – 3</td>
+              <td>3 bags</td>
+              <td><strong class="price">€65</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Mercedes V-Class Van</strong></td>
+              <td>4 – 8</td>
+              <td>7 bags</td>
+              <td><strong class="price">€95</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="rates-note">Return transfer (Antibes → Nice Airport) at the same fixed rates.</p>
+    </section>
+
+    <!-- Destinations -->
+    <section class="destinations-section py-lg fade-in-section" style="background:#f8f9ff">
+      <div class="container">
+        <h2 class="section-title">All Antibes Destinations Covered</h2>
+        <div class="dest-grid">
+          <div class="dest-card">
+            <h3>Port Vauban</h3>
+            <p>Europe's largest superyacht marina. We specialise in transfers for yacht crew, owners, and delivery captains — large luggage welcome in our Van.</p>
+          </div>
+          <div class="dest-card">
+            <h3>Juan-les-Pins</h3>
+            <p>Beachside resort area, Jazz Festival in July. Hotels, villas, and private residences all covered.</p>
+          </div>
+          <div class="dest-card">
+            <h3>Cap d'Antibes</h3>
+            <p>Exclusive peninsula with private villas, Hôtel du Cap-Eden-Roc, and Garoupe Beach. Discreet, punctual service for high-profile guests.</p>
+          </div>
+          <div class="dest-card">
+            <h3>Antibes Old Town</h3>
+            <p>Rampart walls, Picasso Museum, local market. Perfect drop-off for leisure stays in the heart of Antibes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's Included -->
+    <section class="includes-section container py-lg fade-in-section">
+      <div class="includes-grid">
+        <div>
+          <h2>What's Included in Your Transfer</h2>
+          <ul class="feature-list">
+            <li><strong>Meet &amp; Greet:</strong> Your chauffeur waits in the arrivals hall with a name sign.</li>
+            <li><strong>Flight Tracking:</strong> We monitor your flight — no waiting if you land early or late.</li>
+            <li><strong>Fixed Fare:</strong> No meter running. The price you book is the price you pay.</li>
+            <li><strong>Luxury Fleet:</strong> Mercedes E-Class Berline or V-Class Van, spotlessly clean.</li>
+            <li><strong>Luggage Assistance:</strong> Bags loaded and unloaded for you.</li>
+            <li><strong>English-Speaking Chauffeur:</strong> Clear communication for international guests.</li>
+            <li><strong>Tolls Included:</strong> A8 motorway tolls are always included.</li>
+          </ul>
+          <div style="margin-top:1.5rem">
+            <a href="/en/booking" class="btn-primary">Book Now — From €65</a>
+          </div>
+        </div>
+        <div>
+          <img
+            src="/assets/img/destinations/destination-nice.webp"
+            alt="Nice Airport private transfer to Antibes"
+            width="600" height="400"
+            loading="lazy"
+            decoding="async"
+            class="rounded-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Yacht Crew CTA -->
+    <section class="yacht-section py-lg fade-in-section" style="background:#0b0d17">
+      <div class="container text-center">
+        <h2 style="color:#e5c05b">Yacht Crew &amp; Superyacht Transfers</h2>
+        <p style="color:#cbd5e1; max-width:600px; margin:1rem auto 1.5rem">Port Vauban is one of our busiest routes. We regularly coordinate large-group transfers for yacht crew joining or leaving vessels, with oversized luggage, duffel bags, and dive equipment in our V-Class Van.</p>
+        <div class="hero-actions">
+          <a href="/en/van-driver-yacht-crew-antibes" class="btn-gold">Yacht Crew Van Transfer</a>
+          <a href="https://wa.me/33616552811" class="btn-outline-white" rel="noopener noreferrer">WhatsApp for Crew Logistics</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section container py-lg fade-in-section">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How much does a Nice Airport to Antibes transfer cost?</summary>
+          <p>Fixed fare from <strong>€65</strong> for a Mercedes Berline (1–3 pax) and <strong>€95</strong> for a V-Class Van (4–8 pax). Meet &amp; Greet and all tolls included.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How long is the drive from Nice Airport to Antibes?</summary>
+          <p><strong>20–30 minutes</strong> via the A8 motorway. In summer peak season, allow 35–45 minutes.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you serve Port Vauban superyacht marina?</summary>
+          <p>Yes. Port Vauban is one of our most frequent routes. We accommodate yacht crew with large luggage in our V-Class Van. See our dedicated <a href="/en/van-driver-yacht-crew-antibes">yacht crew transfer page</a>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I book a return from Antibes to Nice Airport?</summary>
+          <p>Yes — same rates in both directions. We track your departure and ensure on-time pickup from your hotel, marina, or villa.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Related -->
+    <section class="related-section container py-lg fade-in-section">
+      <h2 class="section-title">More Transfers from Nice Airport</h2>
+      <div class="related-grid">
+        <a href="/en/nice-airport-to-cannes-transfer" class="related-card">
+          <h3>NCE → Cannes</h3>
+          <p>Croisette, Palais des Festivals — from €75.</p>
+        </a>
+        <a href="/en/nice-airport-to-monaco-transfer" class="related-card">
+          <h3>NCE → Monaco</h3>
+          <p>Monte-Carlo, Casino — from €85.</p>
+        </a>
+        <a href="/en/nice-airport-private-transfer" class="related-card">
+          <h3>All NCE Transfers</h3>
+          <p>Full rate table for all Riviera destinations.</p>
+        </a>
+        <a href="/en/antibes-private-driver" class="related-card">
+          <h3>Antibes Private Driver</h3>
+          <p>Hourly chauffeur in and around Antibes.</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    position: relative;
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+  }
+  .hero-overlay { position: absolute; inset: 0; background: rgba(11, 13, 23, 0.65); }
+  .hero-inner { position: relative; z-index: 2; padding: 4rem 1rem; }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(229, 192, 91, 0.15);
+    border: 1px solid #e5c05b;
+    color: #e5c05b;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 1.2rem;
+  }
+  .page-hero h1 { font-size: clamp(1.8rem, 4.5vw, 3rem); color: #fff; margin-bottom: 1rem; line-height: 1.15; }
+  .lead { font-size: 1.05rem; color: #e2e8f0; max-width: 580px; margin: 0 auto 2rem; }
+  .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-primary { background: #e5c05b; color: #0b0d17; padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 700; }
+  .btn-whatsapp { background: #25D366; color: #fff; padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 700; }
+  .btn-gold { background: #e5c05b; color: #0b0d17; padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 700; }
+  .btn-outline-white { border: 2px solid #fff; color: #fff; padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 700; }
+
+  .py-lg { padding: 4rem 0; }
+  .section-title { font-size: 1.8rem; margin-bottom: 1rem; text-align: center; }
+  .section-intro { text-align: center; color: #64748b; margin-bottom: 2rem; }
+  .text-center { text-align: center; }
+  .rounded-img { width: 100%; border-radius: 12px; }
+
+  .rates-table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+  .rates-table { width: 100%; border-collapse: collapse; min-width: 440px; }
+  .rates-table th { background: #0b0d17; color: #e5c05b; padding: 0.9rem 1.2rem; text-align: left; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; }
+  .rates-table td { padding: 1rem 1.2rem; border-bottom: 1px solid #eee; }
+  .highlight-row td { background: #fffbec; }
+  .price { color: #0b0d17; font-size: 1.2rem; }
+  .rates-note { font-size: 0.9rem; color: #64748b; text-align: center; margin-top: 0.75rem; }
+
+  .dest-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
+  .dest-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem; }
+  .dest-card h3 { color: #0b0d17; margin-bottom: 0.5rem; }
+  .dest-card p { color: #475569; font-size: 0.9rem; margin: 0; }
+
+  .includes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+  @media (max-width: 768px) { .includes-grid { grid-template-columns: 1fr; } }
+  .feature-list { list-style: none; padding: 0; }
+  .feature-list li { padding: 0.5rem 0 0.5rem 1.8rem; position: relative; border-bottom: 1px solid #f1f5f9; }
+  .feature-list li::before { content: '✓'; color: #e5c05b; position: absolute; left: 0; font-weight: 700; }
+
+  .faq-list { max-width: 760px; margin: 0 auto; }
+  .faq-item { border-bottom: 1px solid #e2e8f0; padding: 1rem 0; }
+  .faq-item summary { font-weight: 600; cursor: pointer; padding: 0.3rem 0; list-style: none; display: flex; align-items: center; gap: 0.5rem; }
+  .faq-item summary::before { content: '+'; color: #e5c05b; font-size: 1.2rem; flex-shrink: 0; }
+  .faq-item[open] summary::before { content: '−'; }
+  .faq-item p { margin-top: 0.75rem; color: #475569; padding-left: 1.5rem; }
+
+  .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; }
+  .related-card { display: block; padding: 1.5rem; border: 1px solid #e2e8f0; border-radius: 12px; text-decoration: none; color: inherit; transition: border-color 0.2s; }
+  .related-card:hover { border-color: #e5c05b; }
+  .related-card h3 { color: #0b0d17; font-size: 1rem; margin-bottom: 0.4rem; }
+  .related-card p { color: #64748b; font-size: 0.9rem; margin: 0; }
+</style>

@@ -1,0 +1,251 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "Transfert VTC Aéroport Nice ↔ Antibes | Tarif Fixe & Chauffeur Privé | ECOFUNDRIVE";
+const description = "Transfert VTC direct Nice Aéroport (NCE) vers Antibes, Juan-les-Pins & Port Vauban. Forfait fixe dès 65€ en Berline. Accueil pancarte, suivi vol, 24h/24.";
+const keywords = [
+  "transfert aéroport Nice Antibes VTC",
+  "chauffeur privé Nice Antibes",
+  "navette aéroport Nice Juan-les-Pins",
+  "transfert NCE Port Vauban",
+  "VTC Nice Antibes prix",
+  "taxi aéroport Nice Antibes"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transfert VTC Aéroport Nice Côte d'Azur ↔ Antibes",
+      "description": description,
+      "provider": {
+        "@type": "Organization",
+        "name": "ECOFUNDRIVE",
+        "url": "https://ecofundrive.com",
+        "telephone": "+33616552811"
+      },
+      "areaServed": ["Aéroport Nice (NCE)", "Antibes", "Juan-les-Pins", "Port Vauban", "Cap d'Antibes", "Sophia Antipolis"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tarifs transfert NCE ↔ Antibes",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Berline Mercedes Classe E (1–3 pers.)" },
+            "price": "65",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Van Mercedes Classe V (4–8 pers.)" },
+            "price": "95",
+            "priceCurrency": "EUR"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel est le tarif d'un transfert VTC entre l'aéroport de Nice et Antibes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le transfert VTC depuis l'aéroport de Nice (NCE) vers Antibes est disponible dès 65€ en Berline Mercedes Classe E (1–3 passagers) et dès 95€ en Van Mercedes Classe V (4–8 passagers). L'accueil pancarte dans le hall des arrivées et les péages autoroute sont inclus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps dure le trajet Nice Aéroport → Antibes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le trajet entre l'aéroport de Nice et Antibes dure environ 20 à 30 minutes via l'autoroute A8. En période de haute saison estivale, comptez 35 à 45 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faites-vous les transferts vers Port Vauban et les équipages de yachts ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Port Vauban, le plus grand port de plaisance d'Europe pour les superyachts, fait partie de nos destinations régulières. Notre Van Mercedes Classe V peut accueillir les équipages avec leurs bagages volumineux, duvet bags et matériels de plongée."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je réserver un retour d'Antibes vers Nice Aéroport ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, le trajet retour Antibes → Nice Aéroport est disponible aux mêmes tarifs. Nous suivons l'horaire de votre vol et garantissons une prise en charge ponctuelle depuis votre hôtel, marina ou villa."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="transfert-nice-aeroport-antibes"
+  canonical="/transfert-nice-aeroport-antibes"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Transfert Nice ↔ Antibes", url: "/transfert-nice-aeroport-antibes" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/hero-aeroport-nice.webp"
+>
+  <PageHero
+    title="Transfert VTC Aéroport Nice ↔ Antibes"
+    subtitle="Rejoignez Antibes, Juan-les-Pins, le Cap d'Antibes et Port Vauban depuis l'aéroport de Nice (NCE) en toute sérénité — forfait fixe, accueil pancarte, 24h/24."
+    backgroundImage="/assets/img/hero/hero-aeroport-nice.webp"
+    badge="NICE NCE ↔ ANTIBES • 20–30 MIN • TARIF FIXE GARANTI"
+  />
+
+  <main id="main-content" class="page-content">
+
+    <!-- Encart tarifaire -->
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Liaison Directe Port Vauban & Juan-les-Pins</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Transfert Privé dès l'Atterrissage</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Que vous arriviez pour une escale professionnelle à <strong>Sophia Antipolis</strong>, pour rejoindre votre yacht à <strong>Port Vauban</strong>, ou pour un séjour balnéaire au <strong>Cap d'Antibes</strong>, votre chauffeur privé ECOFUNDRIVE vous accueille avec pancarte dans le hall des arrivées de Nice (NCE) et assure votre transfert à tarif fixe connu à l'avance.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version anglaise : <a href="/en/nice-airport-to-antibes-transfer" style="color:#ffffff; text-decoration:underline;">Nice Airport to Antibes Private Transfer</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Tableau de tarifs -->
+    <section class="container py-lg fade-in-section">
+      <h2 style="text-align:center; margin-bottom:1.5rem;">Tarifs Fixes — Aéroport Nice ↔ Antibes</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; min-width:440px;">
+          <thead>
+            <tr style="background:#0b0d17;">
+              <th style="color:#e5c05b; padding:0.9rem 1.2rem; text-align:left; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em;">Véhicule</th>
+              <th style="color:#e5c05b; padding:0.9rem 1.2rem; text-align:left; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em;">Passagers</th>
+              <th style="color:#e5c05b; padding:0.9rem 1.2rem; text-align:left; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em;">Bagages</th>
+              <th style="color:#e5c05b; padding:0.9rem 1.2rem; text-align:left; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em;">Tarif TTC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:#fffbec;">
+              <td style="padding:1rem 1.2rem; border-bottom:1px solid #eee;"><strong>Berline Mercedes Classe E</strong></td>
+              <td style="padding:1rem 1.2rem; border-bottom:1px solid #eee;">1 – 3</td>
+              <td style="padding:1rem 1.2rem; border-bottom:1px solid #eee;">3 bagages</td>
+              <td style="padding:1rem 1.2rem; border-bottom:1px solid #eee;"><strong style="font-size:1.2rem;">65€</strong></td>
+            </tr>
+            <tr>
+              <td style="padding:1rem 1.2rem; border-bottom:1px solid #eee;"><strong>Van Mercedes Classe V</strong></td>
+              <td style="padding:1rem 1.2rem; border-bottom:1px solid #eee;">4 – 8</td>
+              <td style="padding:1rem 1.2rem; border-bottom:1px solid #eee;">7 bagages</td>
+              <td style="padding:1rem 1.2rem; border-bottom:1px solid #eee;"><strong style="font-size:1.2rem;">95€</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.9rem; color:#64748b; text-align:center; margin-top:0.75rem;">Péages A8 inclus. Retour Antibes → Nice Aéroport aux mêmes tarifs.</p>
+    </section>
+
+    <!-- SectionImageText -->
+    <SectionImageText
+      title="Accueil Pancarte & Suivi de Vol en Temps Réel"
+      image="/assets/img/destinations/destination-nice.webp"
+      alt="Chauffeur privé VTC transfert aéroport Nice Antibes"
+      imageSide="right"
+      ctaText="Réserver mon transfert"
+      ctaLink="/contact?vehicule=berline#formulaire"
+    >
+      <ul>
+        <li><strong>Berline Mercedes Classe E (1–3 pers.) :</strong> Dès <strong>65€ TTC</strong> — Wi-Fi, chargeurs, transfert professionnel et discret.</li>
+        <li><strong>Van Mercedes Classe V (4–8 pers.) :</strong> Dès <strong>95€ TTC</strong> — idéal équipages yachts, familles et groupes avec bagages volumineux.</li>
+        <li><strong>Suivi de vol gratuit :</strong> En cas de retard, votre chauffeur adapte sa prise en charge automatiquement — sans supplément.</li>
+        <li><strong>Service 24h/24, 7j/7 :</strong> Vols du matin à 5h ou arrivées tardives après minuit — nous sommes disponibles à toute heure.</li>
+      </ul>
+    </SectionImageText>
+
+    <!-- Destinations -->
+    <section class="container py-lg fade-in-section">
+      <h2 style="text-align:center; margin-bottom:2rem;">Destinations desservies autour d'Antibes</h2>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap:1.5rem;">
+        <div style="background:#f8f9ff; border-radius:12px; padding:1.5rem; border:1px solid #e2e8f0;">
+          <h3 style="color:#0b0d17; margin-bottom:0.5rem; font-size:1rem;">Port Vauban</h3>
+          <p style="color:#475569; font-size:0.9rem; margin:0;">Plus grand port de superyachts d'Europe. Transferts équipages avec bagages XXL dans notre Van.</p>
+        </div>
+        <div style="background:#f8f9ff; border-radius:12px; padding:1.5rem; border:1px solid #e2e8f0;">
+          <h3 style="color:#0b0d17; margin-bottom:0.5rem; font-size:1rem;">Juan-les-Pins</h3>
+          <p style="color:#475569; font-size:0.9rem; margin:0;">Station balnéaire, festival de jazz, hôtels et villas en bord de mer.</p>
+        </div>
+        <div style="background:#f8f9ff; border-radius:12px; padding:1.5rem; border:1px solid #e2e8f0;">
+          <h3 style="color:#0b0d17; margin-bottom:0.5rem; font-size:1rem;">Cap d'Antibes</h3>
+          <p style="color:#475569; font-size:0.9rem; margin:0;">Villas privées, Hôtel du Cap-Eden-Roc, Plage de la Garoupe. Service discret pour clientèle VIP.</p>
+        </div>
+        <div style="background:#f8f9ff; border-radius:12px; padding:1.5rem; border:1px solid #e2e8f0;">
+          <h3 style="color:#0b0d17; margin-bottom:0.5rem; font-size:1rem;">Sophia Antipolis</h3>
+          <p style="color:#475569; font-size:0.9rem; margin:0;">Technopole européen — transferts professionnels pour conférences et déplacements business.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="container py-lg fade-in-section">
+      <h2 style="text-align:center; margin-bottom:2rem;">Questions fréquentes</h2>
+      <div style="max-width:760px; margin:0 auto;">
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Quel est le tarif pour un transfert Nice Aéroport → Antibes ?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1.5rem;">Dès <strong>65€</strong> en Berline Mercedes (1–3 pers.) et <strong>95€</strong> en Van Classe V (4–8 pers.). Accueil pancarte et péages inclus, aucun supplément caché.</p>
+        </details>
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Combien de temps dure le trajet ?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1.5rem;"><strong>20 à 30 minutes</strong> via l'A8 en circulation normale. En haute saison ou lors d'événements, comptez 35 à 45 minutes.</p>
+        </details>
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Faites-vous les transferts vers Port Vauban pour les équipages de yachts ?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1.5rem;">Oui, Port Vauban est l'une de nos destinations les plus fréquentes. Notre Van Classe V peut accueillir les équipages avec bagages volumineux et matériel de bord. <a href="/vtc-antibes">Voir notre page VTC Antibes</a>.</p>
+        </details>
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Proposez-vous le retour Antibes → Nice Aéroport ?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1.5rem;">Oui, aux mêmes tarifs dans les deux sens. Nous suivons votre heure de départ et garantissons une prise en charge ponctuelle depuis votre hôtel, marina ou adresse personnelle.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Maillage interne -->
+    <section class="container py-lg fade-in-section">
+      <h2 style="text-align:center; margin-bottom:2rem;">Autres transferts depuis Nice Aéroport</h2>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr)); gap:1.5rem;">
+        <a href="/transfert-nice-aeroport-cannes" style="display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit;">
+          <h3 style="color:#0b0d17; font-size:1rem; margin-bottom:0.4rem;">NCE → Cannes</h3>
+          <p style="color:#64748b; font-size:0.9rem; margin:0;">Croisette & Palais des Festivals dès 75€.</p>
+        </a>
+        <a href="/transfert-nice-aeroport-monaco" style="display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit;">
+          <h3 style="color:#0b0d17; font-size:1rem; margin-bottom:0.4rem;">NCE → Monaco</h3>
+          <p style="color:#64748b; font-size:0.9rem; margin:0;">Monte-Carlo & Casino dès 85€.</p>
+        </a>
+        <a href="/vtc-aeroport-nice-prix" style="display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit;">
+          <h3 style="color:#0b0d17; font-size:1rem; margin-bottom:0.4rem;">Tous les tarifs NCE</h3>
+          <p style="color:#64748b; font-size:0.9rem; margin:0;">Tableau complet de toutes les destinations.</p>
+        </a>
+        <a href="/vtc-antibes" style="display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit;">
+          <h3 style="color:#0b0d17; font-size:1rem; margin-bottom:0.4rem;">VTC Antibes</h3>
+          <p style="color:#64748b; font-size:0.9rem; margin:0;">Mise à disposition & circuits locaux.</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .py-lg { padding: 4rem 0; }
+</style>

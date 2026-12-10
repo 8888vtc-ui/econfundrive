@@ -4,8 +4,8 @@ import PageHero from '../components/PageHero.astro';
 import SectionImageText from '../components/SectionImageText.astro';
 import { reviewStats, featuredReviews } from '../data/reviews';
 
-const title = "À propos d'ECOFUNDRIVE | Chauffeur privé sur la Côte d'Azur";
-const description = "Découvrez les services de chauffeur privé et de transfert VTC d'ECOFUNDRIVE sur la Côte d'Azur, les véhicules présentés et les informations pour demander un devis.";
+const title = "À Propos — ECOFUNDRIVE, Compagnie VTC Côte d'Azur depuis 2022";
+const description = "Découvrez ECOFUNDRIVE : votre compagnie de chauffeur privé VTC sur la Côte d'Azur. Flotte Mercedes, service premium 24h/24, Nice, Cannes, Monaco et toute la Riviera.";
 const keywords = [
   'qui sommes nous ecofundrive',
   'compagnie VTC Nice',
@@ -40,10 +40,11 @@ const schema = {
     { name: "À Propos", url: "/a-propos" }
   ]}
   schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
 >
   <PageHero 
-    title="L'Excellence du Transport avec Chauffeur"
-    subtitle="Transferts privés, trajets sur réservation et véhicules détaillés sur notre page flotte."
+    title="ECOFUNDRIVE — Votre Compagnie de Chauffeur Privé sur la Côte d'Azur"
+    subtitle="Transferts privés, flotte Mercedes et Tesla, service 24h/24 depuis Nice, Cannes et Monaco."
     backgroundImage="/assets/img/hero/fleet-hero.webp"
     badge="VTC • BERLINES & VANS • CÔTE D'AZUR"
     reviewCount={`${reviewStats.totalReviews} avis Trustindex`}
