@@ -5,16 +5,16 @@
       "url": [
         "http://localhost/index.html",
         "http://localhost/en/index.html",
-        "http://localhost/reservation/index.html"
+        "http://localhost/vtc-aeroport-nice-prix/index.html"
       ],
       "numberOfRuns": 1
     },
     "assert": {
       "assertions": {
         "categories:performance": ["warn", { "minScore": 0.8 }],
-        "categories:accessibility": ["warn", { "minScore": 0.85 }],
-        "categories:best-practices": ["warn", { "minScore": 0.85 }],
-        "categories:seo": ["warn", { "minScore": 0.9 }]
+        "categories:accessibility": ["warn", { "minScore": 0.9 }],
+        "categories:best-practices": ["warn", { "minScore": 0.9 }],
+        "categories:seo": ["warn", { "minScore": 0.95 }]
       }
     },
     "upload": {
