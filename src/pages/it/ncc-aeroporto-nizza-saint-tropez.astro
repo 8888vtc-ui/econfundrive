@@ -1,0 +1,203 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Transfer Aeroporto Nizza → Saint-Tropez | NCC Privato | ECOFUNDRIVE";
+const description = "Transfer privato NCC dall'Aeroporto di Nizza (NCE) a Saint-Tropez. Mercedes Classe E da 280 €, Classe V 8 posti da 350 €. Tariffa fissa, tracciamento volo, 60 min di attesa inclusi.";
+const keywords = [
+  "transfer aeroporto nizza saint tropez",
+  "ncc nizza saint tropez",
+  "transfer nizza saint tropez privato",
+  "autista privato nizza saint tropez"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "NCC Aeroporto Nizza Saint-Tropez",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Aeroporto NCE", "Saint-Tropez", "Golfo di Saint-Tropez", "Aeroporto La Môle LTT"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tariffe NCE Saint-Tropez",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Berlina Mercedes Classe E (1–3 pax)" }, "price": "280", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Van Mercedes Classe V (4–8 pax)" }, "price": "350", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aeroporto La Môle (LTT) → Saint-Tropez" }, "price": "95", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto costa il transfer da Nizza a Saint-Tropez?",
+          "acceptedAnswer": { "@type": "Answer", "text": "La tariffa fissa parte da 280 € per la Berlina Mercedes Classe E (fino a 3 passeggeri con bagagli). Il Van Classe V per gruppi fino a 8 persone è a 350 €." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo ci vuole da Nizza a Saint-Tropez?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Circa 1h40 in bassa stagione. In luglio-agosto prevedete 2h-2h30 a causa del traffico estivo. Il vostro autista conosce tutti i percorsi alternativi." }
+        },
+        {
+          "@type": "Question",
+          "name": "Esiste un aeroporto più vicino a Saint-Tropez?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sì, l'aeroporto di La Môle (LTT) dista soli 20 minuti da Saint-Tropez. Se il vostro jet privato atterrà lì, il trasferimento è di 20 min da 95 €." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ecofundrive.com/it/" },
+        { "@type": "ListItem", "position": 2, "name": "Servizi", "item": "https://ecofundrive.com/it/servizi" },
+        { "@type": "ListItem", "position": 3, "name": "NCE → Saint-Tropez", "item": "https://ecofundrive.com/it/ncc-aeroporto-nizza-saint-tropez/" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="services"
+  canonical="/it/ncc-aeroporto-nizza-saint-tropez"
+  heroImage="/assets/img/destinations/saint-tropez-port.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/it/" },
+    { name: "Servizi", url: "/it/servizi" },
+    { name: "NCE → Saint-Tropez", url: "/it/ncc-aeroporto-nizza-saint-tropez" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="it-hero" style="background-image:url('/assets/img/destinations/saint-tropez-port.webp')">
+      <div class="it-hero-overlay"></div>
+      <div class="container it-hero-inner">
+        <span class="it-badge">AEROPORTO NCE → SAINT-TROPEZ · DA 280€ · TARIFFA FISSA</span>
+        <h1>Aeroporto Nizza — Saint-Tropez<br>Transfer Privato</h1>
+        <p class="it-lead">Transfer diretto NCE – Saint-Tropez, Port Grimaud, ville Pampelonne. Autista bilingue con cartello nominativo, tracciamento volo automatico, 24/7.</p>
+        <div class="it-actions">
+          <a href="/it/contatto" class="btn-it-gold">Prenota ora</a>
+          <a href="https://wa.me/33616552811?text=Buongiorno%2C%20vorrei%20prenotare%20un%20transfer%20da%20NCE%20a%20Saint-Tropez" class="btn-it-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin-bottom:2rem;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.1em;">Riepilogo del Percorso</span>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1rem; margin-top:1rem;">
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">DISTANZA</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">~115 km</div></div>
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">DURATA</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">1h40 – 2h30</div></div>
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">BERLINA DA</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">280 €</div></div>
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">VAN 8 POSTI DA</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">350 €</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Tariffe fisse — NCE → Saint-Tropez</h2>
+      <div class="it-table-wrap">
+        <table class="it-table">
+          <thead><tr><th>Veicolo</th><th>Passeggeri</th><th>Bagagli</th><th>Tariffa</th><th>Durata</th></tr></thead>
+          <tbody>
+            <tr class="it-hl"><td><strong>Berlina Mercedes Classe E</strong></td><td>1–3</td><td>3 valigie</td><td><strong class="it-price">280 €</strong></td><td>~1h40</td></tr>
+            <tr><td><strong>Van Mercedes Classe V</strong></td><td>4–8</td><td>8 valigie</td><td><strong class="it-price">350 €</strong></td><td>~1h40</td></tr>
+            <tr><td><strong>Da La Môle (LTT) → Saint-Tropez</strong></td><td>1–3</td><td>3 valigie</td><td><strong class="it-price">95 €</strong></td><td>~20 min</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="it-note">Pedaggi inclusi · 60 min attesa gratuita voli · Monitoraggio volo automatico · Nessun supplemento bagagli</p>
+    </section>
+
+    <section class="it-incl-section py-lg fade-in-section">
+      <div class="container">
+        <h2 class="it-title">Incluso nel servizio</h2>
+        <div class="it-features">
+          {[
+            ["🪧","Accoglienza con cartello nominativo nella hall degli arrivi di NCE"],
+            ["✈️","Monitoraggio volo — adattiamo il pick-up in caso di ritardo"],
+            ["⏱️","60 minuti di attesa gratuita dopo l'atterraggio"],
+            ["🛣️","Autista esperto delle strade della Costa Azzurra in alta stagione"],
+            ["💧","Acqua minerale e Wi-Fi a bordo"],
+            ["🛥️","Consegna direttamente al vostro hotel, porto o villa a Saint-Tropez"],
+          ].map(([icon,text]) => (
+            <div class="it-feat-item"><span class="it-feat-icon">{icon}</span><span>{text}</span></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Domande frequenti</h2>
+      <div class="it-faq">
+        <details class="it-faq-item">
+          <summary>Quanto costa il transfer dall'aeroporto di Nizza a Saint-Tropez?</summary>
+          <p><strong>280 €</strong> in berlina (1–3 pax) e <strong>350 €</strong> in van (4–8 pax). Pedaggi e accoglienza inclusi. Tariffa fissa garantita alla prenotazione.</p>
+        </details>
+        <details class="it-faq-item">
+          <summary>Quanto tempo ci vuole da Nizza a Saint-Tropez?</summary>
+          <p>Circa <strong>1h40</strong> in bassa stagione. In luglio-agosto prevedete <strong>2h-2h30</strong> a causa del traffico estivo. Il vostro autista conosce tutti i percorsi alternativi per evitare ingorghi.</p>
+        </details>
+        <details class="it-faq-item">
+          <summary>Esiste un aeroporto più vicino a Saint-Tropez?</summary>
+          <p>Sì, l'aeroporto di <strong>La Môle (LTT)</strong> dista soli 20 minuti da Saint-Tropez. Se il vostro jet privato atterrà lì, il trasferimento è di 20 min da <strong>95 €</strong>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="it-related container py-lg fade-in-section">
+      <h2 class="it-title">Servizi correlati</h2>
+      <div class="it-related-grid">
+        <a href="/it/ncc-aeroporto-nizza" class="it-rel-card"><h3>Aeroporto NCE</h3><p>Tutti i transfer dall'aeroporto.</p></a>
+        <a href="/it/ncc-saint-tropez" class="it-rel-card"><h3>NCC Saint-Tropez</h3><p>Autista privato a Saint-Tropez.</p></a>
+        <a href="/it/ncc-aeroporto-nizza-cannes" class="it-rel-card"><h3>Aeroporto → Cannes</h3><p>Transfer NCE – Cannes da 75€.</p></a>
+        <a href="/it/ncc-aeroporto-nizza-monaco" class="it-rel-card"><h3>Aeroporto → Monaco</h3><p>Transfer NCE – Monaco da 85€.</p></a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .it-hero { position:relative; min-height:400px; display:flex; align-items:center; background-size:cover; background-position:center; text-align:center; }
+  .it-hero-overlay { position:absolute; inset:0; background:rgba(11,13,23,0.72); }
+  .it-hero-inner { position:relative; z-index:2; padding:4rem 1rem; }
+  .it-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .it-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .it-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .it-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-it-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-it-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .it-title { font-size:1.7rem; text-align:center; margin-bottom:1rem; }
+  .it-note { font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem; }
+  .it-table-wrap { overflow-x:auto; }
+  .it-table { width:100%; border-collapse:collapse; min-width:400px; }
+  .it-table th { background:#0b0d17; color:#e5c05b; padding:0.85rem 1rem; text-align:left; font-size:0.82rem; text-transform:uppercase; }
+  .it-table td { padding:0.9rem 1rem; border-bottom:1px solid #eee; }
+  .it-hl td { background:#fffbec; }
+  .it-price { color:#0b0d17; font-size:1.1rem; }
+  .it-incl-section { background:#f8f9ff; }
+  .it-features { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; max-width:800px; margin:0 auto; }
+  .it-feat-item { display:flex; align-items:flex-start; gap:0.75rem; padding:1rem; background:#fff; border-radius:10px; border:1px solid #e2e8f0; }
+  .it-feat-icon { font-size:1.4rem; flex-shrink:0; }
+  .it-faq { max-width:720px; margin:0 auto; }
+  .it-faq-item { border-bottom:1px solid #e2e8f0; padding:1rem 0; }
+  .it-faq-item summary { font-weight:600; cursor:pointer; list-style:none; }
+  .it-faq-item summary::before { content:'+ '; color:#e5c05b; }
+  .it-faq-item[open] summary::before { content:'− '; }
+  .it-faq-item p { margin-top:0.75rem; color:#475569; padding-left:1.5rem; }
+  .it-related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; }
+  .it-rel-card { display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit; transition:border-color 0.2s; }
+  .it-rel-card:hover { border-color:#e5c05b; }
+  .it-rel-card h3 { color:#0b0d17; font-size:1rem; margin-bottom:0.4rem; }
+  .it-rel-card p { color:#64748b; font-size:0.9rem; margin:0; }
+</style>

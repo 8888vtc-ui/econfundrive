@@ -1,0 +1,177 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Трансфер Аэропорт Ницца → Канны | Частный водитель | ECOFUNDRIVE";
+const description = "Частный трансфер из Аэропорта Ниццы (NCE) в Канны (Круазет, Дворец фестивалей). Mercedes Classe E от 95 €, Classe V от 130 €. Фиксированная цена.";
+const keywords = [
+  "трансфер аэропорт ницца канны",
+  "частный водитель ницца канны",
+  "nce канны трансфер",
+  "трансфер канны кинофестиваль"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Трансфер Аэропорт Ницца Канны",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Аэропорт Ницца NCE", "Канны", "Круазет", "Дворец фестивалей"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Тарифы NCE → Канны",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Берлина Mercedes Classe E (1–3 пасс.)" }, "price": "95", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Вэн Mercedes Classe V (4–8 пасс.)" }, "price": "130", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Сколько стоит трансфер из аэропорта Ниццы в Канны?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Фиксированная цена от 95 € в Mercedes Classe E (до 3 пассажиров) и от 130 € в вэне Classe V на 8 мест. Дорожные сборы включены." }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько времени занимает поездка NCE → Канны?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Около 35-45 минут (~30 км по автостраде A8). Во время MIPIM, Каннского кинофестиваля или Cannes Lions возможны пробки — рекомендуем закладывать 50-60 минут." }
+        },
+        {
+          "@type": "Question",
+          "name": "Как заказать трансфер во время фестивалей (MIPIM, Каннский кинофестиваль, Cannes Lions)?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Бронируйте за 2-4 недели до крупных событий. В период MIPIM (март) и Каннского кинофестиваля (май) автомобили разбирают очень быстро. Напишите нам в WhatsApp или заполните форму на сайте." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://ecofundrive.com/ru/" },
+        { "@type": "ListItem", "position": 2, "name": "Трансфер Аэропорт Ницца → Канны", "item": "https://ecofundrive.com/ru/transfer-aeroporto-nizza-cannes/" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="services"
+  canonical="/ru/transfer-aeroporto-nizza-cannes"
+  heroImage="/assets/img/destinations/cannes-palais-festivals.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Главная", url: "/ru/" },
+    { name: "Трансфер NCE → Канны", url: "/ru/transfer-aeroporto-nizza-cannes" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="ru-hero" style="background-image:url('/assets/img/destinations/cannes-palais-festivals.webp')">
+      <div class="ru-hero-overlay"></div>
+      <div class="container ru-hero-inner">
+        <span class="ru-badge">АЭРОПОРТ NCE → КАННЫ · ОТ 95€ · ФИКСИРОВАННАЯ ЦЕНА</span>
+        <h1>Трансфер из Аэропорта Ниццы<br>в Канны</h1>
+        <p class="ru-lead">Частный трансфер из NCE в Канны — Круазет, Дворец фестивалей, отели. Mercedes Classe E или Classe V. Встреча с табличкой, 60 мин ожидания включено.</p>
+        <div class="ru-actions">
+          <a href="/ru/kontakt" class="btn-ru-gold">Забронировать</a>
+          <a href="https://wa.me/33616552811?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80%20NCE%20%E2%86%92%20%D0%9A%D0%B0%D0%BD%D0%BD%D1%8B" class="btn-ru-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin-bottom:2rem;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.1em;">Параметры Маршрута</span>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1rem; margin-top:1rem;">
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">РАССТОЯНИЕ</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">~30 км</div></div>
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">ВРЕМЯ</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">35–45 мин</div></div>
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">БЕРЛИНА ОТ</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">95 €</div></div>
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">ВЭН 8 МЕСТ ОТ</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">130 €</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="ru-title">Фиксированные тарифы — NCE → Канны</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; border-radius:12px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Автомобиль</th>
+              <th style="padding:1rem; text-align:left;">Пассажиры</th>
+              <th style="padding:1rem; text-align:left;">Багаж</th>
+              <th style="padding:1rem; text-align:left;">Цена</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:#fffbec; border-bottom:1px solid #eee;">
+              <td style="padding:1rem;"><strong>Mercedes Classe E (берлина)</strong></td>
+              <td style="padding:1rem;">1–3</td>
+              <td style="padding:1rem;">3 чемодана</td>
+              <td style="padding:1rem;"><strong style="font-size:1.1rem;">95 €</strong></td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Mercedes Classe V (вэн)</strong></td>
+              <td style="padding:1rem;">4–8</td>
+              <td style="padding:1rem;">8 чемоданов</td>
+              <td style="padding:1rem;"><strong style="font-size:1.1rem;">130 €</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem;">Дорожные сборы включены · 60 мин ожидания бесплатно · Мониторинг рейса</p>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="ru-title">Часто задаваемые вопросы</h2>
+      <div style="max-width:720px; margin:0 auto;">
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Сколько стоит трансфер из аэропорта Ниццы в Канны?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1rem;">Фиксированная цена от <strong>95 €</strong> в Mercedes Classe E (до 3 пассажиров) и от <strong>130 €</strong> в вэне Classe V на 8 мест.</p>
+        </details>
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Сколько времени занимает поездка NCE → Канны?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1rem;">Около <strong>35-45 минут</strong> (~30 км по автостраде A8). Во время MIPIM или Каннского кинофестиваля возможны пробки — закладывайте 50-60 минут.</p>
+        </details>
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Как заказать трансфер во время фестивалей?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1rem;">Бронируйте за 2-4 недели до крупных событий (MIPIM в марте, Каннский кинофестиваль в мае, Cannes Lions в июне). Напишите нам в WhatsApp +33 6 16 55 28 11 для быстрого подтверждения.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div style="background:linear-gradient(135deg,#0b0d17 0%,#171d33 100%); border-radius:20px; padding:3rem 2rem; text-align:center; color:white; border:1px solid rgba(229,192,91,0.3);">
+        <h2 style="color:white; margin-bottom:1rem;">Забронировать трансфер в Канны</h2>
+        <p style="color:#cbd5e1; max-width:600px; margin:0 auto 2rem;">Укажите номер рейса и дату — мы подтвердим в течение 15 минут.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="/ru/kontakt" class="btn-ru-gold">Забронировать</a>
+          <a href="tel:+33616552811" style="background:transparent; border:2px solid #e5c05b; color:#e5c05b; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700;">+33 6 16 55 28 11</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .ru-hero { position:relative; min-height:400px; display:flex; align-items:center; background-size:cover; background-position:center; text-align:center; }
+  .ru-hero-overlay { position:absolute; inset:0; background:rgba(11,13,23,0.72); }
+  .ru-hero-inner { position:relative; z-index:2; padding:4rem 1rem; }
+  .ru-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .ru-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .ru-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .ru-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-ru-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-ru-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .ru-title { font-size:1.7rem; text-align:center; margin-bottom:1.5rem; }
+</style>

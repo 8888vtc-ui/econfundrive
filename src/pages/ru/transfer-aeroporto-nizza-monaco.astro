@@ -1,0 +1,198 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Трансфер Аэропорт Ницца → Монако | Частный водитель | ECOFUNDRIVE";
+const description = "Частный трансфер из Аэропорта Ниццы (NCE) в Монако. Mercedes Classe E от 85 €, Classe V 8 мест от 120 €. Фиксированная цена, отслеживание рейса, 60 мин ожидания включено.";
+const keywords = [
+  "трансфер аэропорт ницца монако",
+  "частный водитель ницца монако",
+  "nce монако трансфер",
+  "такси аэропорт ницца монако"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Трансфер Аэропорт Ницца Монако",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Аэропорт Ницца NCE", "Монако", "Монте-Карло", "Порт Эркюль"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Тарифы NCE → Монако",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Берлина Mercedes Classe E (1–3 пасс.)" }, "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Вэн Mercedes Classe V (4–8 пасс.)" }, "price": "120", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Сколько стоит трансфер из аэропорта Ниццы в Монако?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Фиксированная цена от 85 € в Mercedes Classe E (до 3 пассажиров). Вэн Classe V на 8 мест — от 120 €. Дорожные сборы включены." }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько времени занимает поездка из NCE в Монако?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Около 30-40 минут (~20 км). В период Гран-при и летом возможны пробки — водитель знает все объездные маршруты." }
+        },
+        {
+          "@type": "Question",
+          "name": "Встретит ли водитель с табличкой в аэропорту?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Да. Водитель ожидает вас в зале прилёта с именной табличкой. 60 минут ожидания включены в стоимость. Рейс отслеживается в реальном времени." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://ecofundrive.com/ru/" },
+        { "@type": "ListItem", "position": 2, "name": "Трансфер Аэропорт Ницца → Монако", "item": "https://ecofundrive.com/ru/transfer-aeroporto-nizza-monaco/" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="services"
+  canonical="/ru/transfer-aeroporto-nizza-monaco"
+  heroImage="/assets/img/destinations/destination-monaco.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Главная", url: "/ru/" },
+    { name: "Трансфер NCE → Монако", url: "/ru/transfer-aeroporto-nizza-monaco" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="ru-hero" style="background-image:url('/assets/img/destinations/destination-monaco.webp')">
+      <div class="ru-hero-overlay"></div>
+      <div class="container ru-hero-inner">
+        <span class="ru-badge">АЭРОПОРТ NCE → МОНАКО · ОТ 85€ · ФИКСИРОВАННАЯ ЦЕНА</span>
+        <h1>Трансфер из Аэропорта Ниццы<br>в Монако</h1>
+        <p class="ru-lead">Частный трансфер из NCE в Монако, Монте-Карло, Порт Эркюль. Встреча с табличкой, отслеживание рейса, 60 мин ожидания включено. 24/7.</p>
+        <div class="ru-actions">
+          <a href="/ru/kontakt" class="btn-ru-gold">Забронировать</a>
+          <a href="https://wa.me/33616552811?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80%20NCE%20%E2%86%92%20%D0%9C%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE" class="btn-ru-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin-bottom:2rem;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.1em;">Параметры Маршрута</span>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1rem; margin-top:1rem;">
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">РАССТОЯНИЕ</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">~20 км</div></div>
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">ВРЕМЯ</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">30–40 мин</div></div>
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">БЕРЛИНА ОТ</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">85 €</div></div>
+          <div><div style="color:#e5c05b; font-size:0.8rem; font-weight:600;">ВЭН 8 МЕСТ ОТ</div><div style="color:#fff; font-size:1.1rem; font-weight:700;">120 €</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="ru-title">Фиксированные тарифы — NCE → Монако</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; border-radius:12px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Автомобиль</th>
+              <th style="padding:1rem; text-align:left;">Пассажиры</th>
+              <th style="padding:1rem; text-align:left;">Багаж</th>
+              <th style="padding:1rem; text-align:left;">Цена</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:#fffbec; border-bottom:1px solid #eee;">
+              <td style="padding:1rem;"><strong>Mercedes Classe E (берлина)</strong></td>
+              <td style="padding:1rem;">1–3</td>
+              <td style="padding:1rem;">3 чемодана</td>
+              <td style="padding:1rem;"><strong style="font-size:1.1rem;">85 €</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:1rem;"><strong>Mercedes Classe V (вэн)</strong></td>
+              <td style="padding:1rem;">4–8</td>
+              <td style="padding:1rem;">8 чемоданов</td>
+              <td style="padding:1rem;"><strong style="font-size:1.1rem;">120 €</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem;">Дорожные сборы включены · 60 мин ожидания бесплатно · Мониторинг рейса</p>
+    </section>
+
+    <section style="background:#f8f9ff; padding:3.5rem 0;" class="fade-in-section">
+      <div class="container">
+        <h2 class="ru-title">Что входит в стоимость</h2>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; max-width:800px; margin:0 auto;">
+          {[
+            ["🪧","Встреча с именной табличкой в зале прилёта"],
+            ["✈️","Мониторинг рейса — подстраиваемся под задержки"],
+            ["⏱️","60 минут ожидания после посадки — бесплатно"],
+            ["🧳","Помощь с багажом до автомобиля"],
+            ["💧","Вода и Wi-Fi на борту"],
+            ["🗺️","Доставка до отеля, яхты или адреса в Монако"],
+          ].map(([icon, text]) => (
+            <div style="display:flex; align-items:flex-start; gap:0.75rem; padding:1rem; background:#fff; border-radius:10px; border:1px solid #e2e8f0;">
+              <span style="font-size:1.4rem; flex-shrink:0;">{icon}</span>
+              <span>{text}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="ru-title">Часто задаваемые вопросы</h2>
+      <div style="max-width:720px; margin:0 auto;">
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Сколько стоит трансфер из аэропорта Ниццы в Монако?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1rem;">Фиксированная цена от <strong>85 €</strong> в Mercedes Classe E (до 3 пассажиров). Вэн Classe V на 8 мест — от <strong>120 €</strong>. Дорожные сборы включены, никаких скрытых надбавок.</p>
+        </details>
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Сколько времени занимает поездка из NCE в Монако?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1rem;">Около <strong>30-40 минут</strong> (~20 км). В период Гран-при и летом возможны пробки — водитель знает все объездные маршруты.</p>
+        </details>
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Встретит ли водитель с табличкой в аэропорту?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1rem;">Да. Водитель ожидает вас в зале прилёта с <strong>именной табличкой</strong>. 60 минут ожидания включены в стоимость. Рейс отслеживается в реальном времени.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div style="background:linear-gradient(135deg,#0b0d17 0%,#171d33 100%); border-radius:20px; padding:3rem 2rem; text-align:center; color:white; border:1px solid rgba(229,192,91,0.3);">
+        <h2 style="color:white; margin-bottom:1rem;">Готовы организовать трансфер?</h2>
+        <p style="color:#cbd5e1; max-width:600px; margin:0 auto 2rem;">Укажите номер рейса и дату — мы подтвердим бронирование в течение 15 минут.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="/ru/kontakt" class="btn-ru-gold">Забронировать трансфер</a>
+          <a href="tel:+33616552811" style="background:transparent; border:2px solid #e5c05b; color:#e5c05b; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700;">+33 6 16 55 28 11</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .ru-hero { position:relative; min-height:400px; display:flex; align-items:center; background-size:cover; background-position:center; text-align:center; }
+  .ru-hero-overlay { position:absolute; inset:0; background:rgba(11,13,23,0.72); }
+  .ru-hero-inner { position:relative; z-index:2; padding:4rem 1rem; }
+  .ru-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .ru-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .ru-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .ru-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-ru-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-ru-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .ru-title { font-size:1.7rem; text-align:center; margin-bottom:1.5rem; }
+</style>

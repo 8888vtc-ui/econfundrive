@@ -1,0 +1,198 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "NCC Salone Nautico Monaco 2027 | Autista Privato | ECOFUNDRIVE";
+const description = "Servizio NCC per il Salone Nautico di Monaco 2027 (settembre 2027). Transfer dall'aeroporto di Nizza, da Cannes e Cap-Ferrat. Mercedes Classe E e Classe V 8 posti. Prenotate ora.";
+const keywords = [
+  "ncc salone nautico monaco 2027",
+  "autista privato yacht show monaco 2027",
+  "transfer monaco yacht show 2027",
+  "transfer porto ercole monaco salone nautico"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "NCC Salone Nautico Monaco 2027",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Monaco", "Porto Ercole", "Aeroporto Nizza NCE", "Eliporto Monaco", "Cannes", "Cap-Ferrat"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tariffe Salone Nautico Monaco 2027",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transfer NCE → Monaco Berlina" }, "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transfer NCE → Monaco Van 8 posti" }, "price": "120", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Messa a disposizione Berlina (mezza giornata)" }, "price": "300", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Messa a disposizione Van (giornata intera)" }, "price": "650", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quando si svolge il Salone Nautico di Monaco 2027?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Il Monaco Yacht Show si tiene tradizionalmente a settembre. Le date ufficiali 2027 saranno confermate dall'organizzazione. Prenotate ora: adattiamo la conferma definitiva alla pubblicazione del calendario." }
+        },
+        {
+          "@type": "Question",
+          "name": "Potete accompagnarci al Porto Ercole durante lo Yacht Show?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sì. Conosciamo gli accessi al Porto Ercole e le zone riservate durante il Salone Nautico. Il vostro autista vi porta direttamente al pontile, coordinandosi con la sicurezza dell'evento." }
+        },
+        {
+          "@type": "Question",
+          "name": "Offrite transfer dall'eliporto di Monaco durante lo Yacht Show?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sì. Coordiniamo con l'Eliporto di Monaco e il terminal di aviazione generale di Nizza (NCE). Transfer dall'aeroporto di Nizza verso Monaco da 85 € in berlina." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ecofundrive.com/it/" },
+        { "@type": "ListItem", "position": 2, "name": "Servizi", "item": "https://ecofundrive.com/it/servizi" },
+        { "@type": "ListItem", "position": 3, "name": "Salone Nautico Monaco 2027", "item": "https://ecofundrive.com/it/ncc-salone-nautico-monaco-2027/" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="services"
+  canonical="/it/ncc-salone-nautico-monaco-2027"
+  heroImage="/assets/img/hero/fleet-hero.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/it/" },
+    { name: "Servizi", url: "/it/servizi" },
+    { name: "Salone Nautico Monaco 2027", url: "/it/ncc-salone-nautico-monaco-2027" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="it-hero" style="background-image:url('/assets/img/hero/fleet-hero.webp')">
+      <div class="it-hero-overlay"></div>
+      <div class="container it-hero-inner">
+        <span class="it-badge">SALONE NAUTICO MONACO 2027 · SETTEMBRE 2027 · PRENOTATE ORA</span>
+        <h1>NCC Salone Nautico<br>Monaco 2027</h1>
+        <p class="it-lead">Autista privato e transfer per il Monaco Yacht Show 2027. Porto Ercole, Eliporto, Aeroporto Nizza. Mercedes Classe E berlina e Classe V 8 posti.</p>
+        <div class="it-actions">
+          <a href="/it/contatto" class="btn-it-gold">Prenota ora</a>
+          <a href="https://wa.me/33616552811?text=Buongiorno%2C%20vorrei%20prenotare%20un%20NCC%20per%20il%20Salone%20Nautico%20di%20Monaco%202027" class="btn-it-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin-bottom:2rem;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.1em;">Salone Nautico Monaco 2027 — Settembre 2027</span>
+        <h2 style="color:#fff; margin:0.5rem 0 1rem;">Il servizio NCC per professionisti e armatori</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">Il Monaco Yacht Show è l'evento della nautica di lusso per eccellenza. Porto Ercole di Monaco si trasforma per 4 giorni nella capitale mondiale dello yachting. <strong>ECOFUNDRIVE</strong> coordina i transfer con discrezione, puntualità e conoscenza degli accessi riservati.</p>
+        <p style="color:#e5c05b; font-size:0.9rem; margin:0;">Versione francese: <a href="/vtc-monaco-yacht-show-heliport/" style="color:#fff; text-decoration:underline;">VTC Monaco Yacht Show & Héliport</a></p>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Tariffe — Salone Nautico Monaco 2027</h2>
+      <div class="it-table-wrap">
+        <table class="it-table">
+          <thead><tr><th>Servizio</th><th>Veicolo</th><th>Tariffa</th></tr></thead>
+          <tbody>
+            <tr class="it-hl"><td><strong>Transfer NCE → Monaco</strong></td><td>Berlina Classe E</td><td><strong class="it-price">85 €</strong></td></tr>
+            <tr><td><strong>Transfer NCE → Monaco</strong></td><td>Van Classe V 8 posti</td><td><strong class="it-price">120 €</strong></td></tr>
+            <tr class="it-hl"><td><strong>Messa a disposizione (mezza giornata)</strong></td><td>Berlina Classe E</td><td><strong class="it-price">300 €</strong></td></tr>
+            <tr><td><strong>Messa a disposizione (giornata intera)</strong></td><td>Van Classe V 8 posti</td><td><strong class="it-price">650 €</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="it-note">Pedaggi inclusi · Coordinamento con sicurezza evento · Autisti bilingui/trilingui</p>
+    </section>
+
+    <section class="it-incl-section py-lg fade-in-section">
+      <div class="container">
+        <h2 class="it-title">Perché scegliere ECOFUNDRIVE per lo Yacht Show</h2>
+        <div class="it-features">
+          {[
+            ["🛥️","Conoscenza degli accessi al Porto Ercole e alle zone VIP durante il Salone"],
+            ["🚁","Coordinamento con l'Eliporto di Monaco per arrivi in elicottero"],
+            ["✈️","Transfer dal terminal di aviazione generale di Nizza (FBO) direttamente a Monaco"],
+            ["🤫","Massima discrezione per armatori, broker e ospiti VIP"],
+            ["🌍","Autisti plurilingui: francese, inglese, italiano, russo"],
+            ["📱","Reperibilità 24/7 via WhatsApp durante tutta la settimana dello Yacht Show"],
+          ].map(([icon, text]) => (
+            <div class="it-feat-item"><span class="it-feat-icon">{icon}</span><span>{text}</span></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Domande frequenti</h2>
+      <div class="it-faq">
+        <details class="it-faq-item">
+          <summary>Quando si svolge il Salone Nautico di Monaco 2027?</summary>
+          <p>Il Monaco Yacht Show si tiene tradizionalmente a <strong>settembre</strong>. Le date ufficiali 2027 saranno confermate. Prenotate ora: adattiamo la conferma definitiva alla pubblicazione del calendario.</p>
+        </details>
+        <details class="it-faq-item">
+          <summary>Potete accompagnarci al Porto Ercole durante lo Yacht Show?</summary>
+          <p>Sì. Conosciamo gli accessi al Porto Ercole e le zone riservate durante il Salone Nautico. Il vostro autista vi porta direttamente al pontile.</p>
+        </details>
+        <details class="it-faq-item">
+          <summary>Offrite transfer dall'eliporto di Monaco?</summary>
+          <p>Sì. Coordiniamo con l'Eliporto di Monaco e il terminal FBO di Nizza. Transfer NCE → Monaco da <strong>85 €</strong> in berlina.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div style="background:linear-gradient(135deg,#0b0d17 0%,#171d33 100%); border-radius:20px; padding:3rem 2rem; text-align:center; color:white; border:1px solid rgba(229,192,91,0.3);">
+        <h2 style="color:white; margin-bottom:1rem;">Prenotate il vostro NCC per lo Yacht Show 2027</h2>
+        <p style="color:#cbd5e1; max-width:600px; margin:0 auto 2rem;">I posti disponibili per il Salone Nautico di Monaco si esauriscono velocemente. Contattaci ora per garantire il vostro veicolo.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="/it/contatto" class="btn-it-gold">Richiedi Preventivo</a>
+          <a href="tel:+33616552811" style="background:transparent; border:2px solid #e5c05b; color:#e5c05b; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700;">+33 6 16 55 28 11</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .it-hero { position:relative; min-height:400px; display:flex; align-items:center; background-size:cover; background-position:center; text-align:center; }
+  .it-hero-overlay { position:absolute; inset:0; background:rgba(11,13,23,0.72); }
+  .it-hero-inner { position:relative; z-index:2; padding:4rem 1rem; }
+  .it-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .it-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .it-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .it-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-it-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-it-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .it-title { font-size:1.7rem; text-align:center; margin-bottom:1.5rem; }
+  .it-note { font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem; }
+  .it-table-wrap { overflow-x:auto; }
+  .it-table { width:100%; border-collapse:collapse; min-width:380px; }
+  .it-table th { background:#0b0d17; color:#e5c05b; padding:0.85rem 1rem; text-align:left; font-size:0.82rem; text-transform:uppercase; }
+  .it-table td { padding:0.9rem 1rem; border-bottom:1px solid #eee; }
+  .it-hl td { background:#fffbec; }
+  .it-price { color:#0b0d17; font-size:1.1rem; }
+  .it-incl-section { background:#f8f9ff; }
+  .it-features { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; max-width:800px; margin:0 auto; }
+  .it-feat-item { display:flex; align-items:flex-start; gap:0.75rem; padding:1rem; background:#fff; border-radius:10px; border:1px solid #e2e8f0; }
+  .it-feat-icon { font-size:1.4rem; flex-shrink:0; }
+  .it-faq { max-width:720px; margin:0 auto; }
+  .it-faq-item { border-bottom:1px solid #e2e8f0; padding:1rem 0; }
+  .it-faq-item summary { font-weight:600; cursor:pointer; list-style:none; }
+  .it-faq-item summary::before { content:'+ '; color:#e5c05b; }
+  .it-faq-item[open] summary::before { content:'− '; }
+  .it-faq-item p { margin-top:0.75rem; color:#475569; padding-left:1.5rem; }
+</style>

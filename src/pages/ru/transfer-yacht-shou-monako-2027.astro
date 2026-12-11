@@ -1,0 +1,182 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Трансфер Яхт-шоу Монако 2027 | Частный водитель | ECOFUNDRIVE";
+const description = "Частный трансфер и аренда автомобиля на Яхт-шоу Монако 2027 (сентябрь 2027). Mercedes Classe E и Classe V на 8 мест. Порт Эркюль, аэропорт Ницца, вертодром Монако. Бронируйте заранее.";
+const keywords = [
+  "яхт-шоу монако 2027 трансфер",
+  "трансфер монако яхт шоу 2027",
+  "частный водитель монако яхт-шоу",
+  "monaco yacht show 2027 трансфер"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Трансфер Яхт-шоу Монако 2027",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Монако", "Порт Эркюль", "Аэропорт Ницца NCE", "Вертодром Монако"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Тарифы Яхт-шоу Монако 2027",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Трансфер NCE → Монако (берлина)" }, "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Трансфер NCE → Монако (вэн 8 мест)" }, "price": "120", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Аренда с водителем (полдня)" }, "price": "300", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Аренда с водителем (полный день)" }, "price": "650", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Когда проходит Яхт-шоу Монако 2027?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Monaco Yacht Show традиционно проходит в сентябре. Официальные даты 2027 года будут подтверждены организаторами. Бронируйте сейчас — мы скорректируем подтверждение после публикации расписания." }
+        },
+        {
+          "@type": "Question",
+          "name": "Можете ли вы доставить нас к Порту Эркюль во время Яхт-шоу?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Да. Мы знаем все разрешённые подъезды к Порту Эркюль во время Яхт-шоу. Водитель доставит вас непосредственно к причалу, координируясь со службой безопасности мероприятия." }
+        },
+        {
+          "@type": "Question",
+          "name": "Осуществляете ли вы трансферы из аэропорта Ниццы на Яхт-шоу?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Да. Трансфер из аэропорта Ниццы (NCE) в Монако от 85 € в берлине или от 120 € в вэне на 8 мест. Также работаем с вертодромом Монако и FBO-терминалом Ниццы для гостей на частных самолётах." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://ecofundrive.com/ru/" },
+        { "@type": "ListItem", "position": 2, "name": "Яхт-шоу Монако 2027", "item": "https://ecofundrive.com/ru/transfer-yacht-shou-monako-2027/" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="services"
+  canonical="/ru/transfer-yacht-shou-monako-2027"
+  heroImage="/assets/img/hero/fleet-hero.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Главная", url: "/ru/" },
+    { name: "Яхт-шоу Монако 2027", url: "/ru/transfer-yacht-shou-monako-2027" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="ru-hero" style="background-image:url('/assets/img/hero/fleet-hero.webp')">
+      <div class="ru-hero-overlay"></div>
+      <div class="container ru-hero-inner">
+        <span class="ru-badge">ЯХТ-ШОУ МОНАКО 2027 · СЕНТЯБРЬ 2027 · БРОНИРУЙТЕ ЗАРАНЕЕ</span>
+        <h1>Трансфер на Яхт-шоу<br>Монако 2027</h1>
+        <p class="ru-lead">Частный водитель на Monaco Yacht Show 2027. Порт Эркюль, аэропорт Ницца, вертодром Монако. Mercedes Classe E и Classe V 8 мест. Максимальная дискретность.</p>
+        <div class="ru-actions">
+          <a href="/ru/kontakt" class="btn-ru-gold">Забронировать</a>
+          <a href="https://wa.me/33616552811?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%AF%D1%85%D1%82-%D1%88%D0%BE%D1%83%20%D0%9C%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE%202027" class="btn-ru-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin-bottom:2rem;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.1em;">Monaco Yacht Show 2027 — Сентябрь 2027</span>
+        <h2 style="color:#fff; margin:0.5rem 0 1rem;">Трансферы для владельцев яхт и профессионалов</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">Monaco Yacht Show — крупнейший в мире смотр суперяхт в Порту Эркюль. <strong>ECOFUNDRIVE</strong> обеспечивает дискретные трансферы к причалам, координируясь со службой безопасности мероприятия и FBO-терминалами.</p>
+        <p style="color:#e5c05b; font-size:0.9rem; margin:0;">Version française: <a href="/vtc-monaco-yacht-show-heliport/" style="color:#fff; text-decoration:underline;">VTC Monaco Yacht Show & Héliport</a></p>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="ru-title">Тарифы — Яхт-шоу Монако 2027</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; border-radius:12px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Услуга</th>
+              <th style="padding:1rem; text-align:left;">Автомобиль</th>
+              <th style="padding:1rem; text-align:left;">Цена</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:#fffbec; border-bottom:1px solid #eee;">
+              <td style="padding:1rem;"><strong>Трансфер NCE → Монако</strong></td>
+              <td style="padding:1rem;">Берлина Classe E</td>
+              <td style="padding:1rem;"><strong style="font-size:1.1rem;">85 €</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:1rem;"><strong>Трансфер NCE → Монако</strong></td>
+              <td style="padding:1rem;">Вэн Classe V 8 мест</td>
+              <td style="padding:1rem;"><strong style="font-size:1.1rem;">120 €</strong></td>
+            </tr>
+            <tr style="background:#fffbec; border-bottom:1px solid #eee;">
+              <td style="padding:1rem;"><strong>Аренда с водителем (полдня)</strong></td>
+              <td style="padding:1rem;">Берлина Classe E</td>
+              <td style="padding:1rem;"><strong style="font-size:1.1rem;">300 €</strong></td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Аренда с водителем (полный день)</strong></td>
+              <td style="padding:1rem;">Вэн Classe V 8 мест</td>
+              <td style="padding:1rem;"><strong style="font-size:1.1rem;">650 €</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="ru-title">Часто задаваемые вопросы</h2>
+      <div style="max-width:720px; margin:0 auto;">
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Когда проходит Яхт-шоу Монако 2027?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1rem;">Monaco Yacht Show традиционно проходит в <strong>сентябре</strong>. Официальные даты 2027 года будут подтверждены организаторами. Бронируйте сейчас — подтвердим сразу после публикации расписания.</p>
+        </details>
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Можете ли вы доставить нас к Порту Эркюль?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1rem;">Да. Мы знаем все разрешённые подъезды к <strong>Порту Эркюль</strong> во время Яхт-шоу. Водитель доставит вас непосредственно к причалу.</p>
+        </details>
+        <details style="border-bottom:1px solid #e2e8f0; padding:1rem 0;">
+          <summary style="font-weight:600; cursor:pointer; list-style:none;">Осуществляете ли вы трансферы из аэропорта Ниццы?</summary>
+          <p style="margin-top:0.75rem; color:#475569; padding-left:1rem;">Да. Трансфер из аэропорта Ниццы (NCE) в Монако от <strong>85 €</strong>. Также работаем с вертодромом Монако и FBO-терминалом для гостей на частных самолётах.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div style="background:linear-gradient(135deg,#0b0d17 0%,#171d33 100%); border-radius:20px; padding:3rem 2rem; text-align:center; color:white; border:1px solid rgba(229,192,91,0.3);">
+        <h2 style="color:white; margin-bottom:1rem;">Забронируйте трансфер на Яхт-шоу 2027</h2>
+        <p style="color:#cbd5e1; max-width:600px; margin:0 auto 2rem;">Места на Monaco Yacht Show разбирают быстро. Свяжитесь с нами сейчас.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="/ru/kontakt" class="btn-ru-gold">Запросить цену</a>
+          <a href="tel:+33616552811" style="background:transparent; border:2px solid #e5c05b; color:#e5c05b; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700;">+33 6 16 55 28 11</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .ru-hero { position:relative; min-height:400px; display:flex; align-items:center; background-size:cover; background-position:center; text-align:center; }
+  .ru-hero-overlay { position:absolute; inset:0; background:rgba(11,13,23,0.72); }
+  .ru-hero-inner { position:relative; z-index:2; padding:4rem 1rem; }
+  .ru-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .ru-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .ru-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .ru-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-ru-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-ru-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .ru-title { font-size:1.7rem; text-align:center; margin-bottom:1.5rem; }
+</style>
