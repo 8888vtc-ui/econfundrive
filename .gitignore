@@ -54,3 +54,5 @@ netlify-token.txt
 !AUDIT-*.md
 !src/pages/blog/*.md
 !src/pages/en/blog/*.md
+!src/pages/it/blog/*.md
+!src/pages/ru/blog/*.md
