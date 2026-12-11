@@ -1,14 +1,21 @@
 ---
-// Bouton WhatsApp flottant - NOUVEAU composant propre
-// Numéro: 06 16 55 28 11 = +33616552811
+interface Props { lang?: string; }
+const { lang = 'fr' } = Astro.props;
+const waTexts = {
+  fr: { msg: "Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20VTC", aria: "Contacter ECOFUNDRIVE par WhatsApp" },
+  en: { msg: "Hello%2C%20I'd%20like%20to%20book%20a%20private%20chauffeur", aria: "Contact ECOFUNDRIVE on WhatsApp" },
+  it: { msg: "Salve%2C%20vorrei%20prenotare%20un%20NCC", aria: "Contattare ECOFUNDRIVE su WhatsApp" },
+  ru: { msg: "%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80", aria: "Связаться с ECOFUNDRIVE в WhatsApp" }
+};
+const wt = waTexts[lang as keyof typeof waTexts] || waTexts.fr;
 ---
 
-<a 
+<a
   id="whatsapp-float-btn"
-  href="https://wa.me/33616552811?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20VTC"
+  href={`https://wa.me/33616552811?text=${wt.msg}`}
   target="_blank"
   rel="noopener noreferrer"
-  aria-label="Contacter ECOFUNDRIVE par WhatsApp"
+  aria-label={wt.aria}
   class="whatsapp-btn"
 >
   <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">

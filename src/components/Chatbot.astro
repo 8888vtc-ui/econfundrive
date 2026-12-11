@@ -166,6 +166,30 @@ const t = translations[lang as keyof typeof translations] || translations.fr;
       // Récupérer la langue de la page
       const pageLang = container?.getAttribute('data-lang') || 'fr';
 
+      const jsStrings = {
+        fr: {
+          bookingCta: (link) => `Pour finaliser votre réservation, <a href="${link}" target="_blank" rel="noopener" class="chatbot-whatsapp-link">contactez-moi sur WhatsApp</a> !`,
+          errorApi: "Désolé, une erreur est survenue. Contactez-moi directement sur WhatsApp pour plus d'informations.",
+          errorNetwork: "Désolé, je ne peux pas répondre pour le moment. Contactez-moi directement sur WhatsApp au 06 16 55 28 11."
+        },
+        en: {
+          bookingCta: (link) => `To confirm your booking, <a href="${link}" target="_blank" rel="noopener" class="chatbot-whatsapp-link">contact me on WhatsApp</a>!`,
+          errorApi: "Sorry, an error occurred. Please contact me directly on WhatsApp for assistance.",
+          errorNetwork: "Sorry, I cannot respond right now. Contact me directly on WhatsApp: +33 6 16 55 28 11."
+        },
+        it: {
+          bookingCta: (link) => `Per confermare la prenotazione, <a href="${link}" target="_blank" rel="noopener" class="chatbot-whatsapp-link">contattatemi su WhatsApp</a>!`,
+          errorApi: "Spiacenti, si è verificato un errore. Contattatemi direttamente su WhatsApp per assistenza.",
+          errorNetwork: "Spiacenti, non posso rispondere al momento. Contattatemi su WhatsApp: +33 6 16 55 28 11."
+        },
+        ru: {
+          bookingCta: (link) => `Для подтверждения бронирования <a href="${link}" target="_blank" rel="noopener" class="chatbot-whatsapp-link">свяжитесь со мной в WhatsApp</a>!`,
+          errorApi: "Извините, произошла ошибка. Свяжитесь со мной напрямую в WhatsApp.",
+          errorNetwork: "Извините, я не могу ответить прямо сейчас. Свяжитесь со мной в WhatsApp: +33 6 16 55 28 11."
+        }
+      };
+      const jst = jsStrings[pageLang] || jsStrings.fr;
+
       if (!toggle || !window || !form || !input || !messages) {
         console.error('Chatbot elements not found');
         return;
@@ -282,7 +306,7 @@ const t = translations[lang as keyof typeof translations] || translations.fr;
                 const contentDiv = document.createElement('div');
                 contentDiv.className = 'message-content';
                 const p = document.createElement('p');
-                p.innerHTML = `Pour finaliser votre réservation, <a href="${data.whatsappLink}" target="_blank" rel="noopener" class="chatbot-whatsapp-link">contactez-moi sur WhatsApp</a> !`;
+                p.innerHTML = jst.bookingCta(data.whatsappLink);
                 contentDiv.appendChild(p);
                 whatsappMsg.appendChild(contentDiv);
                 messages.appendChild(whatsappMsg);
@@ -292,12 +316,12 @@ const t = translations[lang as keyof typeof translations] || translations.fr;
               }, 500);
             }
           } else {
-            addMessage('Désolé, une erreur est survenue. Contactez-moi directement sur WhatsApp pour plus d\'informations.');
+            addMessage(jst.errorApi);
           }
         } catch (error) {
           console.error('Chatbot error:', error);
           removeLoadingMessage(loadingMsg);
-          addMessage('Désolé, je ne peux pas répondre pour le moment. Contactez-moi directement sur WhatsApp au 06 16 55 28 11.');
+          addMessage(jst.errorNetwork);
         }
         
         // Remettre le focus sur l'input après la réponse (seulement sur desktop)
