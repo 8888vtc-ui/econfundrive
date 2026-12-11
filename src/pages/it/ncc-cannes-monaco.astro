@@ -1,0 +1,173 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "NCC Cannes Monaco – Transfer Privato MIPIM & Gran Premio | ECOFUNDRIVE";
+const description = "Transfer privato Cannes ↔ Monaco. MIPIM, Cannes Lions, Festival del Cinema, Gran Premio. Tariffa fissa da 110€ in berlina Mercedes. 24/7.";
+const keywords = [
+  'NCC Cannes Monaco',
+  'trasferimento Cannes Monaco',
+  'autista MIPIM Cannes Monaco',
+  'transfer Cannes Monte-Carlo',
+  'NCC Cannes Festival Monaco'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "NCC Cannes Monaco – Transfer Privato",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Cannes", "La Croisette", "Palais des Festivals", "Monaco", "Monte-Carlo"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tariffe Cannes Monaco",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Berlina Mercedes Classe E (1–3 pax)" }, "price": "110", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Van Mercedes Classe V (4–8 pax)" }, "price": "160", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto costa il transfer da Cannes a Monaco?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Il transfer privato da Cannes a Monaco costa 110€ in berlina Mercedes (1–3 passeggeri) e 160€ in van (4–8 passeggeri). Pedaggi e attesa di 15 minuti inclusi." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto dura il viaggio da Cannes a Monaco?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Il viaggio da Cannes a Monaco dura circa 45 minuti in condizioni normali via autostrada A8, o 60–75 minuti durante eventi come il MIPIM o il Gran Premio." }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="it-ncc-cannes-monaco"
+  canonical="/it/ncc-cannes-monaco"
+  heroImage="/assets/img/destinations/cannes-palais-festivals.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/it" },
+    { name: "NCC Cannes", url: "/it/ncc-cannes" },
+    { name: "Cannes → Monaco", url: "/it/ncc-cannes-monaco" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="it-hero" style="background-image:url('/assets/img/destinations/cannes-palais-festivals.webp')">
+      <div class="it-hero-overlay"></div>
+      <div class="container it-hero-inner">
+        <span class="it-badge">CANNES ↔ MONACO · DA 110€ · TARIFFA FISSA</span>
+        <h1>NCC Cannes — Monaco<br>Transfer Privato</h1>
+        <p class="it-lead">Dal Palais des Festivals a Monte-Carlo, Casino Square, Port Hercule &amp; Fontvieille — senza contatore, senza sorprese.</p>
+        <div class="it-actions">
+          <a href="/it/contatto" class="btn-it-gold">Prenota ora</a>
+          <a href="https://wa.me/33616552811" class="btn-it-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Tariffe fisse — Cannes → Monaco</h2>
+      <p class="it-intro">Tutto incluso: pedaggi, bagagli, 15 min attesa gratuita. Nessun supplemento.</p>
+      <div class="it-table-wrap">
+        <table class="it-table">
+          <thead><tr><th>Percorso</th><th>Berlina (1–3 pax)</th><th>Van (4–8 pax)</th><th>Durata</th></tr></thead>
+          <tbody>
+            {[
+              ["Cannes ↔ Monaco","110 €","160 €","~45 min"],
+              ["Cannes ↔ Antibes","50 €","75 €","~20 min"],
+              ["Aeroporto Nizza ↔ Cannes","75 €","110 €","~35 min"],
+              ["Aeroporto Nizza ↔ Monaco","85 €","120 €","~30 min"],
+            ].map(([r,b,v,d]) => (
+              <tr><td>{r}</td><td>{b}</td><td>{v}</td><td style="color:#94a3b8">{d}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="it-note">Tariffe TTC · Pedaggi inclusi · Prezzo confermato alla prenotazione</p>
+    </section>
+
+    <section class="it-events py-lg fade-in-section">
+      <div class="container">
+        <h2 class="it-title" style="color:#e5c05b">Grandi eventi — Prenotate con anticipo</h2>
+        <div class="it-ev-grid">
+          {[
+            ["MIPIM (marzo)", "La principale conferenza immobiliare mondiale. Coordiniamo flotte per delegazioni Cannes – Monaco Fontvieille."],
+            ["Festival di Cannes (maggio)", "Tappeto rosso, proiezioni, hotel di lusso. I nostri autisti conoscono ogni orario e ogni venue."],
+            ["Gran Premio Monaco (maggio)", "La F1 più glamour. Prenotate settimane prima — copriamo tribune, hotel e yacht al Port Hercule."],
+            ["Cannes Lions (giugno)", "Festival globale della pubblicità. Transfer executive Cannes ↔ Monaco per agenzie internazionali."],
+          ].map(([t,d]) => (
+            <div class="it-ev-card"><h3>{t}</h3><p>{d}</p></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Domande frequenti</h2>
+      <div class="it-faq">
+        <details class="it-faq-item"><summary>Quanto costa il transfer da Cannes a Monaco?</summary><p><strong>110€</strong> in berlina (1–3 pax) e <strong>160€</strong> in van (4–8 pax). Pedaggi e 15 min attesa inclusi.</p></details>
+        <details class="it-faq-item"><summary>Quanto dura il viaggio Cannes – Monaco?</summary><p>Circa <strong>45 minuti</strong> via A8 in condizioni normali. Durante MIPIM o Gran Premio, contate 60–75 minuti.</p></details>
+        <details class="it-faq-item"><summary>Gestite gruppi per congressi e delegazioni?</summary><p>Sì. Coordiniamo flotte di veicoli multipli per delegazioni e team aziendali. Contattaci per un preventivo flotta.</p></details>
+      </div>
+    </section>
+
+    <section class="it-related container py-lg fade-in-section">
+      <h2 class="it-title">Servizi correlati</h2>
+      <div class="it-related-grid">
+        <a href="/it/ncc-nizza-monaco" class="it-rel-card"><h3>Nizza → Monaco</h3><p>Transfer diretto da 60€.</p></a>
+        <a href="/it/ncc-aeroporto-nizza-monaco" class="it-rel-card"><h3>Aeroporto → Monaco</h3><p>Accoglienza NCE da 85€.</p></a>
+        <a href="/it/ncc-cannes" class="it-rel-card"><h3>NCC Cannes</h3><p>Autista privato a Cannes.</p></a>
+        <a href="/it/ncc-monaco" class="it-rel-card"><h3>NCC Monaco</h3><p>Autista privato a Monaco.</p></a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .it-hero { position:relative; min-height:420px; display:flex; align-items:center; background-size:cover; background-position:center; text-align:center; }
+  .it-hero-overlay { position:absolute; inset:0; background:rgba(11,13,23,0.7); }
+  .it-hero-inner { position:relative; z-index:2; padding:4rem 1rem; }
+  .it-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .it-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .it-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .it-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-it-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-it-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .it-title { font-size:1.7rem; text-align:center; margin-bottom:1rem; }
+  .it-intro { text-align:center; color:#64748b; margin-bottom:1.5rem; }
+  .it-note { font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem; }
+  .it-table-wrap { overflow-x:auto; }
+  .it-table { width:100%; border-collapse:collapse; min-width:380px; }
+  .it-table th { background:#0b0d17; color:#e5c05b; padding:0.85rem 1rem; text-align:left; font-size:0.82rem; text-transform:uppercase; }
+  .it-table td { padding:0.9rem 1rem; border-bottom:1px solid #eee; }
+  .it-events { background:#0b0d17; }
+  .it-ev-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem; margin-top:2rem; }
+  .it-ev-card { background:rgba(255,255,255,0.05); border:1px solid rgba(229,192,91,0.3); border-radius:12px; padding:1.5rem; }
+  .it-ev-card h3 { color:#e5c05b; margin-bottom:0.6rem; font-size:1rem; }
+  .it-ev-card p { color:#cbd5e1; font-size:0.9rem; margin:0; }
+  .it-faq { max-width:720px; margin:0 auto; }
+  .it-faq-item { border-bottom:1px solid #e2e8f0; padding:1rem 0; }
+  .it-faq-item summary { font-weight:600; cursor:pointer; list-style:none; display:flex; align-items:center; gap:0.5rem; }
+  .it-faq-item summary::before { content:'+'; color:#e5c05b; font-size:1.2rem; flex-shrink:0; }
+  .it-faq-item[open] summary::before { content:'−'; }
+  .it-faq-item p { margin-top:0.75rem; color:#475569; padding-left:1.5rem; }
+  .it-related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; }
+  .it-rel-card { display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit; transition:border-color 0.2s; }
+  .it-rel-card:hover { border-color:#e5c05b; }
+  .it-rel-card h3 { color:#0b0d17; font-size:1rem; margin-bottom:0.4rem; }
+  .it-rel-card p { color:#64748b; font-size:0.9rem; margin:0; }
+</style>

@@ -1,0 +1,178 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "NCC Aeroporto Nizza – Trasferimento Privato | ECOFUNDRIVE";
+const description = "Trasferimento privato dall'aeroporto di Nizza Côte d'Azur (NCE). Autista bilingue, cartello nominativo, tariffa fissa da 45€. Disponibile 24/7.";
+const keywords = [
+  'NCC aeroporto Nizza',
+  'trasferimento aeroporto NCE',
+  'autista privato aeroporto Nizza',
+  'transfer aeroporto Nizza Costa Azzurra',
+  'NCC NCE Monaco Cannes'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "NCC Aeroporto Nizza – Trasferimento Privato",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Nizza", "Aeroporto NCE", "Monaco", "Cannes", "Antibes"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tariffe Aeroporto Nizza",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Berlina Mercedes Classe E (1–3 pax)" }, "price": "45", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Van Mercedes Classe V (4–8 pax)" }, "price": "70", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto costa il trasferimento dall'aeroporto di Nizza al centro?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Il trasferimento dall'aeroporto di Nizza al centro città costa 45€ in berlina Mercedes (1–3 passeggeri) e 70€ in van (4–8 passeggeri). Tariffa fissa, nessun supplemento." }
+        },
+        {
+          "@type": "Question",
+          "name": "Monitorate i voli?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sì, monitoriamo tutti i voli in tempo reale. Se il volo è in ritardo, adattiamo automaticamente l'orario di pick-up senza costi aggiuntivi." }
+        },
+        {
+          "@type": "Question",
+          "name": "Come vi trovo all'arrivo?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Il vostro autista vi attende nella hall degli arrivi con un cartello con il vostro nome. Riceverete un SMS con i dettagli dell'autista prima dell'atterraggio." }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="it-ncc-aeroporto-nizza"
+  canonical="/it/ncc-aeroporto-nizza"
+  heroImage="/assets/img/hero/nice-airport-hero.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/it" },
+    { name: "NCC Nizza", url: "/it/ncc-nizza" },
+    { name: "Aeroporto Nizza", url: "/it/ncc-aeroporto-nizza" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="it-hero">
+      <div class="container">
+        <span class="it-badge">AEROPORTO NCE · TARIFFA FISSA · 24/7</span>
+        <h1>NCC Aeroporto Nizza<br>Trasferimento Privato</h1>
+        <p class="it-lead">Autista bilingue con cartello nominativo nella hall degli arrivi. Tariffa fissa garantita senza contatore, disponibile 24 ore su 24.</p>
+        <div class="it-actions">
+          <a href="/it/contatto" class="btn-it-gold">Prenota ora</a>
+          <a href="https://wa.me/33616552811" class="btn-it-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Tariffe fisse — Aeroporto NCE</h2>
+      <p class="it-intro">Prezzi tutto incluso: pedaggi, bagagli, attesa voli. Nessun costo aggiuntivo.</p>
+      <div class="it-table-wrap">
+        <table class="it-table">
+          <thead><tr><th>Destinazione</th><th>Berlina (1–3 pax)</th><th>Van (4–8 pax)</th></tr></thead>
+          <tbody>
+            {[
+              ["Nizza Centro", "45 €", "70 €"],
+              ["Monaco", "85 €", "120 €"],
+              ["Cannes", "75 €", "110 €"],
+              ["Antibes", "65 €", "95 €"],
+              ["Saint-Tropez", "250 €", "350 €"],
+            ].map(([dest, b, v]) => (
+              <tr><td>{dest}</td><td>{b}</td><td>{v}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="it-note">Tariffe TTC · Pedaggi inclusi · Prezzo confermato alla prenotazione</p>
+    </section>
+
+    <section class="it-incl-section py-lg fade-in-section">
+      <div class="container">
+        <h2 class="it-title">Servizio Meet &amp; Greet incluso</h2>
+        <div class="it-features">
+          {[
+            ["🪧", "Accoglienza con cartello nominativo nella hall degli arrivi"],
+            ["✈️", "Monitoraggio volo in tempo reale — adattiamo il pick-up automaticamente"],
+            ["⏱️", "60 minuti di attesa gratuita dopo l'atterraggio"],
+            ["🧳", "Assistenza bagagli fino al veicolo"],
+            ["💧", "Acqua minerale nel veicolo"],
+            ["💺", "Seggiolini per bambini disponibili su richiesta"],
+          ].map(([icon, text]) => (
+            <div class="it-feat-item"><span class="it-feat-icon">{icon}</span><span>{text}</span></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Domande frequenti</h2>
+      <div class="it-faq">
+        <details class="it-faq-item"><summary>Quanto costa il trasferimento dall'aeroporto al centro di Nizza?</summary><p>45€ in berlina Mercedes (1–3 passeggeri) e 70€ in van (4–8 passeggeri). Tariffa fissa, pedaggi inclusi.</p></details>
+        <details class="it-faq-item"><summary>Monitorate i voli in ritardo?</summary><p>Sì. Monitoriamo tutti i voli in tempo reale. In caso di ritardo, adattiamo automaticamente l'orario senza costi extra.</p></details>
+        <details class="it-faq-item"><summary>Come vi trovo all'aeroporto?</summary><p>Il vostro autista vi attende nella hall degli arrivi con un cartello con il vostro nome. Riceverete un SMS con i dettagli prima dell'atterraggio.</p></details>
+        <details class="it-faq-item"><summary>I vostri autisti parlano italiano?</summary><p>Sì. Su richiesta, possiamo assicurarvi un autista di madrelingua italiana o che parla correntemente italiano.</p></details>
+      </div>
+    </section>
+
+    <section class="it-related container py-lg fade-in-section">
+      <h2 class="it-title">Servizi correlati</h2>
+      <div class="it-related-grid">
+        <a href="/it/ncc-nizza" class="it-rel-card"><h3>NCC Nizza</h3><p>Autista privato a Nizza e Promenade.</p></a>
+        <a href="/it/ncc-aeroporto-nizza-monaco" class="it-rel-card"><h3>Aeroporto → Monaco</h3><p>Transfer diretto NCE – Monte-Carlo da 85€.</p></a>
+        <a href="/it/ncc-aeroporto-nizza-cannes" class="it-rel-card"><h3>Aeroporto → Cannes</h3><p>Transfer NCE – Croisette da 75€.</p></a>
+        <a href="/it/ncc-monaco" class="it-rel-card"><h3>NCC Monaco</h3><p>Autista privato a Monaco e Monte-Carlo.</p></a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .it-hero { background: linear-gradient(135deg,#0b0d17,#171d33); padding: 4rem 1rem; text-align: center; color: #fff; }
+  .it-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .it-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .it-lead { color:#cbd5e1; max-width:600px; margin:0 auto 2rem; font-size:1.05rem; }
+  .it-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-it-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-it-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .it-title { font-size:1.7rem; text-align:center; margin-bottom:1rem; }
+  .it-intro { text-align:center; color:#64748b; margin-bottom:1.5rem; }
+  .it-note { font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem; }
+  .it-table-wrap { overflow-x:auto; }
+  .it-table { width:100%; border-collapse:collapse; min-width:380px; }
+  .it-table th { background:#0b0d17; color:#e5c05b; padding:0.85rem 1rem; text-align:left; font-size:0.82rem; text-transform:uppercase; }
+  .it-table td { padding:0.9rem 1rem; border-bottom:1px solid #eee; }
+  .it-incl-section { background:#f8f9ff; }
+  .it-features { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; max-width:800px; margin:0 auto; }
+  .it-feat-item { display:flex; align-items:flex-start; gap:0.75rem; padding:1rem; background:#fff; border-radius:10px; border:1px solid #e2e8f0; }
+  .it-feat-icon { font-size:1.4rem; flex-shrink:0; }
+  .it-faq { max-width:720px; margin:0 auto; }
+  .it-faq-item { border-bottom:1px solid #e2e8f0; padding:1rem 0; }
+  .it-faq-item summary { font-weight:600; cursor:pointer; list-style:none; display:flex; align-items:center; gap:0.5rem; }
+  .it-faq-item summary::before { content:'+'; color:#e5c05b; font-size:1.2rem; flex-shrink:0; }
+  .it-faq-item[open] summary::before { content:'−'; }
+  .it-faq-item p { margin-top:0.75rem; color:#475569; padding-left:1.5rem; }
+  .it-related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; }
+  .it-rel-card { display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit; transition:border-color 0.2s; }
+  .it-rel-card:hover { border-color:#e5c05b; }
+  .it-rel-card h3 { color:#0b0d17; font-size:1rem; margin-bottom:0.4rem; }
+  .it-rel-card p { color:#64748b; font-size:0.9rem; margin:0; }
+</style>

@@ -428,42 +428,7 @@
   }
 }
 
-/* --- WHATSAPP BUTTON --- */
-.whatsapp-button {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  z-index: 10000;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 12px 24px;
-  background-color: #25D366;
-  color: #ffffff;
-  text-decoration: none;
-  border-radius: 50px;
-  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
-  font-weight: 700;
-  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-}
-
-.whatsapp-button:hover {
-  transform: translateY(-2px) scale(1.05);
-  background-color: #20BA5A;
-  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.6);
-}
-
-.whatsapp-button svg {
-  width: 24px;
-  height: 24px;
-  fill: currentColor;
-}
-
-@media (max-width: 768px) {
-  .whatsapp-button {
-    bottom: 20px;
-  }
-}
+/* WhatsApp button — styles in mobile-fixed.css */
 
 /* --- BUTTONS --- */
 .btn,

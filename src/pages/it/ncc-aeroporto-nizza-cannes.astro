@@ -1,0 +1,152 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "NCC Aeroporto Nizza Cannes – Transfer Diretto NCE | ECOFUNDRIVE";
+const description = "Transfer privato dall'aeroporto di Nizza (NCE) a Cannes. La Croisette, Palais des Festivals. Accoglienza con cartello, tariffa fissa da 75€. 24/7.";
+const keywords = [
+  'NCC aeroporto Nizza Cannes',
+  'transfer NCE Cannes',
+  'autista aeroporto Nizza Cannes',
+  'transfer diretto NCE Croisette'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "NCC Aeroporto Nizza Cannes",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Aeroporto NCE", "Cannes", "La Croisette", "Palais des Festivals"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tariffe NCE Cannes",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Berlina Mercedes Classe E (1–3 pax)" }, "price": "75", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Van Mercedes Classe V (4–8 pax)" }, "price": "110", "priceCurrency": "EUR" }
+        ]
+      }
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="it-ncc-aeroporto-nizza-cannes"
+  canonical="/it/ncc-aeroporto-nizza-cannes"
+  heroImage="/assets/img/destinations/cannes-palais-festivals.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/it" },
+    { name: "Aeroporto Nizza", url: "/it/ncc-aeroporto-nizza" },
+    { name: "NCE → Cannes", url: "/it/ncc-aeroporto-nizza-cannes" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="it-hero" style="background-image:url('/assets/img/destinations/cannes-palais-festivals.webp')">
+      <div class="it-hero-overlay"></div>
+      <div class="container it-hero-inner">
+        <span class="it-badge">AEROPORTO NCE → CANNES · DA 75€ · TARIFFA FISSA</span>
+        <h1>Aeroporto Nizza — Cannes<br>Transfer Privato</h1>
+        <p class="it-lead">Transfer diretto NCE – La Croisette, Palais des Festivals, hotel di lusso. Autista bilingue con cartello nominativo, 24/7.</p>
+        <div class="it-actions">
+          <a href="/it/contatto" class="btn-it-gold">Prenota ora</a>
+          <a href="https://wa.me/33616552811" class="btn-it-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Tariffe fisse — NCE → Cannes</h2>
+      <div class="it-table-wrap">
+        <table class="it-table">
+          <thead><tr><th>Veicolo</th><th>Passeggeri</th><th>Tariffa</th><th>Durata</th></tr></thead>
+          <tbody>
+            <tr class="it-hl"><td><strong>Berlina Mercedes Classe E</strong></td><td>1–3</td><td><strong class="it-price">75€</strong></td><td>~35 min</td></tr>
+            <tr><td><strong>Van Mercedes Classe V</strong></td><td>4–8</td><td><strong class="it-price">110€</strong></td><td>~35 min</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="it-note">Pedaggi inclusi · 60 min attesa gratuita voli · Monitoraggio volo automatico</p>
+    </section>
+
+    <section class="it-incl-section py-lg fade-in-section">
+      <div class="container">
+        <h2 class="it-title">Incluso nel servizio</h2>
+        <div class="it-features">
+          {[
+            ["🪧","Accoglienza con cartello nominativo nella hall degli arrivi"],
+            ["✈️","Monitoraggio volo — adattiamo il pick-up se in ritardo"],
+            ["⏱️","60 minuti di attesa gratuita dopo l'atterraggio"],
+            ["🧳","Assistenza bagagli fino al veicolo"],
+            ["💧","Acqua minerale nel veicolo"],
+            ["🏖️","Consegna direttamente al vostro hotel sulla Croisette"],
+          ].map(([icon,text]) => (
+            <div class="it-feat-item"><span class="it-feat-icon">{icon}</span><span>{text}</span></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Domande frequenti</h2>
+      <div class="it-faq">
+        <details class="it-faq-item"><summary>Quanto costa il transfer dall'aeroporto di Nizza a Cannes?</summary><p><strong>75€</strong> in berlina (1–3 pax) e <strong>110€</strong> in van (4–8 pax). Pedaggi e accoglienza inclusi.</p></details>
+        <details class="it-faq-item"><summary>Quanto tempo ci vuole dall'aeroporto di Nizza a Cannes?</summary><p>Circa <strong>35–45 minuti</strong> via autostrada A8. Durante il Festival del Cinema o il MIPIM, contate 50–60 minuti.</p></details>
+        <details class="it-faq-item"><summary>Offrite servizio durante il Festival del Cinema di Cannes?</summary><p>Sì. Consigliamo di prenotare con almeno 2–3 mesi di anticipo durante i grandi eventi. Gestiamo anche flotte per delegazioni.</p></details>
+      </div>
+    </section>
+
+    <section class="it-related container py-lg fade-in-section">
+      <h2 class="it-title">Servizi correlati</h2>
+      <div class="it-related-grid">
+        <a href="/it/ncc-aeroporto-nizza" class="it-rel-card"><h3>Aeroporto NCE</h3><p>Tutti i transfer dall'aeroporto.</p></a>
+        <a href="/it/ncc-cannes" class="it-rel-card"><h3>NCC Cannes</h3><p>Autista privato a Cannes.</p></a>
+        <a href="/it/ncc-cannes-monaco" class="it-rel-card"><h3>Cannes → Monaco</h3><p>Transfer diretto da 110€.</p></a>
+        <a href="/it/ncc-aeroporto-nizza-monaco" class="it-rel-card"><h3>Aeroporto → Monaco</h3><p>Transfer NCE – Monaco da 85€.</p></a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .it-hero { position:relative; min-height:400px; display:flex; align-items:center; background-size:cover; background-position:center; text-align:center; }
+  .it-hero-overlay { position:absolute; inset:0; background:rgba(11,13,23,0.72); }
+  .it-hero-inner { position:relative; z-index:2; padding:4rem 1rem; }
+  .it-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .it-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .it-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .it-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-it-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-it-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .it-title { font-size:1.7rem; text-align:center; margin-bottom:1rem; }
+  .it-note { font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem; }
+  .it-table-wrap { overflow-x:auto; }
+  .it-table { width:100%; border-collapse:collapse; min-width:380px; }
+  .it-table th { background:#0b0d17; color:#e5c05b; padding:0.85rem 1rem; text-align:left; font-size:0.82rem; text-transform:uppercase; }
+  .it-table td { padding:0.9rem 1rem; border-bottom:1px solid #eee; }
+  .it-hl td { background:#fffbec; }
+  .it-price { color:#0b0d17; font-size:1.1rem; }
+  .it-incl-section { background:#f8f9ff; }
+  .it-features { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; max-width:800px; margin:0 auto; }
+  .it-feat-item { display:flex; align-items:flex-start; gap:0.75rem; padding:1rem; background:#fff; border-radius:10px; border:1px solid #e2e8f0; }
+  .it-feat-icon { font-size:1.4rem; flex-shrink:0; }
+  .it-faq { max-width:720px; margin:0 auto; }
+  .it-faq-item { border-bottom:1px solid #e2e8f0; padding:1rem 0; }
+  .it-faq-item summary { font-weight:600; cursor:pointer; list-style:none; display:flex; align-items:center; gap:0.5rem; }
+  .it-faq-item summary::before { content:'+'; color:#e5c05b; font-size:1.2rem; flex-shrink:0; }
+  .it-faq-item[open] summary::before { content:'−'; }
+  .it-faq-item p { margin-top:0.75rem; color:#475569; padding-left:1.5rem; }
+  .it-related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; }
+  .it-rel-card { display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit; transition:border-color 0.2s; }
+  .it-rel-card:hover { border-color:#e5c05b; }
+  .it-rel-card h3 { color:#0b0d17; font-size:1rem; margin-bottom:0.4rem; }
+  .it-rel-card p { color:#64748b; font-size:0.9rem; margin:0; }
+</style>

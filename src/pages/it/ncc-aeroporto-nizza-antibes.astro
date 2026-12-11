@@ -1,0 +1,168 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "NCC Aeroporto Nizza Antibes – Transfer Port Vauban | ECOFUNDRIVE";
+const description = "Transfer privato dall'aeroporto di Nizza (NCE) ad Antibes. Port Vauban, Cap d'Antibes, Juan-les-Pins. Tariffa fissa da 65€. Servizio equipaggi yacht 24/7.";
+const keywords = [
+  'NCC aeroporto Nizza Antibes',
+  'transfer NCE Antibes',
+  'autista aeroporto Nizza Antibes',
+  'transfer Port Vauban NCE',
+  'NCC aeroporto Antibes equipaggio yacht'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "NCC Aeroporto Nizza Antibes",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Aeroporto NCE", "Antibes", "Port Vauban", "Cap d'Antibes", "Juan-les-Pins"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tariffe NCE Antibes",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Berlina Mercedes Classe E (1–3 pax)" }, "price": "65", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Van Mercedes Classe V (4–8 pax)" }, "price": "95", "priceCurrency": "EUR" }
+        ]
+      }
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="it-ncc-aeroporto-nizza-antibes"
+  canonical="/it/ncc-aeroporto-nizza-antibes"
+  heroImage="/assets/img/destinations/destination-antibes.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/it" },
+    { name: "Aeroporto Nizza", url: "/it/ncc-aeroporto-nizza" },
+    { name: "NCE → Antibes", url: "/it/ncc-aeroporto-nizza-antibes" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="it-hero" style="background:#0b0d17;">
+      <div class="container it-hero-inner" style="position:relative;z-index:2;padding:4rem 1rem;text-align:center;">
+        <span class="it-badge">AEROPORTO NCE → ANTIBES · DA 65€ · TARIFFA FISSA</span>
+        <h1>Aeroporto Nizza — Antibes<br>Transfer Privato</h1>
+        <p class="it-lead">Transfer diretto NCE – Port Vauban, Cap d'Antibes, Juan-les-Pins. Autista bilingue con cartello nominativo, specializzato in equipaggi yacht, 24/7.</p>
+        <div class="it-actions">
+          <a href="/it/contatto" class="btn-it-gold">Prenota ora</a>
+          <a href="https://wa.me/33616552811" class="btn-it-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Tariffe fisse — NCE → Antibes</h2>
+      <div class="it-table-wrap">
+        <table class="it-table">
+          <thead><tr><th>Veicolo</th><th>Passeggeri</th><th>Tariffa</th><th>Durata</th></tr></thead>
+          <tbody>
+            <tr class="it-hl"><td><strong>Berlina Mercedes Classe E</strong></td><td>1–3</td><td><strong class="it-price">65€</strong></td><td>~25 min</td></tr>
+            <tr><td><strong>Van Mercedes Classe V</strong></td><td>4–8</td><td><strong class="it-price">95€</strong></td><td>~25 min</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="it-note">Pedaggi inclusi · 60 min attesa gratuita voli · Monitoraggio volo automatico</p>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Destinazioni ad Antibes</h2>
+      <div class="it-dest-grid">
+        {[
+          ["⚓","Port Vauban","Il porto da diporto più grande d'Europa — trasferimento diretto dall'aeroporto per equipaggi e armatori."],
+          ["🏖️","Cap d'Antibes","Ville di lusso, Hotel du Cap-Eden-Roc. Transfer discreto per clientela VVIP."],
+          ["🌴","Juan-les-Pins","Jazz Festival, spiagge, resort. Transfer famiglie e gruppi in van."],
+          ["🏰","Antibes Vecchia","Il centro storico medievale e le sue gallerie d'arte. Collocazione direttamente al vostro hotel."],
+        ].map(([icon,name,desc]) => (
+          <div class="it-dest-card"><div class="it-dest-icon">{icon}</div><h3>{name}</h3><p>{desc}</p></div>
+        ))}
+      </div>
+    </section>
+
+    <section class="it-incl-section py-lg fade-in-section">
+      <div class="container">
+        <h2 class="it-title">Servizio specializzato equipaggi yacht</h2>
+        <p style="text-align:center;color:#475569;max-width:600px;margin:0 auto 2rem;">Port Vauban è il marina per superyacht più grande d'Europa. ECOFUNDRIVE è il partner privilegiato per il trasporto di equipaggi e armatori all'aeroporto di Nizza.</p>
+        <div class="it-features">
+          {[
+            ["⚓","Transfer 24/7 — disponibile per arrivi notturni e partenze anticipate"],
+            ["🧳","Bagagli extra — van attrezzati per bagagli nautici voluminosi"],
+            ["👔","Discrezione garantita — autista professionale in abito scuro"],
+            ["📞","Contatto diretto con il capitano per coordinamento logistico"],
+          ].map(([icon,text]) => (
+            <div class="it-feat-item"><span class="it-feat-icon">{icon}</span><span>{text}</span></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Domande frequenti</h2>
+      <div class="it-faq">
+        <details class="it-faq-item"><summary>Quanto costa il transfer dall'aeroporto di Nizza ad Antibes?</summary><p><strong>65€</strong> in berlina (1–3 pax) e <strong>95€</strong> in van (4–8 pax). Pedaggi e accoglienza inclusi.</p></details>
+        <details class="it-faq-item"><summary>Quanto tempo ci vuole dall'aeroporto di Nizza ad Antibes?</summary><p>Circa <strong>20–30 minuti</strong> via autostrada. Antibes è a soli 20 km a ovest dell'aeroporto di Nizza.</p></details>
+        <details class="it-faq-item"><summary>Offrite servizio per equipaggi yacht al Port Vauban?</summary><p>Sì. Siamo specializzati nel trasporto di equipaggi e armatori. Disponibili 24/7 con van attrezzati per bagagli nautici.</p></details>
+      </div>
+    </section>
+
+    <section class="it-related container py-lg fade-in-section">
+      <h2 class="it-title">Servizi correlati</h2>
+      <div class="it-related-grid">
+        <a href="/it/ncc-aeroporto-nizza" class="it-rel-card"><h3>Aeroporto NCE</h3><p>Tutti i transfer dall'aeroporto.</p></a>
+        <a href="/it/ncc-antibes" class="it-rel-card"><h3>NCC Antibes</h3><p>Autista privato ad Antibes.</p></a>
+        <a href="/it/ncc-aeroporto-nizza-cannes" class="it-rel-card"><h3>Aeroporto → Cannes</h3><p>Transfer NCE – Croisette da 75€.</p></a>
+        <a href="/it/ncc-aeroporto-nizza-monaco" class="it-rel-card"><h3>Aeroporto → Monaco</h3><p>Transfer NCE – Monaco da 85€.</p></a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .it-hero { min-height:360px; display:flex; align-items:center; }
+  .it-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .it-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .it-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .it-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-it-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-it-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .it-title { font-size:1.7rem; text-align:center; margin-bottom:1rem; }
+  .it-note { font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem; }
+  .it-table-wrap { overflow-x:auto; }
+  .it-table { width:100%; border-collapse:collapse; min-width:380px; }
+  .it-table th { background:#0b0d17; color:#e5c05b; padding:0.85rem 1rem; text-align:left; font-size:0.82rem; text-transform:uppercase; }
+  .it-table td { padding:0.9rem 1rem; border-bottom:1px solid #eee; }
+  .it-hl td { background:#fffbec; }
+  .it-price { color:#0b0d17; font-size:1.1rem; }
+  .it-dest-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem; }
+  .it-dest-card { padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; }
+  .it-dest-icon { font-size:2rem; margin-bottom:0.75rem; }
+  .it-dest-card h3 { font-size:1.1rem; margin-bottom:0.5rem; color:#0b0d17; }
+  .it-dest-card p { color:#64748b; font-size:0.9rem; margin:0; }
+  .it-incl-section { background:#f8f9ff; }
+  .it-features { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; max-width:800px; margin:0 auto; }
+  .it-feat-item { display:flex; align-items:flex-start; gap:0.75rem; padding:1rem; background:#fff; border-radius:10px; border:1px solid #e2e8f0; }
+  .it-feat-icon { font-size:1.4rem; flex-shrink:0; }
+  .it-faq { max-width:720px; margin:0 auto; }
+  .it-faq-item { border-bottom:1px solid #e2e8f0; padding:1rem 0; }
+  .it-faq-item summary { font-weight:600; cursor:pointer; list-style:none; display:flex; align-items:center; gap:0.5rem; }
+  .it-faq-item summary::before { content:'+'; color:#e5c05b; font-size:1.2rem; flex-shrink:0; }
+  .it-faq-item[open] summary::before { content:'−'; }
+  .it-faq-item p { margin-top:0.75rem; color:#475569; padding-left:1.5rem; }
+  .it-related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; }
+  .it-rel-card { display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit; transition:border-color 0.2s; }
+  .it-rel-card:hover { border-color:#e5c05b; }
+  .it-rel-card h3 { color:#0b0d17; font-size:1rem; margin-bottom:0.4rem; }
+  .it-rel-card p { color:#64748b; font-size:0.9rem; margin:0; }
+</style>

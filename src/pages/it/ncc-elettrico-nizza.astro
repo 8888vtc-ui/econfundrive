@@ -1,0 +1,146 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "NCC Elettrico Nizza – Tesla & Ibrido Costa Azzurra | ECOFUNDRIVE";
+const description = "Servizio NCC 100% elettrico a Nizza e Costa Azzurra. Tesla Model Y e Mercedes ibride. Aeroporto NCE, Monaco, Cannes — zero emissioni, comfort premium, tariffa fissa.";
+const keywords = [
+  'NCC elettrico Nizza',
+  'autista Tesla Nizza',
+  'Tesla transfer Costa Azzurra',
+  'NCC zero emissioni Nizza',
+  'autista ibrido Nizza'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "NCC Elettrico Costa Azzurra — Tesla & Mercedes Ibride",
+  "description": "Servizio NCC 100% elettrico e ibrido plug-in a Nizza e Costa Azzurra. Flotta Tesla Model Y e Mercedes ibride.",
+  "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+  "areaServed": ["Nizza", "Aeroporto NCE", "Cannes", "Monaco", "Antibes"],
+  "additionalProperty": { "@type": "PropertyValue", "name": "Energia", "value": "100% elettrico & ibrido plug-in" }
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="it-ncc-elettrico-nizza"
+  canonical="/it/ncc-elettrico-nizza"
+  heroImage="/assets/img/hero/fleet-hero.webp"
+  heroImageMobile="/assets/img/hero/fleet-hero-mobile.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/it" },
+    { name: "NCC Nizza", url: "/it/ncc-nizza" },
+    { name: "NCC Elettrico", url: "/it/ncc-elettrico-nizza" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="it-hero it-eco-hero">
+      <div class="container it-hero-inner" style="position:relative;z-index:2;padding:4rem 1rem;text-align:center;">
+        <span class="it-badge it-eco-badge">100% ELETTRICO & IBRIDO · ZERO EMISSIONI · 24/7</span>
+        <h1>NCC Elettrico Nizza<br>e Costa Azzurra</h1>
+        <p class="it-lead">Tesla Model Y &amp; Mercedes ibride plug-in. Aeroporto NCE, Monaco, Cannes — viaggio silenzioso, zero emissioni locali, tariffa fissa garantita.</p>
+        <div class="it-actions">
+          <a href="/it/contatto" class="btn-it-eco">Prenota ora</a>
+          <a href="https://wa.me/33616552811" class="btn-it-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Tariffe veicoli elettrici da Nizza</h2>
+      <div class="it-table-wrap">
+        <table class="it-table">
+          <thead><tr><th>Destinazione</th><th>Tesla Model Y (1–4 pax)</th><th>Mercedes Ibrida (1–3 pax)</th></tr></thead>
+          <tbody>
+            {[
+              ["Nizza Centro","da 40 €","da 45 €"],
+              ["Aeroporto NCE ↔ Nizza","da 40 €","da 45 €"],
+              ["Nizza ↔ Antibes","da 55 €","da 55 €"],
+              ["Nizza ↔ Cannes","da 70 €","da 75 €"],
+              ["Nizza ↔ Monaco","da 80 €","da 85 €"],
+            ].map(([d,t,m]) => (
+              <tr><td>{d}</td><td style="color:#22c55e">{t}</td><td>{m}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="it-note">Tariffe TTC · Pedaggi inclusi · Prezzo confermato alla prenotazione</p>
+    </section>
+
+    <section class="it-incl-section py-lg fade-in-section">
+      <div class="container">
+        <h2 class="it-title">Perché scegliere un NCC elettrico a Nizza?</h2>
+        <div class="it-features">
+          {[
+            ["🔇","Silenzio assoluto — nessuna vibrazione, viaggio riposante fin dall'aeroporto"],
+            ["🌿","Zero emissioni locali — ideale per aziende con politica ambientale CSR"],
+            ["💰","Tariffa fissa garantita — nessun supplemento per il veicolo elettrico"],
+            ["⚡","Tesla Model Y — 500 km autonomia, disponibilità 24/7 garantita"],
+            ["📶","Wi-Fi, acqua, caricatori — identici alla flotta standard"],
+            ["🏎️","Autista certificato — guida fluida che ottimizza l'autonomia"],
+          ].map(([icon,text]) => (
+            <div class="it-feat-item"><span class="it-feat-icon">{icon}</span><span>{text}</span></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Domande frequenti</h2>
+      <div class="it-faq">
+        <details class="it-faq-item"><summary>ECOFUNDRIVE offre NCC elettrico a Nizza?</summary><p>Sì. La nostra flotta include una Tesla Model Y 100% elettrica (fino a 4 passeggeri) e Mercedes ibride plug-in per berlina e van premium.</p></details>
+        <details class="it-faq-item"><summary>Il NCC elettrico costa di più?</summary><p>No. La Tesla Model Y Eco è la nostra opzione più economica (da 40€), e le Mercedes ibride hanno lo stesso prezzo della flotta standard. La scelta ecologica non costa di più con ECOFUNDRIVE.</p></details>
+        <details class="it-faq-item"><summary>Posso prenotare una Tesla per Monaco o Cannes da Nizza?</summary><p>Sì. La Tesla Model Y copre Nizza–Monaco (~30 min) e Nizza–Cannes (~40 min) fino a 4 passeggeri. Per gruppi fino a 8 persone, utilizziamo il van Mercedes V ibrido.</p></details>
+      </div>
+    </section>
+
+    <section class="it-related container py-lg fade-in-section">
+      <h2 class="it-title">Servizi correlati</h2>
+      <div class="it-related-grid">
+        <a href="/it/ncc-aeroporto-nizza" class="it-rel-card"><h3>Aeroporto NCE</h3><p>Transfer elettrico dall'aeroporto da 40€.</p></a>
+        <a href="/it/ncc-nizza-monaco" class="it-rel-card"><h3>Nizza → Monaco</h3><p>Tesla o ibrida, da 80€.</p></a>
+        <a href="/it/ncc-nizza" class="it-rel-card"><h3>NCC Nizza</h3><p>Autista privato a Nizza.</p></a>
+        <a href="/it/ncc-cannes" class="it-rel-card"><h3>NCC Cannes</h3><p>Autista privato a Cannes.</p></a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .it-eco-hero { background:linear-gradient(135deg,#0b0d17,#071a0f); padding:4rem 1rem; text-align:center; color:#fff; }
+  .it-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .it-eco-badge { border-color:#22c55e; color:#22c55e; }
+  .it-eco-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .it-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .it-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-it-eco { background:#22c55e; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-it-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .it-title { font-size:1.7rem; text-align:center; margin-bottom:1rem; }
+  .it-note { font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem; }
+  .it-table-wrap { overflow-x:auto; }
+  .it-table { width:100%; border-collapse:collapse; min-width:380px; }
+  .it-table th { background:#0b0d17; color:#e5c05b; padding:0.85rem 1rem; text-align:left; font-size:0.82rem; text-transform:uppercase; }
+  .it-table td { padding:0.9rem 1rem; border-bottom:1px solid #eee; }
+  .it-incl-section { background:#f8f9ff; }
+  .it-features { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; max-width:800px; margin:0 auto; }
+  .it-feat-item { display:flex; align-items:flex-start; gap:0.75rem; padding:1rem; background:#fff; border-radius:10px; border:1px solid #e2e8f0; }
+  .it-feat-icon { font-size:1.4rem; flex-shrink:0; }
+  .it-faq { max-width:720px; margin:0 auto; }
+  .it-faq-item { border-bottom:1px solid #e2e8f0; padding:1rem 0; }
+  .it-faq-item summary { font-weight:600; cursor:pointer; list-style:none; display:flex; align-items:center; gap:0.5rem; }
+  .it-faq-item summary::before { content:'+'; color:#22c55e; font-size:1.2rem; flex-shrink:0; }
+  .it-faq-item[open] summary::before { content:'−'; }
+  .it-faq-item p { margin-top:0.75rem; color:#475569; padding-left:1.5rem; }
+  .it-related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; }
+  .it-rel-card { display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit; transition:border-color 0.2s; }
+  .it-rel-card:hover { border-color:#22c55e; }
+  .it-rel-card h3 { color:#0b0d17; font-size:1rem; margin-bottom:0.4rem; }
+  .it-rel-card p { color:#64748b; font-size:0.9rem; margin:0; }
+</style>

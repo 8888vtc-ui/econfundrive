@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "NCC Nizza Monaco – Autista Privato | ECOFUNDRIVE";
+const description = "Trasferimento privato Nizza ↔ Monaco. Casino, Port Hercule, Monte-Carlo. Tariffa fissa da 60€ in berlina Mercedes. Autista bilingue, 24/7.";
+const keywords = [
+  'NCC Nizza Monaco',
+  'trasferimento Nizza Monaco',
+  'autista privato Nizza Monaco',
+  'transfer Nizza Monte-Carlo',
+  'NCC Monaco Costa Azzurra'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "NCC Nizza Monaco – Transfer Privato",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Nizza", "Monaco", "Monte-Carlo", "Fontvieille", "Port Hercule"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tariffe Nizza Monaco",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Berlina Mercedes Classe E (1–3 pax)" }, "price": "60", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Van Mercedes Classe V (4–8 pax)" }, "price": "90", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto costa il trasferimento da Nizza a Monaco?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Il trasferimento privato da Nizza a Monaco costa 60€ in berlina Mercedes (1–3 passeggeri) e 90€ in van (4–8 passeggeri). Tariffa fissa, pedaggi inclusi." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto dura il viaggio da Nizza a Monaco?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Il viaggio da Nizza a Monaco dura circa 20–35 minuti via autostrada A8, o 35–45 minuti via la Moyenne Corniche panoramica. Durante il Gran Premio contate 50–60 minuti." }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="it-ncc-nizza-monaco"
+  canonical="/it/ncc-nizza-monaco"
+  heroImage="/assets/img/destinations/destination-monaco.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/it" },
+    { name: "NCC Nizza", url: "/it/ncc-nizza" },
+    { name: "Nizza → Monaco", url: "/it/ncc-nizza-monaco" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="it-hero" style="background-image:url('/assets/img/destinations/destination-monaco.webp')">
+      <div class="it-hero-overlay"></div>
+      <div class="container it-hero-inner">
+        <span class="it-badge">NIZZA ↔ MONACO · DA 60€ · TARIFFA FISSA</span>
+        <h1>NCC Nizza — Monaco<br>Transfer Privato</h1>
+        <p class="it-lead">Porta a porta tra Nizza e Monte-Carlo, Casino, Port Hercule &amp; Fontvieille — senza contatore, senza sorprese.</p>
+        <div class="it-actions">
+          <a href="/it/contatto" class="btn-it-gold">Prenota ora</a>
+          <a href="https://wa.me/33616552811" class="btn-it-wa" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Tariffe fisse — Nizza → Monaco</h2>
+      <p class="it-intro">Prezzi tutto incluso: pedaggi, bagagli, servizio 24/7. Nessun costo aggiuntivo.</p>
+      <div class="it-table-wrap">
+        <table class="it-table">
+          <thead><tr><th>Veicolo</th><th>Passeggeri</th><th>Bagagli</th><th>Tariffa</th></tr></thead>
+          <tbody>
+            <tr class="it-hl"><td><strong>Berlina Mercedes Classe E</strong></td><td>1–3</td><td>3 valigie</td><td><strong class="it-price">60€</strong></td></tr>
+            <tr><td><strong>Van Mercedes Classe V</strong></td><td>4–8</td><td>7 valigie</td><td><strong class="it-price">90€</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="it-note">Transfer ritorno Monaco → Nizza alla stessa tariffa.</p>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div class="it-route-grid">
+        <div>
+          <h2>Il vostro itinerario: Nizza → Monaco</h2>
+          <p>Dal vostro indirizzo di partenza a Nizza (Promenade des Anglais, Vieux Nice, hotel), il vostro autista ECOFUNDRIVE sceglie il percorso migliore secondo il traffico:</p>
+          <ul class="it-list">
+            <li><strong>Autostrada A8</strong> — Percorso più veloce, circa 25 km, 20–30 min in condizioni normali.</li>
+            <li><strong>Moyenne Corniche (D6007)</strong> — Strada panoramica costiera via Villefranche-sur-Mer e Èze, circa 35–45 min.</li>
+            <li><strong>Grande Corniche</strong> — Vista panoramica sulle alture, disponibile su richiesta per transfer turistici.</li>
+          </ul>
+          <p>Destinazioni a Monaco: <strong>Casino Square</strong>, <strong>Hôtel de Paris</strong>, <strong>Port Hercule</strong>, <strong>Fontvieille</strong>, <strong>Larvotto</strong>, <strong>Heliporto</strong> e tutti gli indirizzi residenziali.</p>
+        </div>
+        <div>
+          <img src="/assets/img/destinations/destination-monaco.webp" alt="Transfer privato Monaco ECOFUNDRIVE" width="600" height="400" loading="lazy" decoding="async" class="it-img" />
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <h2 class="it-title">Domande frequenti</h2>
+      <div class="it-faq">
+        <details class="it-faq-item"><summary>Quanto costa il trasferimento da Nizza a Monaco?</summary><p><strong>60€</strong> in berlina Mercedes (1–3 passeggeri) e <strong>90€</strong> in van (4–8 passeggeri). Pedaggi inclusi, nessun costo nascosto.</p></details>
+        <details class="it-faq-item"><summary>Quanto dura il viaggio da Nizza a Monaco?</summary><p>Circa <strong>20–35 minuti</strong> via autostrada A8. Durante eventi (Gran Premio, Yacht Show) o alta stagione, contate 45–60 minuti.</p></details>
+        <details class="it-faq-item"><summary>Offrite transfer di ritorno Monaco → Nizza?</summary><p>Sì, alla stessa tariffa fissa. Potete prenotare andata e ritorno insieme. Copriamo tutto Monaco: Casino, Port Hercule, Fontvieille, Larvotto, Heliporto.</p></details>
+      </div>
+    </section>
+
+    <section class="it-related container py-lg fade-in-section">
+      <h2 class="it-title">Servizi correlati</h2>
+      <div class="it-related-grid">
+        <a href="/it/ncc-aeroporto-nizza-monaco" class="it-rel-card"><h3>Aeroporto NCE → Monaco</h3><p>Accoglienza con cartello da 85€.</p></a>
+        <a href="/it/ncc-monaco" class="it-rel-card"><h3>NCC Monaco</h3><p>Autista privato a Monaco tutto il giorno.</p></a>
+        <a href="/it/ncc-nizza" class="it-rel-card"><h3>NCC Nizza</h3><p>Autista privato a Nizza e dintorni.</p></a>
+        <a href="/it/ncc-cannes-monaco" class="it-rel-card"><h3>Cannes → Monaco</h3><p>Transfer diretto da 110€.</p></a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .it-hero { position:relative; min-height:420px; display:flex; align-items:center; background-size:cover; background-position:center; color:#fff; text-align:center; }
+  .it-hero-overlay { position:absolute; inset:0; background:rgba(11,13,23,0.7); }
+  .it-hero-inner { position:relative; z-index:2; padding:4rem 1rem; }
+  .it-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .it-hero h1 { font-size:clamp(1.8rem,5vw,3rem); color:#fff; margin-bottom:1rem; line-height:1.1; }
+  .it-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .it-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-it-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .btn-it-wa { background:#25D366; color:#fff; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .it-title { font-size:1.7rem; text-align:center; margin-bottom:1rem; }
+  .it-intro { text-align:center; color:#64748b; margin-bottom:1.5rem; }
+  .it-note { font-size:0.85rem; color:#64748b; text-align:center; margin-top:0.75rem; }
+  .it-table-wrap { overflow-x:auto; }
+  .it-table { width:100%; border-collapse:collapse; min-width:380px; }
+  .it-table th { background:#0b0d17; color:#e5c05b; padding:0.85rem 1rem; text-align:left; font-size:0.82rem; text-transform:uppercase; }
+  .it-table td { padding:0.9rem 1rem; border-bottom:1px solid #eee; }
+  .it-hl td { background:#fffbec; }
+  .it-price { color:#0b0d17; font-size:1.1rem; }
+  .it-route-grid { display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center; }
+  @media(max-width:768px){.it-route-grid{grid-template-columns:1fr;}}
+  .it-list { padding-left:1.2rem; }
+  .it-list li { margin-bottom:0.7rem; }
+  .it-img { width:100%; border-radius:12px; }
+  .it-faq { max-width:720px; margin:0 auto; }
+  .it-faq-item { border-bottom:1px solid #e2e8f0; padding:1rem 0; }
+  .it-faq-item summary { font-weight:600; cursor:pointer; list-style:none; display:flex; align-items:center; gap:0.5rem; }
+  .it-faq-item summary::before { content:'+'; color:#e5c05b; font-size:1.2rem; flex-shrink:0; }
+  .it-faq-item[open] summary::before { content:'−'; }
+  .it-faq-item p { margin-top:0.75rem; color:#475569; padding-left:1.5rem; }
+  .it-related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; }
+  .it-rel-card { display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit; transition:border-color 0.2s; }
+  .it-rel-card:hover { border-color:#e5c05b; }
+  .it-rel-card h3 { color:#0b0d17; font-size:1rem; margin-bottom:0.4rem; }
+  .it-rel-card p { color:#64748b; font-size:0.9rem; margin:0; }
+</style>

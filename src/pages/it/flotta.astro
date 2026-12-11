@@ -1,0 +1,147 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "La Nostra Flotta — Mercedes & Tesla | ECOFUNDRIVE";
+const description = "Flotta NCC premium ECOFUNDRIVE sulla Costa Azzurra. Berlina Mercedes Classe E, Van Classe V e Tesla Model Y elettrica. Comfort lusso, tariffa fissa 24/7.";
+const keywords = [
+  'flotta NCC Costa Azzurra',
+  'Mercedes berlina autista privato',
+  'van Mercedes 8 posti Nizza',
+  'Tesla autista privato Costa Azzurra',
+  'veicoli lusso NCC Nizza'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Flotta ECOFUNDRIVE",
+  "description": description,
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Berlina Mercedes Classe E", "description": "Berlina di lusso per 1–3 passeggeri con 3 valigie. Wi-Fi, acqua, caricatori." },
+    { "@type": "ListItem", "position": 2, "name": "Van Mercedes Classe V", "description": "Van executive per 4–8 passeggeri con 7 valigie. Ideale per famiglie e gruppi." },
+    { "@type": "ListItem", "position": 3, "name": "Tesla Model Y Eco", "description": "Navetta elettrica per 1–4 passeggeri. 500 km autonomia, zero emissioni." }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="it-flotta"
+  canonical="/it/flotta"
+  heroImage="/assets/img/hero/fleet-hero.webp"
+  heroImageMobile="/assets/img/hero/fleet-hero-mobile.webp"
+  schema={schema}
+  breadcrumbItems={[
+    { name: "Home", url: "/it" },
+    { name: "La Nostra Flotta", url: "/it/flotta" }
+  ]}
+>
+  <main id="main-content" class="page-content">
+
+    <section class="it-hero" style="background:linear-gradient(135deg,#0b0d17,#171d33);padding:4rem 1rem;text-align:center;color:#fff;">
+      <div class="container">
+        <span class="it-badge">BERLINA · VAN · TESLA · COSTA AZZURRA</span>
+        <h1>La Nostra Flotta</h1>
+        <p class="it-lead">Tre veicoli per ogni esigenza — dal trasferimento individuale al gruppo fino a 8 persone, dal viaggio di lusso alla navetta elettrica eco-responsabile.</p>
+        <div class="it-actions">
+          <a href="/it/contatto" class="btn-it-gold">Prenota il vostro veicolo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-lg fade-in-section">
+      <div class="it-fleet-grid">
+
+        <div class="it-fleet-card">
+          <img src="/assets/img/fleet/berline-mercedes-classe-e.webp" alt="Berlina Mercedes Classe E NCC Nizza" width="600" height="400" loading="lazy" decoding="async" />
+          <div class="it-fleet-body">
+            <span class="it-fleet-badge">Berlina Prestige</span>
+            <h2>Mercedes Classe E</h2>
+            <p>La berlina executive per eccellenza — ideale per transfer aeroporto, appuntamenti d'affari e arrivi VIP sulla Costa Azzurra.</p>
+            <ul class="it-fleet-specs">
+              <li>👤 1–3 passeggeri</li>
+              <li>🧳 3 valigie</li>
+              <li>📶 Wi-Fi, acqua, caricatori</li>
+              <li>❄️ Climatizzazione individuale</li>
+              <li>💰 Da 40€</li>
+            </ul>
+            <a href="/it/contatto" class="btn-it-gold" style="margin-top:1.5rem;display:inline-block;">Prenota berlina</a>
+          </div>
+        </div>
+
+        <div class="it-fleet-card">
+          <img src="/assets/img/fleet/van-mercedes-classe-v.webp" alt="Van Mercedes Classe V NCC Costa Azzurra" width="600" height="400" loading="lazy" decoding="async" />
+          <div class="it-fleet-body">
+            <span class="it-fleet-badge">Van Executive</span>
+            <h2>Mercedes Classe V</h2>
+            <p>Il van premium per famiglie, gruppi e equipaggi. Capiente, confortevole e disponibile per bagagli da sci, golf e nautici.</p>
+            <ul class="it-fleet-specs">
+              <li>👤 4–8 passeggeri</li>
+              <li>🧳 7 valigie o bagagli voluminosi</li>
+              <li>📶 Wi-Fi, acqua, caricatori</li>
+              <li>🎿 Bagagli sci e golf accettati</li>
+              <li>💰 Da 70€</li>
+            </ul>
+            <a href="/it/contatto" class="btn-it-gold" style="margin-top:1.5rem;display:inline-block;">Prenota van</a>
+          </div>
+        </div>
+
+        <div class="it-fleet-card">
+          <img src="/assets/img/hero/fleet-hero.webp" alt="Tesla Model Y navetta elettrica Nizza" width="600" height="400" loading="lazy" decoding="async" />
+          <div class="it-fleet-body">
+            <span class="it-fleet-badge it-eco-badge">Navetta Eco</span>
+            <h2>Tesla Model Y</h2>
+            <p>100% elettrica. Silenzio assoluto, zero emissioni locali, ideale per le aziende con politica ambientale CSR. La nostra opzione più economica.</p>
+            <ul class="it-fleet-specs">
+              <li>👤 1–4 passeggeri</li>
+              <li>🧳 2 valigie + bagagli a mano</li>
+              <li>⚡ 500 km autonomia</li>
+              <li>🌿 Zero emissioni locali</li>
+              <li>💰 Da 40€</li>
+            </ul>
+            <a href="/it/contatto" class="btn-it-eco" style="margin-top:1.5rem;display:inline-block;padding:0.8rem 2rem;border-radius:50px;text-decoration:none;font-weight:700;background:#22c55e;color:#fff;">Prenota Tesla</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="it-related container py-lg fade-in-section">
+      <h2 class="it-title">Principali transfer</h2>
+      <div class="it-related-grid">
+        <a href="/it/ncc-aeroporto-nizza" class="it-rel-card"><h3>Aeroporto NCE</h3><p>Tutti i transfer dall'aeroporto di Nizza.</p></a>
+        <a href="/it/ncc-nizza-monaco" class="it-rel-card"><h3>Nizza → Monaco</h3><p>Da 60€, tariffa fissa.</p></a>
+        <a href="/it/ncc-cannes-monaco" class="it-rel-card"><h3>Cannes → Monaco</h3><p>Da 110€, ideale MIPIM.</p></a>
+        <a href="/it/ncc-nizza" class="it-rel-card"><h3>NCC Nizza</h3><p>Autista privato a Nizza.</p></a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .it-badge { display:inline-block; border:1px solid #e5c05b; color:#e5c05b; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 1rem; border-radius:999px; margin-bottom:1rem; }
+  .it-hero h1 { font-size:clamp(2rem,5vw,3.5rem); color:#fff; margin-bottom:1rem; }
+  .it-lead { color:#cbd5e1; max-width:580px; margin:0 auto 2rem; font-size:1.05rem; }
+  .it-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+  .btn-it-gold { background:#e5c05b; color:#0b0d17; padding:0.8rem 2rem; border-radius:50px; text-decoration:none; font-weight:700; }
+  .py-lg { padding:3.5rem 0; }
+  .it-title { font-size:1.7rem; text-align:center; margin-bottom:1rem; }
+  .it-fleet-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:2rem; }
+  .it-fleet-card { border:1px solid #e2e8f0; border-radius:16px; overflow:hidden; }
+  .it-fleet-card img { width:100%; height:220px; object-fit:cover; }
+  .it-fleet-body { padding:1.75rem; }
+  .it-fleet-badge { display:inline-block; background:rgba(229,192,91,0.15); color:#c5a059; font-size:0.75rem; font-weight:700; text-transform:uppercase; padding:0.3rem 0.8rem; border-radius:50px; margin-bottom:0.75rem; }
+  .it-eco-badge { background:rgba(34,197,94,0.15); color:#15803d; }
+  .it-fleet-body h2 { font-size:1.4rem; margin-bottom:0.75rem; color:#0b0d17; }
+  .it-fleet-body p { color:#475569; font-size:0.95rem; margin-bottom:1rem; }
+  .it-fleet-specs { list-style:none; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:0.4rem; }
+  .it-fleet-specs li { font-size:0.88rem; color:#475569; }
+  .it-related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; }
+  .it-rel-card { display:block; padding:1.5rem; border:1px solid #e2e8f0; border-radius:12px; text-decoration:none; color:inherit; transition:border-color 0.2s; }
+  .it-rel-card:hover { border-color:#e5c05b; }
+  .it-rel-card h3 { color:#0b0d17; font-size:1rem; margin-bottom:0.4rem; }
+  .it-rel-card p { color:#64748b; font-size:0.9rem; margin:0; }
+</style>
