@@ -1,0 +1,187 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Трансфер Гран-при Монако 2027 | Частный водитель | ECOFUNDRIVE";
+const description = "Частный водитель и аренда автомобиля на Гран-при Монако 2027 (конец мая 2027). Mercedes Classe E или Classe V на 8 пассажиров. Бронируйте заранее — количество мест ограничено.";
+const keywords = [
+  "гран при монако 2027 трансфер",
+  "частный водитель монако гран при 2027",
+  "трансфер монако формула 1 2027",
+  "аренда автомобиля монако гп 2027",
+  "водитель гран при монако 2027"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Частный водитель Гран-при Монако 2027",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Монако", "Ницца Лазурный берег (NCE)", "Канны", "Антиб", "Кап-Ферра", "Вертолётная площадка Монако", "Порт Эркюль"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Тарифы Гран-при Монако 2027",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Аренда Mercedes Classe E — полдня (4 часа)" }, "price": "300", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Аренда Mercedes Classe E — полный день (8 часов)" }, "price": "500", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Аренда Mercedes Classe V 8 мест — полдня" }, "price": "400", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Аренда Mercedes Classe V 8 мест — полный день" }, "price": "650", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Трансфер NCE → Монако — седан" }, "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Трансфер NCE → Монако — минивэн Classe V" }, "price": "120", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Когда проходит Гран-при Монако 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Гран-при Монако традиционно проводится в конце мая. Официальные даты 2027 года будут подтверждены Автомобильным клубом Монако (ACM). Бронируйте заранее — мы скорректируем даты после официального подтверждения."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли передвигаться по Монако во время Гран-при?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В период свободных заездов (четверг-пятница) и гонки (воскресенье) многие дороги княжества закрыты. Наш водитель знает все разрешённые маршруты и официальные объезды."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Осуществляете ли вы трансферы из отелей Лазурного берега в Монако?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Мы охватываем Ниццу, Канны, Антиб, Кап-Ферра и вертолётную площадку Монако. Трансферы по фиксированной цене (85 € седан, 120 € минивэн) доступны круглосуточно в течение всей недели Гран-при."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько стоит аренда на весь день Гран-при?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "От 500 € за день на Mercedes Classe E или 650 € за день на Mercedes Classe V 8 мест. Фиксированная цена включает ожидание, связанное с закрытием дорог во время заездов и гонки."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://ecofundrive.com/ru/" },
+        { "@type": "ListItem", "position": 2, "name": "Услуги", "item": "https://ecofundrive.com/ru/uslugi" },
+        { "@type": "ListItem", "position": 3, "name": "Гран-при Монако 2027", "item": "https://ecofundrive.com/ru/transfer-gran-pri-monako-2027" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/ru/transfer-gran-pri-monako-2027"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Главная", url: "/ru/" },
+    { name: "Услуги", url: "/ru/uslugi" },
+    { name: "Гран-при Монако 2027", url: "/ru/transfer-gran-pri-monako-2027" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Трансфер на Гран-при Монако 2027"
+    subtitle="Частный водитель и трансферы VIP в течение всей недели Гран-при — Ницца, Канны, Антиб, Кап-Ферра, вертолётная площадка, Порт Эркюль."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="ГРАН-ПРИ МОНАКО 2027 • КОНЕЦ МАЯ • РАНЕЕ БРОНИРОВАНИЕ РЕКОМЕНДУЕТСЯ"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Премиальное мероприятие · Конец мая 2027</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Ваш личный водитель на неделе Гран-при</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Во время недели Гран-при Монако многие дороги княжества частично закрыты. <strong>ECOFUNDRIVE</strong> знает каждый разрешённый маршрут и официальный объезд. Почасовая аренда с включённым ожиданием, фиксированные трансферы с Лазурного берега.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version française : <a href="/vtc-grand-prix-monaco-2027/" style="color:#ffffff; text-decoration:underline;">Chauffeur Grand Prix Monaco 2027</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Тарифы Гран-при Монако 2027</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Услуга</th>
+              <th style="padding:1rem; text-align:left;">Mercedes Classe E</th>
+              <th style="padding:1rem; text-align:left;">Mercedes Classe V 8 мест</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Аренда — полдня (4 часа)</strong></td>
+              <td style="padding:1rem; font-weight:700;">300 €</td>
+              <td style="padding:1rem; font-weight:700;">400 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Аренда — полный день (8 часов)</strong></td>
+              <td style="padding:1rem; font-weight:700;">500 €</td>
+              <td style="padding:1rem; font-weight:700;">650 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Трансфер NCE → Монако</strong></td>
+              <td style="padding:1rem; font-weight:700;">85 €</td>
+              <td style="padding:1rem; font-weight:700;">120 €</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Трансфер из отеля Лазурного берега → Монако</strong></td>
+              <td style="padding:1rem; font-weight:700;">от 85 €</td>
+              <td style="padding:1rem; font-weight:700;">от 120 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem; font-size:0.85rem; color:#64748b;">Цены включают НДС. Ожидание из-за закрытия дорог во время заездов и гонки включено в стоимость почасовой аренды.</p>
+    </section>
+
+    <SectionImageText
+      title="Знание Монако и разрешённых маршрутов"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes Classe E частный водитель Гран-при Монако 2027"
+      imageSide="right"
+      ctaText="Забронировать на Гран-при 2027"
+      ctaLink="/ru/kontakt"
+    >
+      <ul>
+        <li><strong>Закрытие дорог:</strong> Наш водитель знает разрешённые окна доступа в течение свободных заездов (четверг-пятница) и гонки (воскресенье).</li>
+        <li><strong>Зона покрытия:</strong> Монако, Ницца NCE, Канны, Антиб, Кап-Ферра, вертолётная площадка Монако и Порт Эркюль.</li>
+        <li><strong>Флот:</strong> Mercedes Classe E (1–3 чел.) или минивэн Classe V 8 мест для групп — идеально для корпоративных мероприятий.</li>
+        <li><strong>Раннее бронирование:</strong> Мест мало в течение недели Гран-при. Бронируйте сейчас.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Забронировать водителя на Гран-при Монако 2027</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Ограниченная доступность в течение недели Гран-при. Отвечаем в течение 30 минут.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/ru/kontakt" class="btn-gold">Запросить цену</a>
+          <a href="https://wa.me/33616552811?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F%20%D0%BD%D0%B0%20%D0%93%D1%80%D0%B0%D0%BD-%D0%BF%D1%80%D0%B8%20%D0%9C%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE%202027" class="btn-gold-outline">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

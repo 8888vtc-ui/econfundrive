@@ -1,0 +1,187 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "NCC Gran Premio Monaco 2027 | Autista Privato | ECOFUNDRIVE";
+const description = "Autista privato e servizio NCC per il Gran Premio di Monaco 2027 (fine maggio 2027). Mercedes Classe E berlina e Classe V van 8 posti. Prenotate ora — disponibilità limitata.";
+const keywords = [
+  "ncc gran premio monaco 2027",
+  "autista privato gran premio monaco 2027",
+  "transfer monaco formula 1 2027",
+  "noleggio con conducente monaco f1 2027",
+  "chauffeur gran premio monaco 2027"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Autista Privato NCC Gran Premio di Monaco 2027",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Monaco", "Nizza Côte d'Azur (NCE)", "Cannes", "Antibes", "Cap-Ferrat", "Eliporto Monaco", "Porto Ercole Monaco"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tariffe Gran Premio Monaco 2027",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Noleggio orario Mercedes Classe E — mezza giornata (4h)" }, "price": "300", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Noleggio orario Mercedes Classe E — giornata intera (8h)" }, "price": "500", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Noleggio orario Mercedes Classe V 8 posti — mezza giornata" }, "price": "400", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Noleggio orario Mercedes Classe V 8 posti — giornata intera" }, "price": "650", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transfer fisso NCE → Monaco — Berlina" }, "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transfer fisso NCE → Monaco — Van Classe V" }, "price": "120", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quando si svolge il Gran Premio di Monaco 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il Gran Premio di Monaco si tiene tradizionalmente a fine maggio. Le date ufficiali 2027 saranno confermate dall'Automobile Club de Monaco (ACM). Prenotate ora: adeguiamo alla conferma delle date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Si può circolare a Monaco durante il Gran Premio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il Principato chiude molte strade durante le prove libere (giovedì-venerdì) e la gara (domenica). Il nostro autista conosce gli accessi autorizzati, le finestre di circolazione e le deviazioni ufficiali."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Effettuate transfer dagli hotel della Costa Azzurra verso Monaco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Copriamo Nizza, Cannes, Antibes, Cap-Ferrat e l'Eliporto di Monaco. Transfer a tariffa fissa (85 € berlina, 120 € van) disponibili 24h su 24 durante tutta la settimana del Gran Premio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto costa il noleggio per l'intera giornata del Gran Premio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A partire da 500 €/giornata in Mercedes Classe E berlina o 650 €/giornata in Van Classe V 8 posti. Tariffa fissa che include le attese dovute alle chiusure stradali durante prove e gara."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ecofundrive.com/it/" },
+        { "@type": "ListItem", "position": 2, "name": "Servizi", "item": "https://ecofundrive.com/it/servizi" },
+        { "@type": "ListItem", "position": 3, "name": "NCC Gran Premio Monaco 2027", "item": "https://ecofundrive.com/it/ncc-gran-premio-monaco-2027" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/it/ncc-gran-premio-monaco-2027"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/it/" },
+    { name: "Servizi", url: "/it/servizi" },
+    { name: "NCC Gran Premio Monaco 2027", url: "/it/ncc-gran-premio-monaco-2027" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="NCC Gran Premio di Monaco 2027"
+    subtitle="Autista dedicato e transfer VIP durante tutta la settimana del Gran Premio — Nizza, Cannes, Antibes, Cap-Ferrat, Eliporto, Porto Ercole."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="GRAN PREMIO MONACO 2027 • FINE MAGGIO • PRENOTAZIONE ANTICIPATA CONSIGLIATA"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Evento Premium · Fine Maggio 2027</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Il Vostro Autista Dedicato per la Settimana del Gran Premio</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Durante la settimana del Gran Premio di Monaco, il Principato chiude parzialmente le strade per le prove e la gara. <strong>ECOFUNDRIVE</strong> conosce ogni accesso autorizzato e ogni deviazione ufficiale. Noleggio orario con attese incluse, transfer fissi dalla Costa Azzurra.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version française : <a href="/vtc-grand-prix-monaco-2027/" style="color:#ffffff; text-decoration:underline;">Chauffeur Grand Prix Monaco 2027</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Tariffe Gran Premio Monaco 2027</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Servizio</th>
+              <th style="padding:1rem; text-align:left;">Berlina Classe E</th>
+              <th style="padding:1rem; text-align:left;">Van Classe V 8 pax</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Noleggio orario — mezza giornata (4h)</strong></td>
+              <td style="padding:1rem; font-weight:700;">300 €</td>
+              <td style="padding:1rem; font-weight:700;">400 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Noleggio orario — giornata intera (8h)</strong></td>
+              <td style="padding:1rem; font-weight:700;">500 €</td>
+              <td style="padding:1rem; font-weight:700;">650 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Transfer fisso NCE → Monaco</strong></td>
+              <td style="padding:1rem; font-weight:700;">85 €</td>
+              <td style="padding:1rem; font-weight:700;">120 €</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Transfer fisso Hotel Costa Azzurra → Monaco</strong></td>
+              <td style="padding:1rem; font-weight:700;">Da 85 €</td>
+              <td style="padding:1rem; font-weight:700;">Da 120 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem; font-size:0.85rem; color:#64748b;">Tariffe IVA inclusa. Le attese dovute alle chiusure stradali durante prove e gara sono incluse nel noleggio orario.</p>
+    </section>
+
+    <SectionImageText
+      title="Esperienza Monaco & Conoscenza degli Accessi"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes Classe E berlina autista Gran Premio Monaco 2027"
+      imageSide="right"
+      ctaText="Prenota per il Gran Premio 2027"
+      ctaLink="/it/contatto?event=Gran+Premio+Monaco+2027"
+    >
+      <ul>
+        <li><strong>Chiusure stradali:</strong> Il nostro autista conosce le finestre di accesso autorizzate durante le prove libere (giovedì-venerdì) e la gara (domenica).</li>
+        <li><strong>Zona di copertura:</strong> Monaco, Nizza NCE, Cannes, Antibes, Cap-Ferrat, Eliporto Monaco e Porto Ercole.</li>
+        <li><strong>Flotta:</strong> Mercedes Classe E (1–3 pax) o Van Classe V 8 posti per gruppi — ideale per hospitality suite e squadre aziendali.</li>
+        <li><strong>Prenotazione anticipata:</strong> La disponibilità è limitata durante la settimana del Gran Premio. Prenotate ora.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Prenotate il Vostro NCC per il Gran Premio Monaco 2027</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Disponibilità limitata durante la settimana del Gran Premio. Rispondiamo entro 30 minuti.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/it/contatto?event=Gran+Premio+Monaco+2027" class="btn-gold">Richiedi Preventivo</a>
+          <a href="https://wa.me/33616552811?text=Buongiorno%2C%20vorrei%20prenotare%20un%20NCC%20per%20il%20Gran%20Premio%20di%20Monaco%202027" class="btn-gold-outline">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

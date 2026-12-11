@@ -1,0 +1,210 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Monaco Grand Prix 2027 Chauffeur | Private Driver | ECOFUNDRIVE";
+const description = "Private chauffeur and hourly hire for Monaco Grand Prix 2027 (late May 2027). Mercedes E-Class sedan or V-Class 8-seat van. Book early — availability is limited during race week.";
+const keywords = [
+  "monaco grand prix 2027 chauffeur",
+  "monaco f1 2027 private driver",
+  "monaco grand prix 2027 car service",
+  "private transfer monaco f1 2027",
+  "monaco race week driver hire 2027"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Private Chauffeur Monaco Grand Prix 2027",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Monaco", "Nice Côte d'Azur (NCE)", "Cannes", "Antibes", "Cap-Ferrat", "Monaco Heliport", "Port Hercule"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Monaco Grand Prix 2027 Fares",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hourly hire Mercedes E-Class Sedan — half day (4h)" }, "price": "300", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hourly hire Mercedes E-Class Sedan — full day (8h)" }, "price": "500", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hourly hire Mercedes V-Class 8-seat Van — half day" }, "price": "400", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hourly hire Mercedes V-Class 8-seat Van — full day" }, "price": "650", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fixed transfer NCE → Monaco — E-Class Sedan" }, "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fixed transfer NCE → Monaco — V-Class Van" }, "price": "120", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When is the Monaco Grand Prix 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Monaco Grand Prix traditionally takes place in late May. Official 2027 dates will be confirmed by the Automobile Club de Monaco (ACM). Book now and we will adjust on confirmation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you drive in Monaco during the Grand Prix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many roads in the Principality are closed during practice sessions (Thursday-Friday) and the race (Sunday). Our chauffeur knows all authorised access routes and official detours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer transfers from hotels along the French Riviera to Monaco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We cover Nice, Cannes, Antibes, Cap-Ferrat and Monaco Heliport. Fixed-fare transfers (€85 sedan, €120 van) available 24/7 throughout race week."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a full-day hire cost during the Grand Prix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From €500/day for a Mercedes E-Class sedan or €650/day for a Mercedes V-Class 8-seat van. Fixed rate including waiting time caused by road closures during practice and the race."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ecofundrive.com/en/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://ecofundrive.com/en/services" },
+        { "@type": "ListItem", "position": 3, "name": "Monaco Grand Prix 2027 Chauffeur", "item": "https://ecofundrive.com/en/monaco-grand-prix-2027-chauffeur" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/en/monaco-grand-prix-2027-chauffeur"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Services", url: "/en/services" },
+    { name: "Monaco Grand Prix 2027 Chauffeur", url: "/en/monaco-grand-prix-2027-chauffeur" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Monaco Grand Prix 2027 Chauffeur"
+    subtitle="Dedicated chauffeur and transfers throughout race week — Nice, Cannes, Antibes, Cap-Ferrat, Monaco Heliport, Port Hercule."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="MONACO GRAND PRIX 2027 • LATE MAY • EARLY BOOKING ESSENTIAL"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Premium Event · Late May 2027</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Your Dedicated Driver for Monaco Race Week</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          During Monaco Grand Prix week, the Principality partially closes its roads for practice sessions and the race. <strong>ECOFUNDRIVE</strong> knows every authorised access route and official detour. Hourly hire with waiting time included, plus fixed transfers from the French Riviera.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version française : <a href="/vtc-grand-prix-monaco-2027/" style="color:#ffffff; text-decoration:underline;">Chauffeur Grand Prix Monaco 2027</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Monaco Grand Prix 2027 Fares</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Service</th>
+              <th style="padding:1rem; text-align:left;">E-Class Sedan</th>
+              <th style="padding:1rem; text-align:left;">V-Class 8-seat Van</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Hourly hire — half day (4h)</strong></td>
+              <td style="padding:1rem; font-weight:700;">€300</td>
+              <td style="padding:1rem; font-weight:700;">€400</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Hourly hire — full day (8h)</strong></td>
+              <td style="padding:1rem; font-weight:700;">€500</td>
+              <td style="padding:1rem; font-weight:700;">€650</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Fixed transfer NCE → Monaco</strong></td>
+              <td style="padding:1rem; font-weight:700;">€85</td>
+              <td style="padding:1rem; font-weight:700;">€120</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Fixed transfer Riviera hotel → Monaco</strong></td>
+              <td style="padding:1rem; font-weight:700;">From €85</td>
+              <td style="padding:1rem; font-weight:700;">From €120</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem; font-size:0.85rem; color:#64748b;">All-inclusive fares. Waiting time due to road closures during practice and race included in hourly hire.</p>
+    </section>
+
+    <SectionImageText
+      title="Monaco Expertise & Access Knowledge"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes E-Class chauffeur Monaco Grand Prix 2027"
+      imageSide="right"
+      ctaText="Book for Grand Prix 2027"
+      ctaLink="/en/contact?event=Monaco+Grand+Prix+2027#formulaire"
+    >
+      <ul>
+        <li><strong>Road closures expertise:</strong> Our driver knows authorised access windows during practice (Thursday-Friday) and race day (Sunday).</li>
+        <li><strong>Coverage area:</strong> Monaco, Nice NCE, Cannes, Antibes, Cap-Ferrat, Monaco Heliport and Port Hercule.</li>
+        <li><strong>Fleet:</strong> Mercedes E-Class (1–3 pax) or V-Class 8-seat Van for groups — ideal for hospitality suites and corporate teams.</li>
+        <li><strong>Book early:</strong> Availability is limited during race week. Reserve now to secure your slot.</li>
+        <li>See also: <a href="/en/guide-monaco-grand-prix-transport">Monaco Grand Prix transport guide</a></li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Frequently Asked Questions</h2>
+      <div style="max-width:800px; margin:0 auto; display:flex; flex-direction:column; gap:1.5rem;">
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">When is the Monaco Grand Prix 2027?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">The Monaco Grand Prix traditionally takes place in late May. Official 2027 dates will be confirmed by the ACM. Book now and we will adjust on confirmation.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Can you drive in Monaco during the Grand Prix?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Many roads are closed during practice (Thursday-Friday) and the race (Sunday). Our chauffeur knows all authorised access routes and official detours.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Do you offer transfers from Riviera hotels to Monaco?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Yes. We cover Nice, Cannes, Antibes, Cap-Ferrat and Monaco Heliport. Fixed-fare transfers available 24/7 throughout race week.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">How much does a full-day hire cost during the Grand Prix?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">From €500/day for a Mercedes E-Class sedan or €650/day for a Mercedes V-Class 8-seat van, waiting time from road closures included.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Book Your Monaco Grand Prix 2027 Driver</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Limited availability during race week. We reply within 30 minutes.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/en/contact?event=Monaco+Grand+Prix+2027#formulaire" class="btn-gold">Get a Quote</a>
+          <a href="https://wa.me/33616552811?text=Hello%2C%20I%20would%20like%20to%20book%20a%20chauffeur%20for%20Monaco%20Grand%20Prix%202027" class="btn-gold-outline">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

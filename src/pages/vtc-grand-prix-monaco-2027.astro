@@ -1,0 +1,211 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "Chauffeur Grand Prix Monaco 2027 | Mise à Disposition | ECOFUNDRIVE";
+const description = "Chauffeur privé et mise à disposition pour le Grand Prix de Monaco 2027 (fin mai 2027). Berline Mercedes Classe E dès 300 €/demi-journée, Van Classe V 8 places dès 400 €. Réservez dès maintenant.";
+const keywords = [
+  "chauffeur grand prix monaco 2027",
+  "vtc grand prix monaco 2027",
+  "transport grand prix monaco mai 2027",
+  "chauffeur mise à disposition monaco f1",
+  "driver monaco grand prix 2027",
+  "transfert nice monaco grand prix"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Chauffeur Privé Grand Prix de Monaco 2027",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Monaco", "Nice Côte d'Azur (NCE)", "Cannes", "Antibes", "Cap-Ferrat", "Héliport Monaco", "Port Hercule"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tarifs Grand Prix Monaco 2027",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mise à disposition Berline Mercedes Classe E — demi-journée" }, "price": "300", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mise à disposition Berline Mercedes Classe E — journée" }, "price": "500", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mise à disposition Van Mercedes Classe V 8 places — demi-journée" }, "price": "400", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mise à disposition Van Mercedes Classe V 8 places — journée" }, "price": "650", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transfert fixe NCE → Monaco — Berline" }, "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transfert fixe NCE → Monaco — Van Classe V" }, "price": "120", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "À quelle date est prévu le Grand Prix de Monaco 2027 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le Grand Prix de Monaco se tient traditionnellement fin mai. Les dates officielles 2027 seront confirmées par l'Automobile Club de Monaco (ACM). Réservez dès maintenant : nous ajustons à la confirmation des dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on circuler à Monaco pendant le Grand Prix ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La principauté ferme de nombreuses routes lors des essais libres (jeudi-vendredi) et de la course (dimanche). Notre chauffeur connaît les accès autorisés, les créneaux de circulation et les déviations officielles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Proposez-vous des transferts depuis les hôtels de la Côte d'Azur vers Monaco ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Nous couvrons Nice, Cannes, Antibes, Cap-Ferrat, l'Héliport de Monaco et Port Hercule. Transferts à tarif fixe (85 € berline, 120 € van) disponibles 24h/24 pendant toute la semaine du Grand Prix."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien coûte une mise à disposition pour toute la journée du Grand Prix ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dès 500 €/journée en Berline Mercedes Classe E ou 650 €/journée en Van Classe V 8 places. Tarif fixe incluant les attentes liées aux fermetures de routes pendant les essais et la course."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ecofundrive.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://ecofundrive.com/services" },
+        { "@type": "ListItem", "position": 3, "name": "Chauffeur Grand Prix Monaco 2027", "item": "https://ecofundrive.com/vtc-grand-prix-monaco-2027" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/vtc-grand-prix-monaco-2027"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Grand Prix Monaco 2027", url: "/vtc-grand-prix-monaco-2027" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Chauffeur Grand Prix de Monaco 2027"
+    subtitle="Mise à disposition et transferts VIP pendant toute la semaine du Grand Prix — Nice, Cannes, Antibes, Cap-Ferrat, Héliport, Port Hercule."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="GRAND PRIX MONACO 2027 • FIN MAI • RÉSERVATION ANTICIPÉE RECOMMANDÉE"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Événement Premium · Fin Mai 2027</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Votre Chauffeur Dédié pour le Grand Prix 2027</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Pendant la semaine du Grand Prix de Monaco, les routes de la principauté sont partiellement fermées lors des essais et de la course. <strong>ECOFUNDRIVE</strong> connaît les accès autorisés, les créneaux de circulation et les itinéraires alternatifs. Mise à disposition à l'heure, transferts fixes depuis la Côte d'Azur.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/monaco-grand-prix-2027-chauffeur/" style="color:#ffffff; text-decoration:underline;">Monaco Grand Prix 2027 Chauffeur</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Tarifs Grand Prix Monaco 2027</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Service</th>
+              <th style="padding:1rem; text-align:left;">Berline Classe E</th>
+              <th style="padding:1rem; text-align:left;">Van Classe V 8 pax</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Mise à disposition — demi-journée (4h)</strong></td>
+              <td style="padding:1rem; font-weight:700;">300 €</td>
+              <td style="padding:1rem; font-weight:700;">400 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Mise à disposition — journée complète (8h)</strong></td>
+              <td style="padding:1rem; font-weight:700;">500 €</td>
+              <td style="padding:1rem; font-weight:700;">650 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Transfert fixe NCE → Monaco</strong></td>
+              <td style="padding:1rem; font-weight:700;">85 €</td>
+              <td style="padding:1rem; font-weight:700;">120 €</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Transfert fixe Hôtel Côte d'Azur → Monaco</strong></td>
+              <td style="padding:1rem; font-weight:700;">À partir de 85 €</td>
+              <td style="padding:1rem; font-weight:700;">À partir de 120 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem; font-size:0.85rem; color:#64748b;">Tarifs TTC. Attentes liées aux fermetures de routes durant les essais et la course incluses dans la mise à disposition.</p>
+    </section>
+
+    <SectionImageText
+      title="Expertise Monaco & Connaissance des Accès"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes Classe E berline chauffeur Grand Prix Monaco 2027"
+      imageSide="right"
+      ctaText="Réserver pour le Grand Prix 2027"
+      ctaLink="/contact?event=Grand+Prix+Monaco+2027#formulaire"
+    >
+      <ul>
+        <li><strong>Accès & fermetures :</strong> Notre chauffeur connaît les créneaux autorisés en principauté pendant les essais libres (jeudi-vendredi) et la course (dimanche).</li>
+        <li><strong>Zone de couverture :</strong> Monaco, Nice NCE, Cannes, Antibes, Cap-Ferrat, Héliport Monaco et Port Hercule.</li>
+        <li><strong>Flotte :</strong> Mercedes Classe E (1–3 pax) ou Van Classe V 8 places pour les groupes — idéal pour les loges et les équipes.</li>
+        <li><strong>Réservation anticipée :</strong> Les disponibilités sont limitées pendant le Grand Prix. Réservez dès maintenant.</li>
+        <li>Voir aussi : <a href="/guide-grand-prix-monaco-deplacements">Guide complet des déplacements au Grand Prix de Monaco</a></li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Questions Fréquentes</h2>
+      <div style="max-width:800px; margin:0 auto; display:flex; flex-direction:column; gap:1.5rem;">
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">À quelle date est prévu le Grand Prix de Monaco 2027 ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Le Grand Prix de Monaco se tient traditionnellement fin mai. Les dates officielles 2027 seront confirmées par l'ACM. Réservez dès maintenant : nous ajustons à la confirmation des dates.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Peut-on circuler à Monaco pendant le Grand Prix ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">La principauté ferme de nombreuses routes lors des essais (jeudi-vendredi) et de la course (dimanche). Notre chauffeur connaît les accès autorisés et les créneaux de circulation.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Proposez-vous des transferts depuis les hôtels de la Côte d'Azur ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Oui. Nous couvrons Nice, Cannes, Antibes, Cap-Ferrat et l'Héliport de Monaco. Transferts à tarif fixe disponibles 24h/24 pendant toute la semaine du Grand Prix.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Combien coûte une mise à disposition journée entière ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Dès 500 €/journée en Berline Mercedes Classe E ou 650 €/journée en Van Classe V 8 places, attentes liées aux fermetures de routes incluses.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Réservez pour le Grand Prix Monaco 2027</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Disponibilités limitées. Répondons sous 30 minutes, ajustement des dates à la confirmation ACM.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/contact?event=Grand+Prix+Monaco+2027#formulaire" class="btn-gold">Demander un devis</a>
+          <a href="https://wa.me/33616552811?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20pour%20le%20Grand%20Prix%20de%20Monaco%202027" class="btn-gold-outline">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

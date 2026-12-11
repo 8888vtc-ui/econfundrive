@@ -1,0 +1,212 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "Transfert Nice Aéroport → Genève | Chauffeur Privé | ECOFUNDRIVE";
+const description = "Transfert en chauffeur privé Nice Aéroport (NCE) → Genève (GVA) ou Genève centre. Berline Mercedes Classe E dès 350 €, Van 8 places dès 450 €. Tarif fixe, suivi de vol, péages et douane inclus.";
+const keywords = [
+  "transfer nice genève",
+  "chauffeur nice genève aéroport",
+  "vtc nice genève",
+  "taxi nice gva",
+  "transfer nice lausanne",
+  "transfer nice suisse"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transfert Chauffeur Privé Nice Aéroport ↔ Genève",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Aéroport Nice Côte d'Azur (NCE)", "Genève Aéroport (GVA)", "Genève Centre", "Lausanne"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tarifs Transfert Nice → Genève",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Genève Aéroport (GVA) — Berline Mercedes Classe E" }, "price": "350", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Genève Aéroport (GVA) — Van Mercedes Classe V 8 places" }, "price": "450", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Genève Centre — Berline Mercedes Classe E" }, "price": "370", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Lausanne — Berline Mercedes Classe E" }, "price": "390", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte un transfert Nice Aéroport vers Genève ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dès 350 € en Berline Mercedes Classe E pour l'aéroport de Genève (GVA). La destination exacte (aéroport, centre-ville, Lausanne) détermine le tarif final, annoncé à la réservation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle est la durée de trajet Nice → Genève ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Environ 2h30 à 2h50 selon la destination (aéroport GVA, centre de Genève ou Lausanne) et les conditions de trafic sur l'A8/A40, traversée de la douane franco-suisse incluse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le tarif inclut-il les péages et la douane franco-suisse ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les péages autoroutiers et le passage douanier franco-suisse sont inclus dans le tarif fixe annoncé à la réservation. Aucun supplément caché."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Proposez-vous le retour Genève → Nice Aéroport ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, depuis l'aéroport GVA, le centre de Genève ou Lausanne. Mêmes tarifs fixes, réservation 24h à l'avance conseillée."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ecofundrive.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://ecofundrive.com/services" },
+        { "@type": "ListItem", "position": 3, "name": "Transfert Nice → Genève", "item": "https://ecofundrive.com/transfert-nice-aeroport-geneve" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/transfert-nice-aeroport-geneve"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Transfert Nice → Genève", url: "/transfert-nice-aeroport-geneve" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Transfert Nice Aéroport → Genève"
+    subtitle="Genève Aéroport (GVA), Centre-ville ou Lausanne — chauffeur privé en Mercedes Classe E ou Van Classe V 8 places. Péages et douane inclus."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="NICE NCE → GENÈVE • ~2H30 • TARIF FIXE GARANTI"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Longue Distance · Côte d'Azur ↔ Suisse</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Votre Chauffeur Privé Nice → Genève en Tarif Fixe</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          <strong>ECOFUNDRIVE</strong> assure les transferts longue distance entre Nice et Genève, GVA, le centre-ville ou Lausanne. Suivi de vol en temps réel, 60 minutes d'attente offertes, péages et passage douanier franco-suisse inclus dans le tarif.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/nice-airport-to-geneva-transfer" style="color:#ffffff; text-decoration:underline;">Nice Airport to Geneva Transfer</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Tarifs Fixes Nice ↔ Genève / Suisse</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Destination</th>
+              <th style="padding:1rem; text-align:left;">Distance</th>
+              <th style="padding:1rem; text-align:left;">Durée estimée</th>
+              <th style="padding:1rem; text-align:left;">Berline Classe E</th>
+              <th style="padding:1rem; text-align:left;">Van Classe V 8 pax</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Genève Aéroport (GVA)</strong></td>
+              <td style="padding:1rem;">~230 km</td>
+              <td style="padding:1rem;">2h30</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">350 €</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">450 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Genève Centre-ville</strong></td>
+              <td style="padding:1rem;">~240 km</td>
+              <td style="padding:1rem;">2h40</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">370 €</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">470 €</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Lausanne</strong></td>
+              <td style="padding:1rem;">~270 km</td>
+              <td style="padding:1rem;">2h50</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">390 €</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">490 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem; font-size:0.85rem; color:#64748b;">Tarifs TTC. Péages autoroutiers, douane franco-suisse et 60 min d'attente aéroport inclus. Retour Genève → Nice disponible aux mêmes tarifs.</p>
+    </section>
+
+    <SectionImageText
+      title="Confort Premium sur 230 km"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes Classe E berline transfert chauffeur privé Nice Genève"
+      imageSide="right"
+      ctaText="Réserver Nice → Genève"
+      ctaLink="/contact?trajet=Nice+Aeroport+%E2%86%92+Geneve#formulaire"
+    >
+      <ul>
+        <li><strong>Berline Mercedes Classe E (1–3 pax) :</strong> Dès <strong>350 € TTC</strong> — Wi-Fi 4G, chargeurs USB-C, eau fraîche.</li>
+        <li><strong>Van Mercedes Classe V (4–8 pax) :</strong> Dès <strong>450 € TTC</strong> — idéal délégations financières, familles avec bagages.</li>
+        <li><strong>Péages & douane inclus :</strong> Passage douanier franco-suisse et autoroutes A8/A40 inclus dans le tarif.</li>
+        <li><strong>Retour disponible :</strong> Depuis GVA, le centre de Genève ou Lausanne.</li>
+        <li>Voir aussi : <a href="/guide-vtc-longue-distance">Guide VTC longue distance PACA & Suisse</a></li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Questions Fréquentes</h2>
+      <div style="max-width:800px; margin:0 auto; display:flex; flex-direction:column; gap:1.5rem;">
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Combien coûte un transfert Nice Aéroport vers Genève ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Dès 350 € en Berline Mercedes Classe E pour l'aéroport de Genève (GVA). La destination exacte détermine le tarif final, annoncé à la réservation.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Quelle est la durée de trajet Nice → Genève ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Environ 2h30 à 2h50 selon la destination et les conditions de trafic sur l'A8/A40, traversée douanière incluse.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Le tarif inclut-il les péages et la douane franco-suisse ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Oui. Les péages autoroutiers et le passage douanier franco-suisse sont inclus dans le tarif fixe annoncé à la réservation. Aucun supplément caché.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Proposez-vous le retour Genève → Nice Aéroport ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Oui, depuis l'aéroport GVA, le centre de Genève ou Lausanne. Mêmes tarifs fixes, réservation 24h à l'avance conseillée.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Réservez votre transfert Nice → Genève</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Tarif fixe confirmé à la réservation. Répondons en moins de 30 minutes.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/contact?trajet=Nice+A%C3%A9roport+%E2%86%92+Gen%C3%A8ve#formulaire" class="btn-gold">Demander un devis</a>
+          <a href="https://wa.me/33616552811?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20transfert%20Nice%20A%C3%A9roport%20vers%20Gen%C3%A8ve" class="btn-gold-outline">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

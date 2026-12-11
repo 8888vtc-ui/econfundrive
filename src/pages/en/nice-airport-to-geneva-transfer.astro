@@ -1,0 +1,212 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Nice Airport to Geneva Transfer | Private Chauffeur | ECOFUNDRIVE";
+const description = "Private chauffeur from Nice Airport (NCE) to Geneva (GVA), city centre or Lausanne. Mercedes E-Class from €350, V-Class from €450. Fixed fare, toll & border crossing included.";
+const keywords = [
+  "nice airport to geneva transfer",
+  "nice to geneva private driver",
+  "nce to gva chauffeur",
+  "private transfer nice geneva airport",
+  "nice to lausanne driver",
+  "nice geneva taxi private"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Private Chauffeur Transfer Nice Airport to Geneva",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Nice Côte d'Azur Airport (NCE)", "Geneva Airport (GVA)", "Geneva City Centre", "Lausanne"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Nice to Geneva Transfer Fares",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Geneva Airport (GVA) — Mercedes E-Class Sedan" }, "price": "350", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Geneva Airport (GVA) — Mercedes V-Class 8-seat Van" }, "price": "450", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Geneva City Centre — Mercedes E-Class Sedan" }, "price": "370", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Lausanne — Mercedes E-Class Sedan" }, "price": "390", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does a Nice Airport to Geneva transfer cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From €350 for a Mercedes E-Class sedan to Geneva Airport (GVA). The exact destination (airport, city centre or Lausanne) determines the final fare, confirmed at booking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is the drive from Nice to Geneva?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Approximately 2h30 to 2h50 depending on the destination (GVA airport, city centre or Lausanne) and traffic on the A8/A40, including the French-Swiss border crossing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the fare include motorway tolls and the Swiss border crossing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Motorway tolls and the French-Swiss border crossing are included in the fixed fare confirmed at booking. No hidden extras."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer the return transfer Geneva to Nice Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, from GVA airport, Geneva city centre or Lausanne. Same fixed fares. 24-hour advance booking recommended."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ecofundrive.com/en/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://ecofundrive.com/en/services" },
+        { "@type": "ListItem", "position": 3, "name": "Nice to Geneva Transfer", "item": "https://ecofundrive.com/en/nice-airport-to-geneva-transfer" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/en/nice-airport-to-geneva-transfer"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/en/" },
+    { name: "Services", url: "/en/services" },
+    { name: "Nice to Geneva Transfer", url: "/en/nice-airport-to-geneva-transfer" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Nice Airport to Geneva Transfer"
+    subtitle="Geneva Airport (GVA), city centre or Lausanne — private chauffeur in Mercedes E-Class or 8-seat V-Class Van. Tolls & border crossing included."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="NICE NCE → GENEVA • ~2H30 • FIXED FARE GUARANTEED"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Long Distance · French Riviera ↔ Switzerland</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Door-to-Door Private Transfer, All Inclusive</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          <strong>ECOFUNDRIVE</strong> handles private transfers between Nice and Switzerland — Geneva Airport, city centre or Lausanne. Real-time flight tracking, 60-minute free wait, motorway tolls and border crossing included. No surprises at checkout.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version française : <a href="/transfert-nice-aeroport-geneve/" style="color:#ffffff; text-decoration:underline;">Transfert Nice Aéroport → Genève</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Fixed Fares Nice ↔ Geneva / Switzerland</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Destination</th>
+              <th style="padding:1rem; text-align:left;">Distance</th>
+              <th style="padding:1rem; text-align:left;">Drive Time</th>
+              <th style="padding:1rem; text-align:left;">E-Class Sedan</th>
+              <th style="padding:1rem; text-align:left;">V-Class 8-seat Van</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Geneva Airport (GVA)</strong></td>
+              <td style="padding:1rem;">~230 km</td>
+              <td style="padding:1rem;">2h30</td>
+              <td style="padding:1rem; font-weight:700;">€350</td>
+              <td style="padding:1rem; font-weight:700;">€450</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Geneva City Centre</strong></td>
+              <td style="padding:1rem;">~240 km</td>
+              <td style="padding:1rem;">2h40</td>
+              <td style="padding:1rem; font-weight:700;">€370</td>
+              <td style="padding:1rem; font-weight:700;">€470</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Lausanne</strong></td>
+              <td style="padding:1rem;">~270 km</td>
+              <td style="padding:1rem;">2h50</td>
+              <td style="padding:1rem; font-weight:700;">€390</td>
+              <td style="padding:1rem; font-weight:700;">€490</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem; font-size:0.85rem; color:#64748b;">All-inclusive fares. Motorway tolls, Swiss border crossing and 60-min airport wait included. Return Geneva → Nice available at the same rates.</p>
+    </section>
+
+    <SectionImageText
+      title="Premium Comfort Across 230 km"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes E-Class private chauffeur Nice Airport to Geneva transfer"
+      imageSide="right"
+      ctaText="Book Nice → Geneva"
+      ctaLink="/en/contact?trip=Nice+Airport+to+Geneva#formulaire"
+    >
+      <ul>
+        <li><strong>Mercedes E-Class Sedan (1–3 pax):</strong> From <strong>€350</strong> — 4G Wi-Fi, USB-C chargers, chilled water.</li>
+        <li><strong>Mercedes V-Class Van (4–8 pax):</strong> From <strong>€450</strong> — ideal for financial delegations and families with luggage.</li>
+        <li><strong>Tolls & border included:</strong> French-Swiss customs and motorway A8/A40 included in the flat fare.</li>
+        <li><strong>Return available:</strong> From GVA, Geneva city centre or Lausanne.</li>
+        <li>See also: <a href="/en/guide-long-distance-transfers">Long-distance transfer guide — French Riviera & Switzerland</a></li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Frequently Asked Questions</h2>
+      <div style="max-width:800px; margin:0 auto; display:flex; flex-direction:column; gap:1.5rem;">
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">How much does a Nice Airport to Geneva transfer cost?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">From €350 for a Mercedes E-Class sedan to Geneva Airport (GVA). The exact destination determines the final fare, confirmed at booking.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">How long is the drive from Nice to Geneva?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Approximately 2h30 to 2h50 depending on the destination and traffic on the A8/A40, including the French-Swiss border crossing.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Does the fare include motorway tolls and the Swiss border crossing?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Yes. Motorway tolls and the French-Swiss border crossing are included in the fixed fare confirmed at booking. No hidden extras.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Do you offer the return transfer Geneva to Nice Airport?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Yes, from GVA airport, Geneva city centre or Lausanne. Same fixed fares. 24-hour advance booking recommended.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Book Your Nice → Geneva Transfer</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Fixed fare confirmed at booking. We reply within 30 minutes.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/en/contact?trip=Nice+Airport+%E2%86%92+Geneva#formulaire" class="btn-gold">Get a Quote</a>
+          <a href="https://wa.me/33616552811?text=Hello%2C%20I%20would%20like%20to%20book%20a%20transfer%20from%20Nice%20Airport%20to%20Geneva" class="btn-gold-outline">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

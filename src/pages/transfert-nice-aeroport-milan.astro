@@ -1,0 +1,212 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionImageText from '../components/SectionImageText.astro';
+
+const title = "Transfert Nice Aéroport → Milan | Chauffeur Privé | ECOFUNDRIVE";
+const description = "Transfert en chauffeur privé Nice Aéroport (NCE) → Milan (Malpensa, Linate, Bergame). Berline Mercedes Classe E dès 480 €, Van 8 places dès 580 €. Tarif fixe, suivi de vol, prise en charge 60 min offertes.";
+const keywords = [
+  "transfer nice milan",
+  "chauffeur nice milan aéroport",
+  "vtc nice milan",
+  "taxi nice malpensa",
+  "transfer nice linate",
+  "transfer nice bergame orio al serio"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transfert Chauffeur Privé Nice Aéroport ↔ Milan",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Aéroport Nice Côte d'Azur (NCE)", "Milan Malpensa (MXP)", "Milan Linate (LIN)", "Bergame Orio al Serio (BGY)"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tarifs Transfert Nice → Milan",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Milan Malpensa (MXP) — Berline Mercedes Classe E" }, "price": "480", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Milan Malpensa (MXP) — Van Mercedes Classe V 8 places" }, "price": "580", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Milan Linate (LIN) — Berline Mercedes Classe E" }, "price": "460", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Milan Bergame (BGY) — Berline Mercedes Classe E" }, "price": "500", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte un transfert Nice Aéroport vers Milan ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le tarif fixe garanti démarre à 480 € pour une Berline Mercedes Classe E (jusqu'à 3 passagers et 3 bagages) et à 580 € pour un Van Mercedes Classe V 8 places. Le tarif varie selon l'aéroport milanais de destination (Malpensa, Linate ou Bergame)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle est la durée de trajet Nice → Milan ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comptez 3h00 à 3h30 selon la destination milanaise (Malpensa, Linate ou Bergame) et les conditions de trafic sur l'autoroute A10/A8. Le tunnel de Tende ou le littoral via Monaco sont également possibles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pouvez-vous me prendre en charge à l'aéroport de Nice avec pancarte ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Votre chauffeur suit votre vol en temps réel et vous attend en salle d'arrivée avec pancarte nominative. 60 minutes d'attente offertes après l'atterrissage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Proposez-vous le retour Milan → Nice Aéroport ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, retour depuis Malpensa, Linate ou Bergame sur réservation. Mêmes tarifs fixes, chauffeur à votre adresse à Milan ou à l'hôtel."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ecofundrive.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://ecofundrive.com/services" },
+        { "@type": "ListItem", "position": 3, "name": "Transfert Nice → Milan", "item": "https://ecofundrive.com/transfert-nice-aeroport-milan" }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/transfert-nice-aeroport-milan"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Accueil", url: "/" },
+    { name: "Services", url: "/services" },
+    { name: "Transfert Nice → Milan", url: "/transfert-nice-aeroport-milan" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Transfert Nice Aéroport → Milan"
+    subtitle="Malpensa (MXP), Linate (LIN) ou Bergame (BGY) — chauffeur privé en Mercedes Classe E ou Van Classe V 8 places. Tarif fixe, sans surprise."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="NICE NCE → MILAN • ~3H15 • TARIF FIXE GARANTI"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Longue Distance · Côte d'Azur ↔ Italie</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Votre Chauffeur Privé Nice → Milan en Tarif Fixe</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          <strong>ECOFUNDRIVE</strong> assure les transferts longue distance entre Nice et les trois aéroports milanais. Suivi de vol en temps réel, 60 minutes d'attente offertes, péages autoroutiers inclus. Pas de surprise à l'arrivée.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          English version: <a href="/en/nice-airport-to-milan-transfer" style="color:#ffffff; text-decoration:underline;">Nice Airport to Milan Transfer</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Tarifs Fixes Nice ↔ Milan</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Destination</th>
+              <th style="padding:1rem; text-align:left;">Distance</th>
+              <th style="padding:1rem; text-align:left;">Durée estimée</th>
+              <th style="padding:1rem; text-align:left;">Berline Classe E</th>
+              <th style="padding:1rem; text-align:left;">Van Classe V 8 pax</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Milan Malpensa (MXP)</strong></td>
+              <td style="padding:1rem;">~300 km</td>
+              <td style="padding:1rem;">3h00 – 3h15</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">480 €</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">580 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Milan Linate (LIN)</strong></td>
+              <td style="padding:1rem;">~295 km</td>
+              <td style="padding:1rem;">3h00</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">460 €</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">560 €</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Milan Bergame Orio al Serio (BGY)</strong></td>
+              <td style="padding:1rem;">~330 km</td>
+              <td style="padding:1rem;">3h15 – 3h30</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">500 €</td>
+              <td style="padding:1rem; font-weight:700; color:#0b0d17;">600 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem; font-size:0.85rem; color:#64748b;">Tarifs TTC. Péages autoroutiers, suivi de vol et 60 min d'attente aéroport inclus. Retour Milan → Nice disponible aux mêmes tarifs.</p>
+    </section>
+
+    <SectionImageText
+      title="Confort & Service sur 300 km"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes Classe E berline transfert chauffeur privé Nice Milan"
+      imageSide="right"
+      ctaText="Réserver Nice → Milan"
+      ctaLink={`/contact?trajet=Nice+Aeroport+%E2%86%92+Milan#formulaire`}
+    >
+      <ul>
+        <li><strong>Berline Mercedes Classe E (1–3 pax) :</strong> Dès <strong>460 € TTC</strong> — Wi-Fi 4G, chargeurs USB-C, eau fraîche, silence de croisière.</li>
+        <li><strong>Van Mercedes Classe V (4–8 pax) :</strong> Dès <strong>560 € TTC</strong> — 8 bagages en soute, idéal délégations ou familles.</li>
+        <li><strong>Péages & autoroute inclus :</strong> A10 Monaco, tunnel franco-italien ou A8 selon votre itinéraire.</li>
+        <li><strong>Retour disponible :</strong> Depuis votre hôtel à Milan, Malpensa, Linate ou Bergame.</li>
+        <li>Voir aussi : <a href="/guide-vtc-longue-distance">Guide VTC longue distance PACA & Italie</a></li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Questions Fréquentes</h2>
+      <div style="max-width:800px; margin:0 auto; display:flex; flex-direction:column; gap:1.5rem;">
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Combien coûte un transfert Nice Aéroport vers Milan ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Le tarif fixe garanti démarre à 480 € pour une Berline Mercedes Classe E (jusqu'à 3 passagers et 3 bagages) et à 580 € pour un Van Mercedes Classe V 8 places. Le tarif varie selon l'aéroport milanais de destination (Malpensa, Linate ou Bergame).</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Quelle est la durée de trajet Nice → Milan ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Comptez 3h00 à 3h30 selon la destination milanaise (Malpensa, Linate ou Bergame) et les conditions de trafic sur l'autoroute A10/A8.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">La prise en charge à l'aéroport de Nice inclut-elle l'attente ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Oui. Votre chauffeur suit votre vol en temps réel et vous attend en salle d'arrivée avec pancarte nominative. 60 minutes d'attente offertes après l'atterrissage.</p>
+        </details>
+        <details style="border:1px solid #e2e8f0; border-radius:12px; padding:1.25rem;">
+          <summary style="font-weight:700; cursor:pointer; color:#0b0d17;">Proposez-vous le retour Milan → Nice Aéroport ?</summary>
+          <p style="margin-top:0.75rem; color:#475569;">Oui, retour depuis Malpensa, Linate ou Bergame sur réservation. Mêmes tarifs fixes, chauffeur à votre adresse à Milan ou à l'hôtel.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Réservez votre transfert Nice → Milan</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Tarif fixe confirmé à la réservation. Répondez en moins de 30 minutes.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/contact?trajet=Nice+A%C3%A9roport+%E2%86%92+Milan#formulaire" class="btn-gold">Demander un devis</a>
+          <a href="https://wa.me/33616552811?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20transfert%20Nice%20A%C3%A9roport%20vers%20Milan" class="btn-gold-outline">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
