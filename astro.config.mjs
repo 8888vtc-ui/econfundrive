@@ -7,6 +7,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://ecofundrive.com',
   output: 'static',
+  trailingSlash: 'always',
   adapter: netlify(),
   integrations: [sitemap({ filter: (page) => !page.endsWith('/reservation/') })],
   build: {

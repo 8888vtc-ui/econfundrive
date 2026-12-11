@@ -57,3 +57,10 @@
   to = "https://ecofundrive.com/:splat"
   status = 301
   force = true
+
+# Trailing slash canonique : /path -> /path/ (sauf assets et fichiers)
+[[redirects]]
+  from = "/:path"
+  to = "/:path/"
+  status = 301
+  conditions = {Path = {regex = "^[^.]+$"}}

@@ -1,0 +1,271 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Concierge & Hotel Partners — Private Chauffeur French Riviera | ECOFUNDRIVE";
+const description = "Partner programme for 4*/5* hotels, palaces, yacht captains and event agencies on the French Riviera. Dedicated 24/7 Mercedes fleet. Commission-based or monthly invoicing.";
+const keywords = [
+  'VTC hotel partner Nice',
+  'concierge chauffeur Cannes Monaco',
+  'private driver hotel palace French Riviera',
+  'yacht crew transfer Port Vauban',
+  'corporate chauffeur account Côte d\'Azur',
+  'hotel concierge VTC commission'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Partner & Concierge Programme — ECOFUNDRIVE French Riviera",
+  "provider": {
+    "@type": "Organization",
+    "name": "ECOFUNDRIVE - Riviera Prestige Fleet",
+    "telephone": "+33616552811",
+    "url": "https://ecofundrive.com"
+  },
+  "areaServed": "French Riviera, Monaco, Nice, Cannes, Saint-Tropez, Antibes",
+  "description": description
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="en-partners"
+  canonical="/en/partners"
+  keywords={keywords}
+  lang="en"
+  breadcrumbItems={[
+    { name: "Home", url: "/en" },
+    { name: "Services", url: "/en/services" },
+    { name: "Partners & Concierge", url: "/en/partners" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Concierge & Partner Programme"
+    subtitle="The trusted chauffeur partner for 4* and 5* hotels, palaces, yacht captains and event agencies across the French Riviera."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="PROFESSIONAL ACCESS • DEDICATED LINE 24/7 • MERCEDES FLEET"
+  />
+
+  <main id="main-content" class="page-content">
+
+    <!-- INTRO B2B -->
+    <SectionImageText
+      title="An Elite Solution for Your Most Demanding Clients"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Concierge chauffeur partnership hotel palace Mercedes"
+      imageSide="right"
+      ctaText="Contact the Pro Line"
+      ctaLink="#partner-request"
+    >
+      <p class="fade-in-section">
+        As a <strong>Head Concierge, General Manager, Superyacht Captain or Event Director</strong>, your reputation depends on perfecting every detail — including ground transport.
+      </p>
+      <p class="fade-in-section">
+        <strong>ECOFUNDRIVE (Riviera Prestige Fleet)</strong> supports your teams 24/7 with a full fleet of <strong>Mercedes E-Class executive sedans</strong> and <strong>Mercedes V-Class luxury vans</strong>, all under 3 years old and maintained to the highest Grande Remise standards.
+      </p>
+      <ul class="fade-in-section" style="margin-top: 1rem;">
+        <li><strong>Priority WhatsApp line for Concierges:</strong> Confirmation in under 10 minutes.</li>
+        <li><strong>Tailored welcome:</strong> Name board or badge in your establishment's branding.</li>
+        <li><strong>Elite chauffeurs:</strong> Protocol dress code, absolute discretion, fluent English & French.</li>
+        <li><strong>Simplified billing:</strong> Monthly consolidated invoice or commission retrocession.</li>
+      </ul>
+    </SectionImageText>
+
+    <!-- THE 4 PARTNER PROFILES -->
+    <section class="section-tours-luxury" style="background:#0b0d17; padding: 4.5rem 0;">
+      <div class="container fade-in-section">
+        <div class="section-title-wrap text-center mb-xl">
+          <span class="section-kicker" style="color: #e5c05b;">Our Tailored Solutions</span>
+          <h2 class="section-main-heading" style="color: #ffffff;">Who Is Our Partner Programme For?</h2>
+          <p class="section-main-subtitle" style="color: #cbd5e1; max-width: 750px; margin: 0 auto;">
+            Purpose-built protocols for every sector of the luxury industry on the Riviera.
+          </p>
+        </div>
+
+        <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.5rem; margin-top: 2.5rem;">
+
+          <div class="service-card" style="background: rgba(20, 24, 38, 0.95); border: 1px solid rgba(229, 192, 91, 0.25); border-radius: 16px; padding: 2rem;">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🏨</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">4* / 5* Hotels & Palaces</h3>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">
+              Airport transfers NCE & rail stations, day hire for shopping or Michelin-starred dinners. Your guests are attended to with the highest standards your property demands.
+            </p>
+          </div>
+
+          <div class="service-card" style="background: rgba(20, 24, 38, 0.95); border: 1px solid rgba(229, 192, 91, 0.25); border-radius: 16px; padding: 2rem;">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">⚓</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">Captains & Superyachts</h3>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">
+              Meet owners at the private jet terminal, crew changeovers in an 8-seat van, dockside express logistics at Port Vauban, Port Hercule and Port de Saint-Tropez.
+            </p>
+          </div>
+
+          <div class="service-card" style="background: rgba(20, 24, 38, 0.95); border: 1px solid rgba(229, 192, 91, 0.25); border-radius: 16px; padding: 2rem;">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎬</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">Congresses & VIP Events</h3>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">
+              Multi-vehicle fleet coordination for MIPIM, Cannes Lions, Cannes Film Festival and Monaco Grand Prix. One dedicated coordinator for your entire event.
+            </p>
+          </div>
+
+          <div class="service-card" style="background: rgba(20, 24, 38, 0.95); border: 1px solid rgba(229, 192, 91, 0.25); border-radius: 16px; padding: 2rem;">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">💎</div>
+            <h3 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.75rem;">Private Concierge Services</h3>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">
+              Private delegation transfers, bespoke touring circuits (Monaco, vineyards, corniche roads) and contractual absolute discretion (NDAs honoured).
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNER ADVANTAGES -->
+    <SectionImageText
+      title="Exclusive Benefits Reserved for Partners"
+      image="/assets/img/fleet/van-mercedes-classe-v.webp"
+      alt="Mercedes V-Class van concierge hotel chauffeur service partner"
+      imageSide="left"
+      ctaText="Become a Partner"
+      ctaLink="#partner-request"
+    >
+      <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+        <div>
+          <h4 style="color: #0b0d17; margin-bottom: 0.25rem;">⚡ Record Responsiveness & VIP Treatment</h4>
+          <p style="color: #475569; margin: 0; font-size: 0.95rem;">A direct number and dedicated WhatsApp channel with no intermediary for urgent or planned bookings.</p>
+        </div>
+        <div>
+          <h4 style="color: #0b0d17; margin-bottom: 0.25rem;">💶 Commission Retrocession or Centralised Billing</h4>
+          <p style="color: #475569; margin: 0; font-size: 0.95rem;">Transparent commission on each booking, or a corporate account with 30-day monthly invoicing.</p>
+        </div>
+        <div>
+          <h4 style="color: #0b0d17; margin-bottom: 0.25rem;">✨ Personalised On-Board Amenities</h4>
+          <p style="color: #475569; margin: 0; font-size: 0.95rem;">Champagne, flowers or welcome gifts on board arranged on request through our operations team.</p>
+        </div>
+      </div>
+    </SectionImageText>
+
+    <!-- PARTNER APPLICATION FORM -->
+    <section class="container py-xl fade-in-section" id="partner-request" style="max-width: 860px; margin: 0 auto 4rem;">
+      <div style="background: linear-gradient(135deg, rgba(20, 24, 38, 0.98), rgba(11, 13, 23, 0.98)); border: 1px solid rgba(229, 192, 91, 0.4); border-radius: 20px; padding: 3rem 2.5rem; box-shadow: 0 16px 40px rgba(0,0,0,0.5);">
+
+        <div class="text-center mb-xl">
+          <span style="color: #e5c05b; font-weight: 700; letter-spacing: 0.15em; font-size: 0.85rem; text-transform: uppercase;">Partner Account Opening</span>
+          <h2 style="color: #ffffff; font-family: 'Playfair Display', serif; margin-top: 0.5rem; font-size: 2rem;">Join the ECOFUNDRIVE Partner Network</h2>
+          <p style="color: #cbd5e1; font-size: 0.95rem; margin-top: 0.5rem;">
+            Complete this confidential form. Our commercial team will contact you within 2 hours with your personalised partner rate protocol.
+          </p>
+        </div>
+
+        <form
+          name="partners-en"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          id="partners-form"
+          style="display: flex; flex-direction: column; gap: 1.25rem;"
+        >
+          <input type="hidden" name="form-name" value="partners-en" />
+          <p style="display:none;"><label>Do not fill: <input name="bot-field" /></label></p>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
+            <div>
+              <label for="part-etab" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Establishment / Company name *</label>
+              <input id="part-etab" type="text" name="etablissement" required placeholder="e.g. Hotel Martinez, Yacht M/Y..." class="widget-input" style="width:100%;" />
+            </div>
+            <div>
+              <label for="part-type" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Activity type *</label>
+              <select id="part-type" name="type_partenaire" required class="widget-input widget-select" style="width:100%;">
+                <option value="Hotel_Palace">Hotel / Palace / Clefs d'Or Concierge</option>
+                <option value="Yachting">Yachting / Captain / Maritime Agency</option>
+                <option value="Evenementiel">Event Agency / Congress</option>
+                <option value="Agence_Voyage">Luxury Travel Agency / Private Concierge</option>
+                <option value="Entreprise">Company / Corporate</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
+            <div>
+              <label for="part-ref" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Contact person name *</label>
+              <input id="part-ref" type="text" name="nom_referent" required placeholder="e.g. John Smith (Head Concierge)" class="widget-input" style="width:100%;" />
+            </div>
+            <div>
+              <label for="part-tel" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Direct phone number *</label>
+              <input id="part-tel" type="tel" name="telephone" required placeholder="+33 6 .. .. .. .." class="widget-input" style="width:100%;" />
+            </div>
+          </div>
+
+          <div>
+            <label for="part-email" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Professional email *</label>
+            <input id="part-email" type="email" name="email" required placeholder="concierge@hotel-prestige.com" class="widget-input" style="width:100%;" />
+          </div>
+
+          <div>
+            <label for="part-msg" style="display:block; color:#fef7dc; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Specific requirements / Estimated volume</label>
+            <textarea id="part-msg" name="message" rows="3" placeholder="e.g. Regular airport transfers for our suites, vans required for Cannes Film Festival, crew changeovers..." class="widget-input" style="width:100%;"></textarea>
+          </div>
+
+          <div style="margin-top: 0.5rem; text-align: center; display:flex; flex-direction:column; gap:0.75rem;">
+            <button type="submit" id="part-submit-btn" class="btn-gold" style="width: 100%; padding: 14px 28px; font-size: 1rem;">
+              Request Privileged Partner Access
+            </button>
+            <a href="https://wa.me/33616552811?text=Hello%20ECOFUNDRIVE%2C%20I%20would%20like%20to%20open%20a%20partner%20concierge%20account." target="_blank" rel="noopener noreferrer" class="btn-outline" style="width: 100%; text-align:center;">
+              💬 Direct Partner Line (WhatsApp 24/7)
+            </a>
+            <div id="part-form-status" style="display:none; padding:0.9rem; border-radius:10px; font-weight:600;"></div>
+            <p style="color: #94a3b8; font-size: 0.8rem; margin-top: 0.25rem;">
+              🔒 Absolute confidentiality guaranteed. Direct concierge line: <a href="tel:+33616552811" style="color: #e5c05b; text-decoration: underline;">+33 6 16 55 28 11</a>
+            </p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<script is:inline>
+function initPartnersForm() {
+  const form = document.getElementById('partners-form');
+  const status = document.getElementById('part-form-status');
+  const btn = document.getElementById('part-submit-btn');
+  if (!form || form.dataset.boundPart === '1') return;
+  form.dataset.boundPart = '1';
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+    try {
+      const resp = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      });
+      if (resp.ok) {
+        if (status) {
+          status.style.display = 'block';
+          status.style.background = '#064e3b';
+          status.style.color = '#d1fae5';
+          status.textContent = '✅ Partner request received! Our team will contact you within 2 hours.';
+        }
+        form.reset();
+      } else { throw new Error('HTTP ' + resp.status); }
+    } catch {
+      if (status) {
+        status.style.display = 'block';
+        status.style.background = '#7f1d1d';
+        status.style.color = '#fee2e2';
+        status.textContent = '❌ Submission unavailable — contact us directly on WhatsApp or at +33 6 16 55 28 11.';
+      }
+    }
+    if (btn) { btn.disabled = false; btn.textContent = 'Request Privileged Partner Access'; }
+  });
+}
+document.addEventListener('DOMContentLoaded', initPartnersForm);
+document.addEventListener('astro:page-load', initPartnersForm);
+</script>
