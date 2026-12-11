@@ -88,10 +88,30 @@ const t = translations[lang as keyof typeof translations] || translations.fr;
         </div>
       </div>
       <div class="chatbot-quick-prompts" id="chatbot-quick-prompts">
-        <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Où dîner ce soir à Monaco ou Cannes ?')">🍸 Tables gastronomiques</button>
-        <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Quel est le tarif d\'un transfert aéroport Nice en Berline ou Van ?')">✈️ Transfert Aéroport Nice</button>
-        <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Conseillez-moi une excursion d\'une journée sur la Riviera')">🏰 Excursion sur-mesure</button>
-        <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Tarif pour mise à disposition d\'un chauffeur pour la journée')">⏱️ Chauffeur à disposition</button>
+        {lang === 'en' && <>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Where to dine tonight in Monaco or Cannes?')">🍸 Fine dining</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('What is the fare for an airport transfer from Nice in a Sedan or Van?')">✈️ Nice Airport Transfer</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Can you recommend a full-day excursion on the French Riviera?')">🏰 Bespoke excursion</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('What is the rate for a full-day chauffeur hire on the Riviera?')">⏱️ Chauffeur on demand</button>
+        </>}
+        {lang === 'it' && <>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Dove cenare stasera a Monaco o Cannes?')">🍸 Ristoranti gourmet</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Qual è la tariffa per un transfer aeroporto Nizza in Berlina o Van?')">✈️ Transfer Aeroporto</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Consigliatemi un\\'escursione di una giornata sulla Riviera')">🏰 Escursione su misura</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Tariffa per messa a disposizione di un autista per la giornata')">⏱️ Autista a disposizione</button>
+        </>}
+        {lang === 'ru' && <>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Где поужинать сегодня вечером в Монако или Каннах?')">🍸 Рестораны</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Какова стоимость трансфера из аэропорта Ниццы на седане или минивэне?')">✈️ Трансфер из аэропорта</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Посоветуйте однодневную экскурсию по Лазурному Берегу')">🏰 Экскурсия на заказ</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Тариф на аренду водителя на весь день')">⏱️ Водитель в распоряжение</button>
+        </>}
+        {(lang === 'fr' || !['en','it','ru'].includes(lang)) && <>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Où dîner ce soir à Monaco ou Cannes ?')">🍸 Tables gastronomiques</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Quel est le tarif d\'un transfert aéroport Nice en Berline ou Van ?')">✈️ Transfert Aéroport Nice</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Conseillez-moi une excursion d\'une journée sur la Riviera')">🏰 Excursion sur-mesure</button>
+          <button type="button" class="quick-prompt-pill" onclick="window.sendQuickChatPrompt && window.sendQuickChatPrompt('Tarif pour mise à disposition d\'un chauffeur pour la journée')">⏱️ Chauffeur à disposition</button>
+        </>}
       </div>
     </div>
     <div class="chatbot-input-container">

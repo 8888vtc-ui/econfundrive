@@ -8,7 +8,22 @@ interface Props {
 }
 
 const { showAll = false, limit = 6, lang = 'fr' } = Astro.props;
-const reviewsToShow = showAll ? featuredReviews : featuredReviews.slice(0, limit);
+
+// Pour les versions non-FR, prioriser les avis dans la langue de la page,
+// compléter avec les avis EN, puis FR si besoin d'atteindre le quota.
+function getLocalizedReviews(reviews: typeof featuredReviews, lang: string, limit: number) {
+  if (lang === 'fr') return reviews.slice(0, limit);
+  const primary = reviews.filter(r => r.language === lang);
+  const english = reviews.filter(r => r.language === 'en');
+  const french = reviews.filter(r => r.language === 'fr');
+  const ordered = [...primary, ...english, ...french];
+  const deduped = ordered.filter((r, i, arr) => arr.indexOf(r) === i);
+  return deduped.slice(0, limit);
+}
+
+const reviewsToShow = showAll
+  ? getLocalizedReviews(featuredReviews, lang, featuredReviews.length)
+  : getLocalizedReviews(featuredReviews, lang, limit);
 
 // Traductions
 const t = {
