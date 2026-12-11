@@ -1,0 +1,13 @@
+name: Daily Netlify Rebuild
+
+on:
+  schedule:
+    - cron: '0 6 * * *'  # 6h UTC every day
+  workflow_dispatch:      # manual trigger from GitHub UI
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Netlify build hook
+        run: curl -s -X POST "${{ secrets.NETLIFY_BUILD_HOOK }}"
