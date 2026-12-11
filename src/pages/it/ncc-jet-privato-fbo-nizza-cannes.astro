@@ -1,0 +1,164 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "NCC Jet Privato FBO Nizza & Cannes | ECOFUNDRIVE";
+const description = "Servizio NCC per jet privati al terminale FBO di Nizza, Cannes-Mandelieu e Monaco. Accoglienza in pista in Mercedes Classe E berlina o Mercedes Classe V van, 24/7.";
+const keywords = [
+  "NCC jet privato aeroporto Nizza FBO",
+  "autista privato terminal aviazione Nizza Cannes",
+  "transfer FBO Cannes-Mandelieu jet privato",
+  "accoglienza in pista Costa Azzurra",
+  "eliporto Monaco trasferimento VIP"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Servizio NCC Jet Privato FBO Costa Azzurra",
+      "description": description,
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Aviazione Generale Nizza Côte d'Azur (NCE)", "Cannes-Mandelieu (CEQ)", "La Môle Saint-Tropez (LTT)", "Eliporto Monaco"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tariffe NCC Jet Privato",
+        "itemListElement": [
+          { "@type": "Offer", "name": "Berlina FBO Nizza → Cannes / Monaco", "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Van Classe V FBO – 8 posti + bagagli", "price": "120", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Cannes-Mandelieu FBO → La Croisette", "price": "75", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Eliporto Monaco → Nizza / Antibes", "price": "85", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Potete venire a prenderci direttamente in pista al terminal FBO di Nizza o Cannes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Coordiniamo direttamente con il vostro handler FBO (Signature Flight Support, Aviapartner Executive, Swissport Executive, Sky Valet). Salvo autorizzazione giornaliera del piazzale, il nostro chauffeur con Mercedes berlina o van vi accoglie direttamente in pista o all'uscita della lounge privata."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Monitorate il numero di coda del jet privato per eventuali variazioni di orario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Inviateci la matricola dell'aeromobile e il nome dell'handler FBO via WhatsApp (+33 6 16 55 28 11) o tramite il nostro modulo di contatto. Il nostro dispatch segue i movimenti in tempo reale 24/7 così il chauffeur è sempre pronto all'atterraggio."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/it/ncc-jet-privato-fbo-nizza-cannes"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/it/" },
+    { name: "Servizi", url: "/it/servizi" },
+    { name: "NCC Jet Privato FBO", url: "/it/ncc-jet-privato-fbo-nizza-cannes" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="NCC Jet Privato & Servizi FBO"
+    subtitle="Trasporto VIP discreto dal terminal di aviazione generale di Nizza (NCE), Cannes-Mandelieu (CEQ), La Môle Saint-Tropez e dall'Eliporto di Monaco."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="FBO • SIGNATURE • AVIAPARTNER • COORDINAMENTO IN PISTA"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Aviazione Executive — Dispatch 24/7</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Trasferimenti Pista-Villa e Yacht senza interruzioni</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          <strong>ECOFUNDRIVE</strong> offre logistica a terra riservata per proprietari di jet privati, equipaggi e aziende del settore aeronautico corporate su tutta la Costa Azzurra. <strong>Monitoraggio del numero di coda</strong> in tempo reale, <strong>Mercedes Classe E</strong> berlina e <strong>Mercedes Classe V</strong> van in livrea nera, coordinamento diretto con ogni handler FBO.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Versione francese: <a href="/vtc-jet-prive-aviation-affaires-nice-cannes/" style="color:#ffffff; text-decoration:underline;">VTC Jet Privé & Aviation d'Affaires</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Coordinamento FBO, Transfer Equipaggio e Van Bagagli"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes Classe E berlina executive per accoglienza jet privato FBO Nizza"
+      imageSide="right"
+      ctaText="Prenota NCC FBO"
+      ctaLink="/it/contatti"
+    >
+      <ul>
+        <li><strong>Monitoraggio numero di coda:</strong> Adattamento automatico per arrivi anticipati o ritardi di slot.</li>
+        <li><strong>Massima discrezione:</strong> Mercedes nera impeccabile con vetri oscurati e chauffeur in abito scuro con valigia.</li>
+        <li><strong>Opzione doppio veicolo:</strong> Abbinare una Mercedes Classe E berlina per i passeggeri a un Mercedes Classe V 8 posti per bagagli voluminosi, borse da golf o l'equipaggio di volo.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Terminal FBO e Tempi Medi di Trasferimento</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Terminal Privato / FBO</th>
+              <th style="padding:1rem; text-align:left;">Destinazione</th>
+              <th style="padding:1rem; text-align:left;">Tempo di guida</th>
+              <th style="padding:1rem; text-align:left;">Veicolo consigliato</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Nizza Aviazione Generale (NCE)</strong></td>
+              <td style="padding:1rem;">Monaco / Port Hercule / Monte-Carlo</td>
+              <td style="padding:1rem;">30 – 40 min</td>
+              <td style="padding:1rem;">Mercedes Classe E o Classe V</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Nizza Aviazione Generale (NCE)</strong></td>
+              <td style="padding:1rem;">Cap-Ferrat / Antibes Port Vauban</td>
+              <td style="padding:1rem;">25 – 35 min</td>
+              <td style="padding:1rem;">Classe E + Van Classe V bagagli</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Cannes-Mandelieu (CEQ)</strong></td>
+              <td style="padding:1rem;">La Croisette / Palais des Festivals / Mougins</td>
+              <td style="padding:1rem;">15 – 20 min</td>
+              <td style="padding:1rem;">Mercedes Classe E berlina</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>La Môle – Saint-Tropez (LTT)</strong></td>
+              <td style="padding:1rem;">Porto di Saint-Tropez / Ville Pampelonne</td>
+              <td style="padding:1rem;">20 – 30 min</td>
+              <td style="padding:1rem;">Mercedes Classe V Luxury Van</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Pronto a organizzare il trasferimento dal FBO?</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Contattateci con il numero di coda e l'handler FBO. Preventivo immediato, disponibilità 24/7.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/it/contatti" class="btn-gold">Richiedi Preventivo</a>
+          <a href="tel:+33616552811" class="btn-gold-outline">Chiama: +33 6 16 55 28 11</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

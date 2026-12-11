@@ -150,7 +150,7 @@ const navLabels = {
         <a href={servicesPath}>{tr.services}</a>
         <a href={toursPath}>{navLabels.toursLabel}</a>
         <a href={ratesPath}>{navLabels.rates}</a>
-        <a href="/partenaires-conciergerie" style="color: #e5c05b; font-weight: 600;">{navLabels.concierge}</a>
+        <a href={lang === 'en' ? '/en/partners/' : '/partenaires-conciergerie/'} style="color: #e5c05b; font-weight: 600;">{navLabels.concierge}</a>
         {lang === 'fr' && (
           <>
             <a href="/vtc-nice">VTC Nice</a>
