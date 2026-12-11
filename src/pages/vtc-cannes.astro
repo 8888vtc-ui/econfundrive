@@ -15,6 +15,36 @@ const keywords = [
   'VTC Croisette',
   'VTC MIPIM Cannes Lions'
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "VTC Cannes — Chauffeur Festival, MIPIM & Croisette",
+      "description": "VTC Cannes : Festival de Cannes, MIPIM, Croisette, Palais des Festivals. Flotte Mercedes Berlines et Vans 24h/24.",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Cannes", "La Croisette", "Palais des Festivals", "Le Cannet", "Mougins"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tarifs VTC Cannes",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Cannes (Berline Mercedes 1–3 pax)" }, "price": "75", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Cannes (Van Mercedes 4–8 pax)" }, "price": "110", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cannes → Monaco (Berline 1–3 pax)" }, "price": "110", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Comment réserver un VTC pour le Festival de Cannes ?", "acceptedAnswer": { "@type": "Answer", "text": "Réservez plusieurs semaines à l'avance. La demande est très forte. Contactez-nous via WhatsApp pour un devis personnalisé." } },
+        { "@type": "Question", "name": "Vos véhicules sont-ils adaptés aux événements prestigieux ?", "acceptedAnswer": { "@type": "Answer", "text": "Absolument. Flotte haut de gamme (Berlines Mercedes Classe E et Vans Mercedes Classe V), véhicules soignés et élégants, parfaits pour le Festival, les galas et le tapis rouge." } },
+        { "@type": "Question", "name": "Proposez-vous des mises à disposition sur plusieurs jours ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, nous proposons des forfaits journée et multi-jours, idéaux pour les congrès (MIPIM, Cannes Lions) et le Festival." } }
+      ]
+    }
+  ]
+};
 ---
 
 <BaseLayout 
@@ -28,7 +58,7 @@ const keywords = [
     { name: "Services", url: "/services" },
     { name: "VTC Cannes", url: "/vtc-cannes" }
   ]}
-  schema={{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment réserver un VTC pour le Festival de Cannes ?","acceptedAnswer":{"@type":"Answer","text":"Réservez plusieurs semaines à l'avance. La demande est très forte. Contactez-nous via WhatsApp pour un devis personnalisé."}},{"@type":"Question","name":"Vos véhicules sont-ils adaptés aux événements prestigieux ?","acceptedAnswer":{"@type":"Answer","text":"Absolument. Flotte haut de gamme (Berlines Mercedes Classe E et Vans Mercedes Classe V), véhicules soignés et élégants, parfaits pour le Festival, les galas et le tapis rouge."}},{"@type":"Question","name":"Proposez-vous des mises à disposition sur plusieurs jours ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nous proposons des forfaits journée et multi-jours, idéaux pour les congrès (MIPIM, Cannes Lions) et le Festival."}}]}}
+  schema={schema}
   heroImage="/assets/img/destinations/cannes-palais-festivals.webp"
 >
   <PageHero 
