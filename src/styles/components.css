@@ -943,7 +943,7 @@ img {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #c5a059;
+  color: #7D6212;
   display: block;
   margin-bottom: 0.5rem;
 }
@@ -958,7 +958,7 @@ img {
 
 .section-main-subtitle {
   font-size: 1.1rem;
-  color: #475569;
+  color: #334155;
   line-height: 1.7;
 }
 
@@ -1331,7 +1331,7 @@ img {
 }
 
 .service-card-link {
-  color: #c5a059;
+  color: #7D6212;
   font-weight: 700;
   font-size: 0.9rem;
   text-decoration: none;

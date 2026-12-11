@@ -117,14 +117,14 @@ const isContact = ['contact', 'en-contact', 'it-contatto', 'ru-kontakt', 'bookin
         <span>{t.callUs}</span>
       </a>
 
-      <a href={`${contactUrl}#formulaire`} class="btn-header-cta" role="button" aria-label={t.bookNow}>
+      <a href={`${contactUrl}#formulaire`} class="btn-header-cta" role="button">
         <span class="cta-desktop-label">{t.bookNow}</span>
         <span class="cta-mobile-label">{t.bookMobile}</span>
       </a>
       
       <!-- Language Switcher -->
       <div class="lang-switcher">
-        <button class="lang-current" aria-label="Changer de langue" aria-expanded="false">
+        <button class="lang-current" aria-label={`${lang.toUpperCase()} – Changer de langue`} aria-expanded="false">
           <span class="lang-code">{lang.toUpperCase()}</span>
           <svg class="lang-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <polyline points="6 9 12 15 18 9"></polyline>

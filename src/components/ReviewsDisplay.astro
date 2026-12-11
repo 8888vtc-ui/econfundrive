@@ -82,12 +82,11 @@ const basePath = lang === 'fr' ? '' : `/${lang}`;
           <span class="rating-value">{aggregateRating.ratingValue}</span>
           <span class="rating-count">/ {aggregateRating.reviewCount} {tr.reviewsCount}</span>
         </div>
-        <a 
-          href="https://www.trustindex.io/reviews/ecofundrive.com" 
-          target="_blank" 
-          rel="noopener noreferrer" 
+        <a
+          href="https://www.trustindex.io/reviews/ecofundrive.com"
+          target="_blank"
+          rel="noopener noreferrer"
           class="trustindex-badge"
-          aria-label={tr.ariaSeeTrustindex}
         >
           {tr.verified}
         </a>
