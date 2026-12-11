@@ -13,6 +13,15 @@ export interface Review {
 
 export const allReviews: Review[] = [
   {
+    author: "Curiosity09644358689",
+    rating: 5,
+    reviewBody: "J'ai fait appel à ECOFUNDRIVE pour plusieurs trajets entre Monaco et Antibes. Ponctualité irréprochable.",
+    datePublished: "2026-12-05",
+    location: "Monaco → Antibes",
+    service: "Chauffeur privé",
+    language: "fr"
+  },
+  {
     author: "Misterprompt.contact",
     rating: 5,
     reviewBody: "Service fiable et très agréable. Conduite très fluide en véhicule électrique, avec un chauffeur à la fois discret, sympathique et très professionnel. Le trajet s’est déroulé dans une ambiance agréable et rassurante, ce qui est vraiment appréciable. C’est rare de trouver un service aussi fiable et de qualité sur la Côte d’Azur, et cette expérience a largement dépassé mes attentes. Je recommande sans hésiter pour ceux qui recherchent un transport confortable et serein.",
@@ -230,20 +239,20 @@ export const allReviews: Review[] = [
 // Instantané de l'évaluation Trustindex affiché dans les éléments de confiance.
 export const aggregateRating = {
   ratingValue: "5.0",
-  reviewCount: "27",
+  reviewCount: "28",
   bestRating: "5",
   worstRating: "1"
 };
 
 // Snapshot de la fiche Trustindex; vérifier la source avant de modifier ces chiffres.
 export const reviewStats = {
-  totalReviews: 27,
+  totalReviews: 28,
   averageRating: 5.0,
-  fiveStarReviews: 27,
+  fiveStarReviews: 28,
   fourStarReviews: 0,
   verifiedPlatform: "Trustindex",
   verificationUrl: "https://www.trustindex.io/reviews/ecofundrive.com",
-  lastUpdated: "2026-12-05"
+  lastUpdated: "2026-12-11"
 };
 
 // Avis les plus récents pour affichage sur toutes les pages
