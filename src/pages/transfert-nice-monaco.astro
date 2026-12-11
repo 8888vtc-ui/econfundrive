@@ -1,0 +1,408 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = "Transfert Nice Monaco — Chauffeur Privé Tarif Fixe | ECOFUNDRIVE";
+const description = "Transfert privé Nice ↔ Monaco (Monte-Carlo, Casino, Fontvieille). Tarif fixe garanti dès 60€ en Berline Mercedes. Porte-à-porte, chauffeur bilingue, 24h/24.";
+const keywords = [
+  'transfert Nice Monaco',
+  'chauffeur privé Nice Monaco',
+  'VTC Nice Monaco prix',
+  'transfert Nice Monte-Carlo',
+  'chauffeur Nice Monaco tarif fixe',
+  'alternative taxi Nice Monaco'
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Transfert Privé Nice ↔ Monaco",
+      "description": "Service de chauffeur privé porte-à-porte entre le centre de Nice et Monaco. Tarif fixe, flotte Mercedes luxe, 24h/24.",
+      "provider": {
+        "@type": "Organization",
+        "name": "ECOFUNDRIVE",
+        "url": "https://ecofundrive.com",
+        "telephone": "+33616552811"
+      },
+      "areaServed": ["Nice", "Monaco", "Monte-Carlo", "Fontvieille", "Larvotto", "Beausoleil"],
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "EUR",
+        "lowPrice": "60",
+        "highPrice": "90",
+        "offerCount": "2"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tarifs Nice Monaco",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Berline Mercedes Classe E (1–3 pax)" },
+            "price": "60",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Van Mercedes Classe V (4–8 pax)" },
+            "price": "90",
+            "priceCurrency": "EUR"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel est le tarif d'un transfert privé de Nice à Monaco ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un transfert privé à tarif fixe entre le centre de Nice et Monaco commence à 60€ en Berline Mercedes Classe E (1–3 passagers) et 90€ en Van Mercedes Classe V (4–8 passagers). Péages inclus, pas de frais cachés."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps dure le trajet Nice – Monaco ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le trajet entre Nice et Monaco dure environ 20 à 35 minutes selon le trafic, via l'autoroute A8 ou la Moyenne Corniche (D6007). En haute saison ou pendant le Grand Prix, comptez 45 à 60 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Est-il préférable de prendre un taxi ou un chauffeur privé de Nice à Monaco ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un chauffeur privé vous offre un tarif fixe connu à l'avance, une prise en charge à votre adresse à Nice et aucune surprise au compteur dans le trafic monégasque. Les taxis classiques facturent au compteur et peuvent revenir nettement plus cher lors des événements comme le Grand Prix ou le Yacht Show."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Proposez-vous des transferts retour Monaco → Nice ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, au même tarif fixe. Vous pouvez réserver l'aller et le retour en même temps. Nous couvrons toutes les adresses de Monaco : Casino, Port Hercule, Fontvieille, Larvotto, Héliport."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je réserver un transfert depuis l'aéroport de Nice directement vers Monaco ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolument. Notre transfert Aéroport de Nice → Monaco commence à 85€ et inclut l'accueil avec pancarte dans le hall des arrivées. Consultez notre page dédiée Transfert NCE Monaco."
+          }
+        }
+      ]
+    }
+  ]
+};
+
+const breadcrumbItems = [
+  { name: "Accueil", url: "/" },
+  { name: "Chauffeur Privé Nice", url: "/vtc-nice" },
+  { name: "Transfert Nice ↔ Monaco", url: "/transfert-nice-monaco" }
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  currentPage="transfert-nice-monaco"
+  canonical="/transfert-nice-monaco"
+  breadcrumbItems={breadcrumbItems}
+  schema={schema}
+  heroImage="/assets/img/destinations/destination-monaco.webp"
+>
+  <main id="main-content" class="page-content">
+
+    <!-- Hero -->
+    <section class="page-hero" style="background-image:url('/assets/img/destinations/destination-monaco.webp')">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <span class="hero-badge">NICE ↔ MONACO · DÈS 60€ · TARIF FIXE</span>
+        <h1>Transfert Nice — Monaco<br>Chauffeur Privé</h1>
+        <p class="lead">Service porte-à-porte entre Nice et Monte-Carlo, Casino, Port Hercule &amp; Fontvieille — sans compteur, sans surprise.</p>
+        <div class="hero-actions">
+          <a href="/contact?vehicule=berline#formulaire" class="btn-primary">Réserver</a>
+          <a href="https://wa.me/33616552811" class="btn-whatsapp" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarifs -->
+    <section class="rates-section container py-lg fade-in-section">
+      <h2 class="section-title">Tarifs Fixes — Nice vers Monaco</h2>
+      <p class="section-intro">Tous les prix sont TTC : péages, bagages, service 24h/24. Aucun frais caché.</p>
+      <div class="rates-table-wrap">
+        <table class="rates-table">
+          <thead>
+            <tr>
+              <th>Véhicule</th>
+              <th>Passagers</th>
+              <th>Bagages</th>
+              <th>Tarif fixe</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td><strong>Berline Mercedes Classe E</strong></td>
+              <td>1 – 3</td>
+              <td>3 valises</td>
+              <td><strong class="price">60€</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Van Mercedes Classe V</strong></td>
+              <td>4 – 8</td>
+              <td>7 valises</td>
+              <td><strong class="price">90€</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="rates-note">Transfert retour Monaco → Nice aux mêmes tarifs. Réservez les deux trajets ensemble.</p>
+    </section>
+
+    <!-- Comparatif -->
+    <section class="why-section py-lg fade-in-section" style="background:#f8f9ff">
+      <div class="container">
+        <h2 class="section-title">Chauffeur Privé vs. Taxi — Nice Monaco</h2>
+        <div class="compare-grid">
+          <div class="compare-card advantage">
+            <h3>ECOFUNDRIVE Transfert Privé</h3>
+            <ul>
+              <li>Tarif fixe dès <strong>60€</strong> — connu avant de monter</li>
+              <li>Prise en charge à votre hôtel ou domicile à Nice</li>
+              <li>Berline Classe E ou Van Classe V (1–8 pax)</li>
+              <li>Chauffeur bilingue, discret, en tenue professionnelle</li>
+              <li>Péages &amp; bagages toujours inclus</li>
+              <li>Disponible 24h/24, Grand Prix et Yacht Show inclus</li>
+            </ul>
+          </div>
+          <div class="compare-card neutral">
+            <h3>Taxi Standard</h3>
+            <ul>
+              <li>Compteur — prix final imprévisible dans le trafic</li>
+              <li>Berlines standard uniquement, pas de van</li>
+              <li>Pas de garantie de réservation pendant les événements</li>
+              <li>Suppléments bagages possibles</li>
+              <li>Pas de garantie de chauffeur anglophone</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Route -->
+    <section class="route-section container py-lg fade-in-section">
+      <div class="route-grid">
+        <div>
+          <h2>Votre itinéraire : Nice → Monaco</h2>
+          <p>Depuis votre adresse de prise en charge à Nice (Promenade des Anglais, Nice-Ville, Vieux-Nice, ou tout hôtel), votre chauffeur ECOFUNDRIVE choisit le meilleur itinéraire selon le trafic :</p>
+          <ul class="route-list">
+            <li><strong>Autoroute A8</strong> — Itinéraire le plus rapide, 25 km, environ 20–30 min hors trafic.</li>
+            <li><strong>Moyenne Corniche (D6007)</strong> — Route côtière panoramique via Villefranche-sur-Mer et Èze Village, environ 35–45 min.</li>
+            <li><strong>Grande Corniche</strong> — Vue panoramique sur les hauteurs, disponible sur demande pour les transferts touristiques.</li>
+          </ul>
+          <p>Destinations desservies à Monaco : <strong>Casino de Monte-Carlo</strong>, <strong>Hôtel de Paris</strong>, <strong>Hôtel Hermitage</strong>, <strong>Port Hercule</strong>, <strong>Fontvieille</strong>, <strong>Larvotto</strong>, <strong>Héliport de Monaco</strong>, et toutes adresses résidentielles.</p>
+        </div>
+        <div>
+          <img
+            src="/assets/img/destinations/destination-monaco.webp"
+            alt="Transfert Monaco Monte-Carlo chauffeur privé ECOFUNDRIVE"
+            width="600" height="400"
+            loading="lazy"
+            decoding="async"
+            class="rounded-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Événements -->
+    <section class="events-section py-lg fade-in-section" style="background:#0b0d17">
+      <div class="container">
+        <h2 class="section-title" style="color:#e5c05b">Événements Monaco — Réservez tôt</h2>
+        <div class="events-grid">
+          <div class="event-card">
+            <h3>Grand Prix de Monaco</h3>
+            <p>La course F1 la plus glamour transforme les rues de Monaco en circuit. Notre flotte est réservée des semaines à l'avance — sécurisez votre transfert dès maintenant.</p>
+          </div>
+          <div class="event-card">
+            <h3>Monaco Yacht Show</h3>
+            <p>Le premier salon mondial de superyachts au Port Hercule. Nous assurons les transferts pour équipages, propriétaires et invités depuis Nice, Cannes et au-delà.</p>
+          </div>
+          <div class="event-card">
+            <h3>Voyages d'Affaires Monte-Carlo</h3>
+            <p>Réunions à HSBC, Société Générale Private Banking ou dans le quartier financier. Service discret et ponctuel pour les voyageurs d'affaires.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section container py-lg fade-in-section">
+      <h2 class="section-title">Questions Fréquentes</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Quel est le tarif d'un transfert privé de Nice à Monaco ?</summary>
+          <p>Un transfert à tarif fixe entre le centre de Nice et Monaco commence à <strong>60€</strong> en Berline Mercedes Classe E (1–3 passagers) et <strong>90€</strong> en Van Mercedes Classe V (4–8 passagers). Péages inclus, sans frais cachés.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Combien de temps dure le trajet Nice – Monaco ?</summary>
+          <p>Environ <strong>20–35 minutes</strong> via l'autoroute A8 hors trafic. Lors des événements (Grand Prix, Yacht Show) ou en haute saison, comptez 45–60 minutes via les routes côtières.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Vaut-il mieux prendre un taxi ou un chauffeur privé de Nice à Monaco ?</summary>
+          <p>Un chauffeur privé vous garantit un <strong>tarif fixe connu à l'avance</strong>, une prise en charge porte-à-porte depuis votre adresse à Nice, et aucune surprise compteur dans le trafic monégasque. Le compteur des taxis peut grimper nettement lors des événements.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Proposez-vous les transferts Monaco → Nice retour ?</summary>
+          <p>Oui — aux mêmes tarifs. Vous pouvez réserver les deux trajets ensemble lors de votre réservation. Nous couvrons toutes les adresses de Monaco : Casino, Port Hercule, Fontvieille, Larvotto, Héliport.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Puis-je être pris en charge depuis l'Aéroport de Nice directement ?</summary>
+          <p>Absolument. Notre <a href="/transfert-aeroport-nice-monaco">transfert Aéroport NCE → Monaco</a> commence à 85€ et inclut l'accueil avec pancarte dans le hall des arrivées.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section py-lg fade-in-section" style="background:#e5c05b">
+      <div class="container text-center">
+        <h2 style="color:#0b0d17">Réservez votre Transfert Nice → Monaco</h2>
+        <p style="color:#333; margin-bottom:1.5rem">Tarif fixe dès 60€. Confirmation instantanée par WhatsApp ou formulaire.</p>
+        <div class="hero-actions">
+          <a href="/contact?vehicule=berline#formulaire" class="btn-dark">Réserver en ligne</a>
+          <a href="https://wa.me/33616552811" class="btn-outline" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Maillage interne -->
+    <section class="related-section container py-lg fade-in-section">
+      <h2 class="section-title">Services associés</h2>
+      <div class="related-grid">
+        <a href="/transfert-aeroport-nice-monaco" class="related-card">
+          <h3>Aéroport NCE → Monaco</h3>
+          <p>Arrivée à Nice ? Accueil pancarte dès 85€.</p>
+        </a>
+        <a href="/vtc-monaco" class="related-card">
+          <h3>Chauffeur Privé Monaco</h3>
+          <p>Mise à disposition demi-journée ou journée à Monaco.</p>
+        </a>
+        <a href="/vtc-nice" class="related-card">
+          <h3>Chauffeur Privé Nice</h3>
+          <p>Transferts et mise à disposition dans Nice et alentours.</p>
+        </a>
+        <a href="/transfert-cannes-monaco" class="related-card">
+          <h3>Transfert Cannes ↔ Monaco</h3>
+          <p>Liaisons Palais des Festivals – Monte-Carlo dès 110€.</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    position: relative;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 13, 23, 0.68);
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    padding: 4rem 1rem;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(229, 192, 91, 0.15);
+    border: 1px solid #e5c05b;
+    color: #e5c05b;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 1.2rem;
+  }
+  .page-hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: #fff;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+  }
+  .lead {
+    font-size: 1.1rem;
+    color: #e2e8f0;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+  }
+  .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-primary { background: #e5c05b; color: #0b0d17; padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 700; }
+  .btn-whatsapp { background: #25D366; color: #fff; padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 700; }
+  .btn-dark { background: #0b0d17; color: #e5c05b; padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 700; }
+  .btn-outline { border: 2px solid #0b0d17; color: #0b0d17; padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 700; }
+
+  .py-lg { padding: 4rem 0; }
+  .section-title { font-size: 1.8rem; margin-bottom: 1rem; text-align: center; }
+  .section-intro { text-align: center; color: #64748b; margin-bottom: 2rem; }
+  .text-center { text-align: center; }
+  .rounded-img { width: 100%; border-radius: 12px; }
+
+  .rates-table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+  .rates-table { width: 100%; border-collapse: collapse; min-width: 480px; }
+  .rates-table th { background: #0b0d17; color: #e5c05b; padding: 0.9rem 1.2rem; text-align: left; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; }
+  .rates-table td { padding: 1rem 1.2rem; border-bottom: 1px solid #eee; }
+  .highlight-row td { background: #fffbec; }
+  .price { color: #0b0d17; font-size: 1.2rem; }
+  .rates-note { font-size: 0.9rem; color: #64748b; text-align: center; margin-top: 0.75rem; }
+
+  .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+  @media (max-width: 640px) { .compare-grid { grid-template-columns: 1fr; } }
+  .compare-card { padding: 2rem; border-radius: 12px; }
+  .compare-card.advantage { background: #fff; border: 2px solid #e5c05b; }
+  .compare-card.neutral { background: #f1f5f9; border: 1px solid #cbd5e1; }
+  .compare-card h3 { font-size: 1.1rem; margin-bottom: 1rem; }
+  .compare-card ul { padding-left: 1.2rem; }
+  .compare-card li { margin-bottom: 0.6rem; }
+
+  .route-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+  @media (max-width: 768px) { .route-grid { grid-template-columns: 1fr; } }
+  .route-list { padding-left: 1.2rem; }
+  .route-list li { margin-bottom: 0.8rem; }
+
+  .events-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+  .event-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(229,192,91,0.3); border-radius: 12px; padding: 1.5rem; }
+  .event-card h3 { color: #e5c05b; margin-bottom: 0.6rem; }
+  .event-card p { color: #cbd5e1; font-size: 0.95rem; }
+
+  .faq-list { max-width: 760px; margin: 0 auto; }
+  .faq-item { border-bottom: 1px solid #e2e8f0; padding: 1rem 0; }
+  .faq-item summary { font-weight: 600; cursor: pointer; padding: 0.3rem 0; list-style: none; display: flex; align-items: center; gap: 0.5rem; }
+  .faq-item summary::before { content: '+'; color: #e5c05b; font-size: 1.2rem; flex-shrink: 0; }
+  .faq-item[open] summary::before { content: '−'; }
+  .faq-item p { margin-top: 0.75rem; color: #475569; padding-left: 1.5rem; }
+
+  .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
+  .related-card { display: block; padding: 1.5rem; border: 1px solid #e2e8f0; border-radius: 12px; text-decoration: none; color: inherit; transition: border-color 0.2s, box-shadow 0.2s; }
+  .related-card:hover { border-color: #e5c05b; box-shadow: 0 4px 16px rgba(229,192,91,0.15); }
+  .related-card h3 { color: #0b0d17; font-size: 1rem; margin-bottom: 0.4rem; }
+  .related-card p { color: #64748b; font-size: 0.9rem; margin: 0; }
+</style>
