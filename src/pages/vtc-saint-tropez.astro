@@ -18,31 +18,52 @@ const keywords = [
 
 const faqSchema = {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Combien de temps pour aller de Nice à Saint-Tropez ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Le transfert Nice Aéroport → Saint-Tropez prend environ 1h30 à 2h en VTC (110 km). En été, comptez jusqu'à 2h30."
+      "@type": "Service",
+      "name": "VTC Saint-Tropez — Chauffeur Privé Pampelonne & Golfe",
+      "description": "Chauffeur privé VTC à Saint-Tropez. Plages Pampelonne, Club 55, Nikki Beach, port mythique. Transferts Nice, Cannes. 24h/24.",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Saint-Tropez", "Ramatuelle", "Pampelonne", "Golfe de Saint-Tropez", "Grimaud"],
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "27", "bestRating": "5", "worstRating": "1" },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tarifs VTC Saint-Tropez",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Saint-Tropez (Berline Mercedes 1–3 pax)" }, "price": "280", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NCE → Saint-Tropez (Van Mercedes 4–8 pax)" }, "price": "380", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cannes → Saint-Tropez (Berline 1–3 pax)" }, "price": "180", "priceCurrency": "EUR" }
+        ]
       }
     },
     {
-      "@type": "Question",
-      "name": "Proposez-vous des transferts vers les plages de Pampelonne ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui, nous desservons toutes les plages : Club 55, Nikki Beach, Bagatelle, La Voile Rouge, Tahiti Beach."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Récupérez-vous les clients après les soirées ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolument ! Service 24h/24, récupération même à 2h-4h du matin."
-      }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien de temps pour aller de Nice à Saint-Tropez ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le transfert Nice Aéroport → Saint-Tropez prend environ 1h30 à 2h en VTC (110 km). En été, comptez jusqu'à 2h30."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Proposez-vous des transferts vers les plages de Pampelonne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, nous desservons toutes les plages : Club 55, Nikki Beach, Bagatelle, La Voile Rouge, Tahiti Beach."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Récupérez-vous les clients après les soirées ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolument ! Service 24h/24, récupération même à 2h-4h du matin."
+          }
+        }
+      ]
     }
   ]
 };
