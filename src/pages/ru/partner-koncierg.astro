@@ -1,0 +1,119 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "NCC для отелей, консьержей и яхт | Партнёрство | ECOFUNDRIVE";
+const description = "Партнёрство NCC для консьержей отелей 4*/5*, дворцов, капитанов суперяхт и event-агентств на Лазурном берегу. Флот Mercedes 24/7, профессиональная отчётность.";
+const keywords = [
+  "партнёрство NCC отель Ницца",
+  "консьерж водитель Канны",
+  "шофёр VIP Монако яхта",
+  "трансфер яхта Порт-Вобан",
+  "корпоративный счёт NCC Лазурный берег"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Партнёрская программа & Консьерж-сервис — ECOFUNDRIVE",
+  "inLanguage": "ru",
+  "provider": {
+    "@type": "Organization",
+    "name": "ECOFUNDRIVE - Riviera Prestige Fleet",
+    "telephone": "+33616552811",
+    "url": "https://ecofundrive.com"
+  },
+  "areaServed": "Лазурный берег, Монако, Ницца, Канны, Сен-Тропе, Антиб",
+  "description": description
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="partenaires-conciergerie"
+  canonical="/ru/partner-koncierg"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Главная", url: "/ru/" },
+    { name: "Услуги", url: "/ru/uslugi" },
+    { name: "Партнёры & Консьерж", url: "/ru/partner-koncierg" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Пространство Консьержей и Партнёров"
+    subtitle="Надёжный партнёр по трансферам для отелей 4* и 5*, дворцов, капитанов суперяхт и event-агентств на всём Лазурном берегу."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="ПРОФЕССИОНАЛЬНЫЙ ДОСТУП • ВЫДЕЛЕННАЯ ЛИНИЯ 24/7 • ФЛОТ MERCEDES"
+  />
+
+  <main id="main-content" class="page-content">
+
+    <SectionImageText
+      title="Элитное решение для самых требовательных гостей"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Партнёрство консьерж-сервис дворец NCC Mercedes Лазурный берег"
+      imageSide="right"
+      ctaText="Связаться с Pro-отделом"
+      ctaLink="#zapros-partnera"
+    >
+      <p class="fade-in-section">
+        Как <strong>шеф-консьерж, директор объекта, капитан суперяхты или ответственный за мероприятия</strong>, репутация вашего бренда зависит от безупречности каждой детали.
+      </p>
+      <p class="fade-in-section">
+        <strong>ECOFUNDRIVE (Riviera Prestige Fleet)</strong> поддерживает ваши команды 24/7 полным парком <strong>Mercedes E-Class</strong> и <strong>Mercedes V-Class</strong> не старше 3 лет, обслуживаемых по строжайшим стандартам премиального транспортного обслуживания.
+      </p>
+      <ul class="fade-in-section" style="margin-top: 1rem;">
+        <li><strong>Приоритетная линия WhatsApp для консьержей:</strong> Подтверждение менее чем за 10 минут.</li>
+        <li><strong>Персонализированный приём:</strong> Именная табличка или бейдж с логотипом вашего отеля.</li>
+        <li><strong>Водители высшего класса:</strong> Деловой стиль одежды, абсолютная дискретность, владение русским и английским.</li>
+        <li><strong>Упрощённое финансовое взаимодействие:</strong> Ежемесячный сводный счёт или комиссионное вознаграждение.</li>
+      </ul>
+    </SectionImageText>
+
+    <!-- 4 ПРОФИЛЯ ПАРТНЁРОВ -->
+    <section style="background:#0b0d17; padding: 4.5rem 0;">
+      <div class="container fade-in-section">
+        <h2 class="section-title text-center" style="color:white;">Профили наших партнёров</h2>
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:1.5rem; margin-top:2rem;">
+          <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(229,192,91,0.3); border-radius:12px; padding:1.5rem;">
+            <div style="font-size:2rem; margin-bottom:0.75rem;">🏨</div>
+            <h3 style="color:#e5c05b;">Отели и дворцы</h3>
+            <p style="color:#cbd5e1; font-size:0.95rem;">Hôtel du Cap, Martinez, Negresco, Villa Ephrussi… Обеспечиваем водителей для VIP-гостей с абсолютной дискретностью, подобающей люксовому бренду.</p>
+          </div>
+          <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(229,192,91,0.3); border-radius:12px; padding:1.5rem;">
+            <div style="font-size:2rem; margin-bottom:0.75rem;">⚓</div>
+            <h3 style="color:#e5c05b;">Суперяхты и чартер</h3>
+            <p style="color:#cbd5e1; font-size:0.95rem;">Встреча в FBO-терминале аэропорта, трансфер порт-вилла, координация с экипажем яхты. Вместимость до 8 пассажиров с крупным багажом.</p>
+          </div>
+          <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(229,192,91,0.3); border-radius:12px; padding:1.5rem;">
+            <div style="font-size:2rem; margin-bottom:0.75rem;">🎪</div>
+            <h3 style="color:#e5c05b;">Event-агентства</h3>
+            <p style="color:#cbd5e1; font-size:0.95rem;">MIPIM, Каннский фестиваль, Гран-при Монако, роскошные свадьбы: координируем многоавтомобильные флоты с водителями в деловых костюмах, пунктуальность гарантирована.</p>
+          </div>
+          <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(229,192,91,0.3); border-radius:12px; padding:1.5rem;">
+            <div style="font-size:2rem; margin-bottom:0.75rem;">💎</div>
+            <h3 style="color:#e5c05b;">Частные консьержи</h3>
+            <p style="color:#cbd5e1; font-size:0.95rem;">Для клиентов UHNWI: немедленная доступность, абсолютная конфиденциальность, прямое выставление счёта или комиссионная схема, подробный ежемесячный отчёт.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФОРМА -->
+    <section id="zapros-partnera" class="container py-xl fade-in-section">
+      <div style="max-width:640px; margin:0 auto; text-align:center;">
+        <h2>Стать партнёром</h2>
+        <p style="color:#64748b; margin-bottom:2rem;">Свяжитесь с нашим коммерческим отделом для обсуждения условий партнёрства, подходящих для вашего объекта.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="https://wa.me/33616552811?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D0%BE%D0%BC%20ECOFUNDRIVE" class="btn-gold" target="_blank" rel="noopener noreferrer">WhatsApp Pro</a>
+          <a href="/ru/kontakt" class="btn-gold-outline">Форма обратной связи</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>

@@ -1,0 +1,119 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "NCC per Hotel, Concierge & Yacht | Partnership | ECOFUNDRIVE";
+const description = "Partnership NCC per concierge di hotel 4*/5*, palazzi, capitani di superyacht e agenzie eventi sulla Costa Azzurra. Flotta Mercedes 24/7, fatturazione pro.";
+const keywords = [
+  "partnership NCC hotel Nizza",
+  "concierge autista privato Cannes",
+  "chauffeur VIP palazzo Monaco",
+  "trasporto yacht Port Vauban Antibes",
+  "account pro NCC Costa Azzurra"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Area Partner & Concierge di Lusso — ECOFUNDRIVE",
+  "inLanguage": "it",
+  "provider": {
+    "@type": "Organization",
+    "name": "ECOFUNDRIVE - Riviera Prestige Fleet",
+    "telephone": "+33616552811",
+    "url": "https://ecofundrive.com"
+  },
+  "areaServed": "Costa Azzurra, Monaco, Nizza, Cannes, Saint-Tropez, Antibes",
+  "description": description
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="partenaires-conciergerie"
+  canonical="/it/partner-concierge"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Home", url: "/it/" },
+    { name: "Servizi", url: "/it/servizi" },
+    { name: "Partner & Concierge", url: "/it/partner-concierge" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Area Concierge & Partner"
+    subtitle="Il partner di fiducia degli hotel 4* e 5*, palazzi, capitani di superyacht e agenzie eventi su tutta la Costa Azzurra."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="ACCESSO PROFESSIONALE • LINEA DEDICATA 24/7 • FLOTTA MERCEDES"
+  />
+
+  <main id="main-content" class="page-content">
+
+    <SectionImageText
+      title="Una soluzione d'élite per i vostri clienti più esigenti"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Partnership concierge palace NCC Mercedes Costa Azzurra"
+      imageSide="right"
+      ctaText="Contattare la linea Pro"
+      ctaLink="#richiesta-partner"
+    >
+      <p class="fade-in-section">
+        In qualità di <strong>Chef Concierge, Direttore di struttura, Capitano di superyacht o Responsabile eventi</strong>, la reputazione del vostro marchio dipende dalla perfezione di ogni dettaglio.
+      </p>
+      <p class="fade-in-section">
+        <strong>ECOFUNDRIVE (Riviera Prestige Fleet)</strong> supporta i vostri team 24/7 con una flotta completa di <strong>Berline Mercedes Classe E</strong> e <strong>Van Mercedes Classe V</strong> di meno di 3 anni, mantenuti secondo i più elevati standard del servizio di noleggio con conducente.
+      </p>
+      <ul class="fade-in-section" style="margin-top: 1rem;">
+        <li><strong>Linea WhatsApp prioritaria Concierge:</strong> Conferma in meno di 10 minuti.</li>
+        <li><strong>Accoglienza su misura:</strong> Cartello nominativo o badge con il logo del vostro hotel.</li>
+        <li><strong>Autisti d'élite:</strong> Abbigliamento formale, massima discrezione, bilingui italiano/francese/inglese.</li>
+        <li><strong>Gestione finanziaria semplificata:</strong> Fatturazione mensile riepilogativa o retrocessione di commissione.</li>
+      </ul>
+    </SectionImageText>
+
+    <!-- I 4 PROFILI PARTNER -->
+    <section style="background:#0b0d17; padding: 4.5rem 0;">
+      <div class="container fade-in-section">
+        <h2 class="section-title text-center" style="color:white;">I Nostri Profili Partner</h2>
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:1.5rem; margin-top:2rem;">
+          <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(229,192,91,0.3); border-radius:12px; padding:1.5rem;">
+            <div style="font-size:2rem; margin-bottom:0.75rem;">🏨</div>
+            <h3 style="color:#e5c05b;">Hotel & Palazzi</h3>
+            <p style="color:#cbd5e1; font-size:0.95rem;">Hôtel du Cap, Martinez, Negresco, Villa Ephrussi… Forniamo autisti per i vostri ospiti VIP con la discrezione assoluta che si addice a una maison di lusso.</p>
+          </div>
+          <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(229,192,91,0.3); border-radius:12px; padding:1.5rem;">
+            <div style="font-size:2rem; margin-bottom:0.75rem;">⚓</div>
+            <h3 style="color:#e5c05b;">Superyacht & Charter</h3>
+            <p style="color:#cbd5e1; font-size:0.95rem;">Ritiro dall'aeroporto FBO, trasferimento porto-villa, coordinamento con il vostro equipaggio. Capienza fino a 8 passeggeri con bagagli voluminosi.</p>
+          </div>
+          <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(229,192,91,0.3); border-radius:12px; padding:1.5rem;">
+            <div style="font-size:2rem; margin-bottom:0.75rem;">🎪</div>
+            <h3 style="color:#e5c05b;">Agenzie Eventi</h3>
+            <p style="color:#cbd5e1; font-size:0.95rem;">MIPIM, Festival di Cannes, Grand Prix Monaco, matrimoni di lusso: coordiniamo flotte multi-veicolo con chauffeur in divisa scura, puntualità garantita.</p>
+          </div>
+          <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(229,192,91,0.3); border-radius:12px; padding:1.5rem;">
+            <div style="font-size:2rem; margin-bottom:0.75rem;">💎</div>
+            <h3 style="color:#e5c05b;">Concierge Privati</h3>
+            <p style="color:#cbd5e1; font-size:0.95rem;">Per i vostri clienti UHNWI: disponibilità immediata, riservatezza assoluta, fatturazione diretta o a commissione, rendiconto mensile dettagliato.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM -->
+    <section id="richiesta-partner" class="container py-xl fade-in-section">
+      <div style="max-width:640px; margin:0 auto; text-align:center;">
+        <h2>Diventare Partner</h2>
+        <p style="color:#64748b; margin-bottom:2rem;">Contattate il nostro team commerciale per discutere delle condizioni di partnership adatte alla vostra struttura.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="https://wa.me/33616552811?text=Salve%2C%20vorrei%20diventare%20partner%20ECOFUNDRIVE" class="btn-gold" target="_blank" rel="noopener noreferrer">WhatsApp Pro</a>
+          <a href="/it/contatto" class="btn-gold-outline">Modulo di contatto</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>

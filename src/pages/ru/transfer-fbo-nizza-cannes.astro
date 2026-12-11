@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionImageText from '../../components/SectionImageText.astro';
+
+const title = "Трансфер FBO Ницца и Канны | Частный джет | ECOFUNDRIVE";
+const description = "VIP-трансфер из терминала для частных самолётов аэропорта Ниццы (NCE), Канн-Манделье (CEQ) и Монако. Mercedes E-Class или V-Class на 8 пассажиров, 24/7.";
+const keywords = [
+  "трансфер FBO аэропорт Ницца частный самолёт",
+  "водитель частный джет Лазурный берег",
+  "встреча на перроне FBO Канны-Манделье",
+  "VIP трансфер эliport Монако",
+  "Mercedes шофёр частная авиация Ницца"
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Трансфер из FBO для частных самолётов — Лазурный берег",
+      "description": description,
+      "inLanguage": "ru",
+      "provider": { "@type": "Organization", "name": "ECOFUNDRIVE", "telephone": "+33616552811" },
+      "areaServed": ["Авиация общего назначения Ниццы (NCE)", "Канны-Манделье (CEQ)", "Ла-Моль Сен-Тропе (LTT)", "Вертодром Монако"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Тарифы трансфера из FBO",
+        "itemListElement": [
+          { "@type": "Offer", "name": "Берлина FBO Ницца → Канны / Монако", "price": "85", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Вэн Classe V FBO — 8 мест + багаж", "price": "120", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Канны-Манделье FBO → Круазет", "price": "75", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Вертодром Монако → Ницца / Антиб", "price": "85", "priceCurrency": "EUR" }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можете ли вы встретить нас прямо на перроне в терминале FBO Ниццы или Канн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Мы координируем трансфер непосредственно с вашим хэндлером FBO (Signature Flight Support, Aviapartner Executive, Swissport Executive, Sky Valet). При наличии разрешения на въезд на перрон наш водитель с автомобилем Mercedes встретит вас у самолёта или у выхода из VIP-зала."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Отслеживаете ли вы бортовой номер частного самолёта при изменении расписания?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Пришлите нам бортовой номер самолёта и название хэндлера FBO через WhatsApp (+33 6 16 55 28 11) или через форму обратной связи. Наша диспетчерская служба отслеживает движение рейсов в режиме реального времени 24/7, поэтому водитель всегда будет готов к вашему прилёту."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="services"
+  canonical="/ru/transfer-fbo-nizza-cannes"
+  keywords={keywords}
+  breadcrumbItems={[
+    { name: "Главная", url: "/ru/" },
+    { name: "Услуги", url: "/ru/uslugi" },
+    { name: "Трансфер FBO Частный джет", url: "/ru/transfer-fbo-nizza-cannes" }
+  ]}
+  schema={schema}
+  heroImage="/assets/img/hero/fleet-hero.webp"
+>
+  <PageHero
+    title="Трансфер для частных самолётов и FBO"
+    subtitle="Конфиденциальный VIP-трансфер из терминала авиации общего назначения Ниццы (NCE), Канн-Манделье (CEQ), Ла-Моль Сен-Тропе и вертодрома Монако."
+    backgroundImage="/assets/img/hero/fleet-hero.webp"
+    badge="FBO • SIGNATURE • AVIAPARTNER • ВСТРЕЧА НА ПЕРРОНЕ"
+  />
+
+  <main id="main-content" class="page-content">
+    <section class="container py-lg fade-in-section">
+      <div style="background:#0b0d17; color:#f8fafc; border:1px solid rgba(229,192,91,0.35); border-radius:16px; padding:2rem; margin: 2rem 0;">
+        <span style="color:#e5c05b; font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:0.12em;">Деловая авиация — диспетчерская служба 24/7</span>
+        <h2 style="color:#ffffff; margin:0.5rem 0 1rem;">Трансфер «перрон — вилла» и «перрон — яхта» без задержек</h2>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          <strong>ECOFUNDRIVE</strong> обеспечивает конфиденциальную наземную логистику для владельцев частных самолётов, экипажей и корпоративных авиационных команд на всём Лазурном берегу. Мониторинг <strong>бортовых номеров</strong> в реальном времени, чёрные <strong>Mercedes E-Class</strong> и <strong>Mercedes V-Class</strong> без опознавательных знаков, прямая координация с каждым хэндлером FBO.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:#e5c05b;">
+          Version française : <a href="/vtc-jet-prive-aviation-affaires-nice-cannes/" style="color:#ffffff; text-decoration:underline;">VTC Jet Privé & Aviation d'Affaires Nice Cannes</a>
+        </p>
+      </div>
+    </section>
+
+    <SectionImageText
+      title="Координация с FBO, трансфер экипажа и вэны для багажа"
+      image="/assets/img/fleet/berline-mercedes-classe-e.webp"
+      alt="Mercedes E-Class для встречи у частного терминала FBO в аэропорту Ниццы"
+      imageSide="right"
+      ctaText="Забронировать трансфер FBO"
+      ctaLink="/ru/kontakt"
+    >
+      <ul>
+        <li><strong>Мониторинг бортового номера:</strong> Автоматическая корректировка при досрочном прилёте или задержке слота.</li>
+        <li><strong>Максимальная конфиденциальность:</strong> Безупречные чёрные автомобили с тонированными стёклами и водителями в деловых костюмах.</li>
+        <li><strong>Вариант с двумя автомобилями:</strong> Mercedes E-Class для пассажиров + Mercedes V-Class на 8 мест для крупного багажа, клюшек для гольфа или экипажа.</li>
+      </ul>
+    </SectionImageText>
+
+    <section class="container py-xl fade-in-section">
+      <h2 class="section-title text-center mb-lg">Терминалы FBO и среднее время в пути</h2>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 8px 25px rgba(0,0,0,0.06);">
+          <thead style="background:#0b0d17; color:#e5c05b;">
+            <tr>
+              <th style="padding:1rem; text-align:left;">Частный терминал / FBO</th>
+              <th style="padding:1rem; text-align:left;">Пункт назначения</th>
+              <th style="padding:1rem; text-align:left;">Время в пути</th>
+              <th style="padding:1rem; text-align:left;">Рекомендуемый автомобиль</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Авиация общего назначения Ниццы (NCE)</strong></td>
+              <td style="padding:1rem;">Монако / Порт-Эркюль / Монте-Карло</td>
+              <td style="padding:1rem;">30 – 40 мин</td>
+              <td style="padding:1rem;">Mercedes E-Class или V-Class</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Авиация общего назначения Ниццы (NCE)</strong></td>
+              <td style="padding:1rem;">Кап-Ферра / Антиб Порт-Вобан</td>
+              <td style="padding:1rem;">25 – 35 мин</td>
+              <td style="padding:1rem;">E-Class + V-Class для багажа</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:1rem;"><strong>Канны-Манделье (CEQ)</strong></td>
+              <td style="padding:1rem;">Круазет / Дворец фестивалей / Мужен</td>
+              <td style="padding:1rem;">15 – 20 мин</td>
+              <td style="padding:1rem;">Mercedes E-Class берлина</td>
+            </tr>
+            <tr>
+              <td style="padding:1rem;"><strong>Ла-Моль — Сен-Тропе (LTT)</strong></td>
+              <td style="padding:1rem;">Порт Сен-Тропе / Виллы Памплон</td>
+              <td style="padding:1rem;">20 – 30 мин</td>
+              <td style="padding:1rem;">Mercedes V-Class Luxury Van</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="container py-xl fade-in-section">
+      <div style="background: linear-gradient(135deg, #0b0d17 0%, #171d33 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: white; border: 1px solid rgba(229,192,91,0.3);">
+        <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Готовы организовать трансфер из FBO?</h2>
+        <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto 2rem;">Пришлите нам бортовой номер и название хэндлера FBO. Расчёт стоимости сразу, доступность 24/7.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/ru/kontakt" class="btn-gold">Запросить расчёт</a>
+          <a href="tel:+33616552811" class="btn-gold-outline">+33 6 16 55 28 11</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

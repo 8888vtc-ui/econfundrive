@@ -3,6 +3,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
+import MobileActionBar from '../components/MobileActionBar.astro';
 import Chatbot from '../components/Chatbot.astro';
 import ReviewsDisplay from '../components/ReviewsDisplay.astro';
 import { ViewTransitions } from 'astro:transitions';
@@ -94,7 +95,7 @@ const translatedPageGroups: Array<Record<string, string>> = [
   { fr: '/guide-route-panoramique-nice-eze-monaco', en: '/en/guide-scenic-road-nice-eze-monaco' },
   { fr: '/guide-que-faire-a-cannes', en: '/en/guide-what-to-do-in-cannes' },
   { fr: '/guide-villages-perches-cote-d-azur', en: '/en/guide-hilltop-villages-french-riviera' },
-  { fr: '/vtc-jet-prive-aviation-affaires-nice-cannes', en: '/en/private-jet-fbo-chauffeur-nice-cannes', it: '/it/ncc-jet-privato-fbo-nizza-cannes' },
+  { fr: '/vtc-jet-prive-aviation-affaires-nice-cannes', en: '/en/private-jet-fbo-chauffeur-nice-cannes', it: '/it/ncc-jet-privato-fbo-nizza-cannes', ru: '/ru/transfer-fbo-nizza-cannes' },
   { fr: '/vtc-croisiere-port-villefranche-nice-monaco', en: '/en/villefranche-monaco-cruise-port-excursions' },
   { fr: '/vtc-van-8-places-bagages-golf-ski-cote-azur', en: '/en/mercedes-v-class-8-seater-van-nice-airport' },
   { fr: '/vtc-cannes-lions-mipem-evenements-flotte', en: '/en/cannes-lions-mipim-corporate-fleet-chauffeur' },
@@ -108,7 +109,7 @@ const translatedPageGroups: Array<Record<string, string>> = [
   { fr: '/vtc-aeroport-nice-prix', en: '/en/nice-airport-private-transfer', it: '/it/ncc-aeroporto-nizza' },
   { fr: '/transfert-nice-monaco', en: '/en/nice-to-monaco-private-transfer', it: '/it/ncc-nizza-monaco' },
   { fr: '/transfert-nice-aeroport-antibes', en: '/en/nice-airport-to-antibes-transfer', it: '/it/ncc-aeroporto-nizza-antibes' },
-  { fr: '/partenaires-conciergerie', en: '/en/partners' },
+  { fr: '/partenaires-conciergerie', en: '/en/partners', it: '/it/partner-concierge', ru: '/ru/partner-koncierg' },
   { it: '/it/ncc-aeroporto-nizza-monaco' },
   { it: '/it/ncc-aeroporto-nizza-cannes' },
   { it: '/it/flotta', fr: '/notre-flotte', en: '/en/fleet' },
@@ -557,6 +558,7 @@ const hreflangLinks = currentTranslationGroup
     {currentPage !== "avis-clients" && <ReviewsDisplay limit={6} lang={currentLang} />}
     <Footer lang={currentLang} />
     <WhatsAppButton lang={currentLang} />
+    <MobileActionBar lang={currentLang} />
     <Chatbot lang={currentLang} />
   </body>
 </html>
